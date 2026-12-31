@@ -1,0 +1,37 @@
+{
+ "brick": 24,
+ "title": "Neuromuscular Blocking Agents (NMBAs)",
+ "diagrams": [
+  {
+   "title": "Neuromuscular junction: normal transmission (schematic)",
+   "viewBox": "0 0 800 520",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"520\" fill=\"#f8f5ee\"/> <rect x=\"360\" y=\"0\" width=\"80\" height=\"130\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"3\"/> <rect x=\"220\" y=\"110\" width=\"360\" height=\"140\" rx=\"40\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"3\"/> <rect x=\"363\" y=\"100\" width=\"74\" height=\"30\" fill=\"#fde68a\"/> <g fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"><circle cx=\"330\" cy=\"180\" r=\"20\"/><circle cx=\"400\" cy=\"200\" r=\"20\"/><circle cx=\"470\" cy=\"180\" r=\"20\"/></g> <g fill=\"#0ea5e9\"><circle cx=\"324\" cy=\"176\" r=\"4\"/><circle cx=\"336\" cy=\"186\" r=\"4\"/><circle cx=\"394\" cy=\"196\" r=\"4\"/><circle cx=\"406\" cy=\"206\" r=\"4\"/><circle cx=\"464\" cy=\"176\" r=\"4\"/><circle cx=\"476\" cy=\"186\" r=\"4\"/><circle cx=\"360\" cy=\"270\" r=\"4\"/><circle cx=\"412\" cy=\"266\" r=\"4\"/><circle cx=\"446\" cy=\"274\" r=\"4\"/><circle cx=\"382\" cy=\"262\" r=\"4\"/></g> <rect x=\"60\" y=\"300\" width=\"680\" height=\"200\" fill=\"#e07a5f\" stroke=\"#9a3412\" stroke-width=\"3\"/> <line x1=\"220\" y1=\"300\" x2=\"580\" y2=\"300\" stroke=\"#3b1d0a\" stroke-width=\"8\"/> <g fill=\"#7c3aed\" stroke=\"#ffffff\" stroke-width=\"2\"><rect x=\"329\" y=\"282\" width=\"22\" height=\"40\" rx=\"4\"/><rect x=\"389\" y=\"282\" width=\"22\" height=\"40\" rx=\"4\"/><rect x=\"449\" y=\"282\" width=\"22\" height=\"40\" rx=\"4\"/></g> <g fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"2\"><rect x=\"119\" y=\"282\" width=\"22\" height=\"40\" rx=\"4\"/><rect x=\"659\" y=\"282\" width=\"22\" height=\"40\" rx=\"4\"/></g> <ellipse cx=\"520\" cy=\"286\" rx=\"15\" ry=\"10\" fill=\"#16a34a\" stroke=\"#ffffff\" stroke-width=\"2\"/> <rect x=\"300\" y=\"400\" width=\"200\" height=\"56\" rx=\"26\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"3\"/> <text x=\"540\" y=\"433\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Ca2+ store</text> <text x=\"400\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Axon</text> <text x=\"70\" y=\"494\" font-size=\"14\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Skeletal muscle fiber (interior)</text> <text x=\"20\" y=\"28\" font-size=\"13\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Blue dots = transmitter</text>",
+   "labels": [
+    {"name": "Presynaptic nerve terminal", "accept": ["nerve terminal", "motor nerve terminal", "presynaptic terminal", "axon terminal", "motor neuron terminal"],
+     "function": "Releases transmitter on arrival of the motor neuron impulse",
+     "x": 270, "y": 150, "lx": 110, "ly": 110},
+    {"name": "Synaptic vesicle", "accept": ["vesicle", "ACh vesicle", "acetylcholine vesicle", "synaptic vesicles"],
+     "function": "Stores acetylcholine before it is released",
+     "x": 470, "y": 180, "lx": 680, "ly": 120},
+    {"name": "Synaptic cleft", "accept": ["cleft", "junctional cleft", "synapse"],
+     "function": "Gap that acetylcholine diffuses across to reach the muscle",
+     "x": 270, "y": 275, "lx": 90, "ly": 250},
+    {"name": "Nicotinic ACh receptor (Nm)", "accept": ["Nm receptor", "nicotinic receptor", "nAChR", "nicotinic acetylcholine receptor", "ACh receptor", "acetylcholine receptor", "Nm"],
+     "function": "Ligand-gated channel that lets mainly sodium into the muscle cell",
+     "x": 400, "y": 316, "lx": 180, "ly": 370},
+    {"name": "Motor end plate", "accept": ["end plate", "motor endplate", "endplate", "postsynaptic membrane"],
+     "function": "Muscle membrane region where the first local potential arises",
+     "x": 560, "y": 300, "lx": 620, "ly": 390},
+    {"name": "Voltage-gated sodium channel", "accept": ["voltage-gated Na channel", "sodium channel", "Na channel", "Nav", "voltage gated sodium channel"],
+     "function": "Opens at threshold to fire the muscle action potential",
+     "x": 130, "y": 302, "lx": 90, "ly": 400},
+    {"name": "Acetylcholinesterase", "accept": ["AChE", "cholinesterase", "acetylcholine esterase"],
+     "function": "Enzyme that breaks down the transmitter in the gap",
+     "x": 520, "y": 286, "lx": 690, "ly": 230},
+    {"name": "Sarcoplasmic reticulum", "accept": ["SR", "sarcoplasmic reticulum (SR)"],
+     "function": "Releases calcium after the action potential, driving contraction",
+     "x": 400, "y": 428, "lx": 250, "ly": 475}
+   ]
+  }
+ ]
+}
