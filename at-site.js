@@ -13,7 +13,7 @@ window.AT_SITE = {
    "current": false
   },
   {
-   "label": "Games",
+   "label": "Study Games",
    "url": "https://zbenja168.github.io/neuro-dragndrop/",
    "current": false
   },
@@ -21,6 +21,11 @@ window.AT_SITE = {
    "label": "Diagram Labeler",
    "url": "https://zbenja168.github.io/neuro-labeler/",
    "current": true
+  },
+  {
+   "label": "Brick Buzz",
+   "url": "https://zbenja168.github.io/BuzzCards/?c=neuro",
+   "current": false
   }
  ],
  "home": "index.html"
