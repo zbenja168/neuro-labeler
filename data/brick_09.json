@@ -1,0 +1,392 @@
+{
+ "brick": 9,
+ "title": "Synaptic Transmission",
+ "diagrams": [
+  {
+   "title": "Chemical synapse: signal flow (schematic)",
+   "viewBox": "0 0 800 520",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"520\" fill=\"#f8f5ee\"/><defs><marker id=\"b9r\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto-start-reverse\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#dc2626\"/></marker><marker id=\"b9o\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#d97706\"/></marker><marker id=\"b9b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#0891b2\"/></marker><marker id=\"b9g\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#16a34a\"/></marker></defs><rect x=\"160\" y=\"330\" width=\"480\" height=\"160\" rx=\"20\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M350 0 L350 90 C350 125 230 125 230 200 L230 270 Q230 290 250 290 L550 290 Q570 290 570 270 L570 200 C570 125 450 125 450 90 L450 0 Z\" fill=\"#f5e6c8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><polyline points=\"372,62 386,62 394,22 403,78 409,62 428,62\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"400\" y1=\"88\" x2=\"400\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"3\" marker-end=\"url(#b9r)\"/><circle cx=\"300\" cy=\"190\" r=\"20\" fill=\"#fffaf0\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><circle cx=\"293\" cy=\"185\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"306\" cy=\"184\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"300\" cy=\"192\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"294\" cy=\"198\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"307\" cy=\"197\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"400\" cy=\"165\" r=\"20\" fill=\"#fffaf0\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><circle cx=\"393\" cy=\"160\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"406\" cy=\"159\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"400\" cy=\"167\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"394\" cy=\"173\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"407\" cy=\"172\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"500\" cy=\"190\" r=\"20\" fill=\"#fffaf0\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><circle cx=\"493\" cy=\"185\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"506\" cy=\"184\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"500\" cy=\"192\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"494\" cy=\"198\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"507\" cy=\"197\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"410\" cy=\"228\" r=\"20\" fill=\"#fffaf0\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><circle cx=\"403\" cy=\"223\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"416\" cy=\"222\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"410\" cy=\"230\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"404\" cy=\"236\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"417\" cy=\"235\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"330\" cy=\"264\" r=\"19\" fill=\"#fffaf0\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><circle cx=\"323\" cy=\"259\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"336\" cy=\"258\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"330\" cy=\"266\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"324\" cy=\"272\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"337\" cy=\"271\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"470\" cy=\"264\" r=\"19\" fill=\"#fffaf0\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><circle cx=\"463\" cy=\"259\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"476\" cy=\"258\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"470\" cy=\"266\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"464\" cy=\"272\" r=\"3.5\" fill=\"#7c3aed\"/><circle cx=\"477\" cy=\"271\" r=\"3.5\" fill=\"#7c3aed\"/><rect x=\"302\" y=\"285\" width=\"56\" height=\"9\" fill=\"#7c2d12\"/><rect x=\"442\" y=\"285\" width=\"56\" height=\"9\" fill=\"#7c2d12\"/><rect x=\"518\" y=\"276\" width=\"9\" height=\"28\" fill=\"#16a34a\" stroke=\"#14532d\" stroke-width=\"1.5\"/><rect x=\"533\" y=\"276\" width=\"9\" height=\"28\" fill=\"#16a34a\" stroke=\"#14532d\" stroke-width=\"1.5\"/><line x1=\"530\" y1=\"322\" x2=\"530\" y2=\"268\" stroke=\"#16a34a\" stroke-width=\"2.5\" marker-end=\"url(#b9g)\"/><circle cx=\"522\" cy=\"252\" r=\"3.5\" fill=\"#16a34a\"/><circle cx=\"538\" cy=\"246\" r=\"3.5\" fill=\"#16a34a\"/><circle cx=\"528\" cy=\"236\" r=\"3.5\" fill=\"#16a34a\"/><circle cx=\"545\" cy=\"262\" r=\"3.5\" fill=\"#16a34a\"/><circle cx=\"300\" cy=\"305\" r=\"4\" fill=\"#7c3aed\"/><circle cx=\"318\" cy=\"316\" r=\"4\" fill=\"#7c3aed\"/><circle cx=\"338\" cy=\"304\" r=\"4\" fill=\"#7c3aed\"/><circle cx=\"352\" cy=\"318\" r=\"4\" fill=\"#7c3aed\"/><circle cx=\"372\" cy=\"308\" r=\"4\" fill=\"#7c3aed\"/><circle cx=\"455\" cy=\"312\" r=\"4\" fill=\"#7c3aed\"/><circle cx=\"440\" cy=\"302\" r=\"4\" fill=\"#7c3aed\"/><circle cx=\"472\" cy=\"318\" r=\"4\" fill=\"#7c3aed\"/><circle cx=\"490\" cy=\"304\" r=\"4\" fill=\"#7c3aed\"/><circle cx=\"408\" cy=\"318\" r=\"4\" fill=\"#7c3aed\"/><path d=\"M592 290 L604 290 L604 330 L592 330\" fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"2\"/><rect x=\"318\" y=\"320\" width=\"10\" height=\"30\" fill=\"#2563eb\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/><rect x=\"334\" y=\"320\" width=\"10\" height=\"30\" fill=\"#2563eb\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/><line x1=\"331\" y1=\"352\" x2=\"331\" y2=\"392\" stroke=\"#0891b2\" stroke-width=\"2.5\" marker-end=\"url(#b9b)\"/><rect x=\"219\" y=\"226\" width=\"22\" height=\"8\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.5\"/><rect x=\"219\" y=\"240\" width=\"22\" height=\"8\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.5\"/><path d=\"M282 312 C215 322 178 262 214 238\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\" marker-end=\"url(#b9o)\"/><text x=\"16\" y=\"508\" font-size=\"13\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\">green dots and arrow: ion entry that triggers release; purple dots: released chemical signal</text>",
+   "labels": [
+    {
+     "name": "Action potential",
+     "accept": [
+      "AP",
+      "nerve impulse",
+      "presynaptic action potential"
+     ],
+     "function": "Electrical signal that arrives and depolarizes the nerve ending",
+     "x": 403,
+     "y": 60,
+     "lx": 560,
+     "ly": 45
+    },
+    {
+     "name": "Presynaptic terminal",
+     "accept": [
+      "axon terminal",
+      "nerve terminal",
+      "presynaptic cell",
+      "presynaptic neuron",
+      "terminal bouton"
+     ],
+     "function": "Sending side; stores and releases the chemical signal",
+     "x": 535,
+     "y": 160,
+     "lx": 690,
+     "ly": 130
+    },
+    {
+     "name": "Synaptic vesicle",
+     "accept": [
+      "vesicle",
+      "synaptic vesicles",
+      "vesicles"
+     ],
+     "function": "Membrane sac that fuses with the surface via SNARE proteins",
+     "x": 300,
+     "y": 190,
+     "lx": 105,
+     "ly": 165
+    },
+    {
+     "name": "Reuptake transporter",
+     "accept": [
+      "transporter",
+      "serotonin transporter",
+      "SERT",
+      "reuptake pump",
+      "presynaptic transporter"
+     ],
+     "function": "Ends signaling by carrying the messenger back inside; SSRI target",
+     "x": 230,
+     "y": 237,
+     "lx": 95,
+     "ly": 235
+    },
+    {
+     "name": "Active zone",
+     "accept": [
+      "active zones"
+     ],
+     "function": "Specialized membrane region where release-ready sacs are positioned",
+     "x": 312,
+     "y": 290,
+     "lx": 105,
+     "ly": 305
+    },
+    {
+     "name": "Voltage-gated Ca2+ channel",
+     "accept": [
+      "voltage-gated calcium channel",
+      "calcium channel",
+      "Ca2+ channel",
+      "Ca channel",
+      "VGCC",
+      "voltage gated calcium channel",
+      "voltage-gated Ca channel"
+     ],
+     "function": "Opens on depolarization; admits the ion that triggers exocytosis",
+     "x": 538,
+     "y": 290,
+     "lx": 695,
+     "ly": 215
+    },
+    {
+     "name": "Synaptic cleft",
+     "accept": [
+      "cleft"
+     ],
+     "function": "Narrow extracellular space separating the two cells",
+     "x": 604,
+     "y": 310,
+     "lx": 705,
+     "ly": 300
+    },
+    {
+     "name": "Neurotransmitter",
+     "accept": [
+      "transmitter",
+      "neurotransmitters",
+      "NT"
+     ],
+     "function": "Chemical messenger that diffuses across to the receiving cell",
+     "x": 455,
+     "y": 312,
+     "lx": 530,
+     "ly": 415
+    },
+    {
+     "name": "Ionotropic receptor",
+     "accept": [
+      "ionotropic",
+      "ligand-gated ion channel",
+      "ligand gated ion channel",
+      "ionotropic receptors",
+      "postsynaptic receptor"
+     ],
+     "function": "Ligand-opened pore; rapid, brief change in ion conductance",
+     "x": 323,
+     "y": 338,
+     "lx": 250,
+     "ly": 425
+    },
+    {
+     "name": "Postsynaptic cell",
+     "accept": [
+      "postsynaptic neuron",
+      "postsynaptic membrane",
+      "postsynaptic"
+     ],
+     "function": "Receiving side; its likelihood of firing is raised or lowered",
+     "x": 400,
+     "y": 468
+    }
+   ]
+  },
+  {
+   "title": "Ca2+-triggered vesicle fusion (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/><defs><marker id=\"b9r\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto-start-reverse\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#dc2626\"/></marker><marker id=\"b9o\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#d97706\"/></marker><marker id=\"b9b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#0891b2\"/></marker><marker id=\"b9g\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#16a34a\"/></marker></defs><rect x=\"30\" y=\"390\" width=\"740\" height=\"24\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><circle cx=\"360\" cy=\"190\" r=\"105\" fill=\"#fffaf0\" stroke=\"#7c6a4f\" stroke-width=\"7\"/><circle cx=\"330\" cy=\"150\" r=\"6\" fill=\"#7c3aed\"/><circle cx=\"370\" cy=\"170\" r=\"6\" fill=\"#7c3aed\"/><circle cx=\"400\" cy=\"140\" r=\"6\" fill=\"#7c3aed\"/><circle cx=\"345\" cy=\"200\" r=\"6\" fill=\"#7c3aed\"/><circle cx=\"390\" cy=\"215\" r=\"6\" fill=\"#7c3aed\"/><circle cx=\"310\" cy=\"185\" r=\"6\" fill=\"#7c3aed\"/><circle cx=\"360\" cy=\"120\" r=\"6\" fill=\"#7c3aed\"/><circle cx=\"420\" cy=\"185\" r=\"6\" fill=\"#7c3aed\"/><circle cx=\"365\" cy=\"245\" r=\"6\" fill=\"#7c3aed\"/><circle cx=\"320\" cy=\"230\" r=\"6\" fill=\"#7c3aed\"/><path d=\"M352 294 C346 318 366 326 358 348 C353 362 362 370 359 384\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M296 416 L296 384 C296 358 336 366 336 342 L336 328\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M426 388 C420 358 374 362 374 334 C374 314 392 314 392 334 C392 360 444 362 450 388\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"440\" y1=\"258\" x2=\"462\" y2=\"278\" stroke=\"#d97706\" stroke-width=\"6\"/><ellipse cx=\"474\" cy=\"288\" rx=\"18\" ry=\"13\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"2\"/><ellipse cx=\"502\" cy=\"308\" rx=\"18\" ry=\"13\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"2\"/><rect x=\"606\" y=\"382\" width=\"11\" height=\"40\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"623\" y=\"382\" width=\"11\" height=\"40\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"620\" y1=\"476\" x2=\"620\" y2=\"432\" stroke=\"#0891b2\" stroke-width=\"3\" marker-end=\"url(#b9b)\"/><circle cx=\"620\" cy=\"366\" r=\"5\" fill=\"#06b6d4\"/><circle cx=\"598\" cy=\"348\" r=\"5\" fill=\"#06b6d4\"/><circle cx=\"572\" cy=\"336\" r=\"5\" fill=\"#06b6d4\"/><circle cx=\"548\" cy=\"326\" r=\"5\" fill=\"#06b6d4\"/><circle cx=\"522\" cy=\"322\" r=\"5\" fill=\"#06b6d4\"/><circle cx=\"492\" cy=\"300\" r=\"5\" fill=\"#06b6d4\"/><circle cx=\"466\" cy=\"284\" r=\"5\" fill=\"#06b6d4\"/><circle cx=\"606\" cy=\"452\" r=\"5\" fill=\"#06b6d4\"/><circle cx=\"634\" cy=\"462\" r=\"5\" fill=\"#06b6d4\"/><text x=\"560\" y=\"40\" font-size=\"15\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\">Inside the nerve ending</text><text x=\"40\" y=\"488\" font-size=\"15\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\">Outside the cell</text>",
+   "labels": [
+    {
+     "name": "Synaptic vesicle",
+     "accept": [
+      "vesicle"
+     ],
+     "function": "Stores the chemical signal until fusion releases it",
+     "x": 274,
+     "y": 130,
+     "lx": 130,
+     "ly": 85
+    },
+    {
+     "name": "Neurotransmitter",
+     "accept": [
+      "transmitter",
+      "NT",
+      "acetylcholine",
+      "ACh"
+     ],
+     "function": "Chemical messenger released into the cleft by exocytosis",
+     "x": 400,
+     "y": 140,
+     "lx": 570,
+     "ly": 95
+    },
+    {
+     "name": "Synaptobrevin",
+     "accept": [
+      "VAMP",
+      "v-SNARE",
+      "vesicle SNARE"
+     ],
+     "function": "SNARE protein anchored in the storage sac, not the cell surface",
+     "x": 352,
+     "y": 300,
+     "lx": 150,
+     "ly": 290
+    },
+    {
+     "name": "Syntaxin",
+     "accept": [
+      "syntaxin-1",
+      "syntaxin 1"
+     ],
+     "function": "Surface-membrane SNARE drawn as a single anchored strand",
+     "x": 296,
+     "y": 400,
+     "lx": 240,
+     "ly": 458
+    },
+    {
+     "name": "SNAP-25",
+     "accept": [
+      "SNAP25",
+      "SNAP 25"
+     ],
+     "function": "Surface-membrane SNARE drawn as a doubled loop",
+     "x": 446,
+     "y": 380,
+     "lx": 450,
+     "ly": 458
+    },
+    {
+     "name": "Synaptotagmin",
+     "accept": [
+      "calcium sensor",
+      "Ca2+ sensor",
+      "synaptotagmin-1"
+     ],
+     "function": "Sensor on the storage sac that binds the trigger ion to start fusion",
+     "x": 502,
+     "y": 308,
+     "lx": 640,
+     "ly": 240
+    },
+    {
+     "name": "Ca2+",
+     "accept": [
+      "calcium",
+      "Ca",
+      "calcium ion",
+      "calcium ions",
+      "Ca++"
+     ],
+     "function": "Trigger ion; its entry raises the probability of fusion",
+     "x": 572,
+     "y": 336,
+     "lx": 705,
+     "ly": 320
+    },
+    {
+     "name": "Voltage-gated Ca2+ channel",
+     "accept": [
+      "voltage-gated calcium channel",
+      "calcium channel",
+      "Ca2+ channel",
+      "Ca channel",
+      "VGCC",
+      "voltage gated calcium channel"
+     ],
+     "function": "Opens when the nerve ending depolarizes",
+     "x": 628,
+     "y": 404,
+     "lx": 720,
+     "ly": 455
+    },
+    {
+     "name": "Presynaptic membrane",
+     "accept": [
+      "presynaptic plasma membrane",
+      "plasma membrane",
+      "terminal membrane",
+      "presynaptic terminal membrane"
+     ],
+     "function": "Surface the storage sac merges with during exocytosis",
+     "x": 120,
+     "y": 402,
+     "lx": 100,
+     "ly": 345
+    }
+   ]
+  },
+  {
+   "title": "Electrical synapse and postsynaptic receptor types (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/><defs><marker id=\"b9r\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto-start-reverse\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#dc2626\"/></marker><marker id=\"b9o\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#d97706\"/></marker><marker id=\"b9b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#0891b2\"/></marker><marker id=\"b9g\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0 0 L8 4 L0 8 Z\" fill=\"#16a34a\"/></marker></defs><rect x=\"30\" y=\"60\" width=\"290\" height=\"158\" rx=\"14\" fill=\"#f5e6c8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"30\" y=\"252\" width=\"290\" height=\"158\" rx=\"14\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"85\" y=\"202\" width=\"30\" height=\"31\" fill=\"#60a5fa\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><rect x=\"85\" y=\"237\" width=\"30\" height=\"31\" fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><line x1=\"100\" y1=\"204\" x2=\"100\" y2=\"266\" stroke=\"#fff\" stroke-width=\"4\"/><rect x=\"160\" y=\"202\" width=\"30\" height=\"31\" fill=\"#60a5fa\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><rect x=\"160\" y=\"237\" width=\"30\" height=\"31\" fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><line x1=\"175\" y1=\"204\" x2=\"175\" y2=\"266\" stroke=\"#fff\" stroke-width=\"4\"/><rect x=\"235\" y=\"202\" width=\"30\" height=\"31\" fill=\"#60a5fa\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><rect x=\"235\" y=\"237\" width=\"30\" height=\"31\" fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><line x1=\"250\" y1=\"204\" x2=\"250\" y2=\"266\" stroke=\"#fff\" stroke-width=\"4\"/><line x1=\"175\" y1=\"140\" x2=\"175\" y2=\"335\" stroke=\"#dc2626\" stroke-width=\"3\" marker-end=\"url(#b9r)\" marker-start=\"url(#b9r)\"/><path d=\"M272 202 L282 202 L282 268 L272 268\" fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"2\"/><text x=\"44\" y=\"86\" font-size=\"15\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\">Cell 1</text><text x=\"44\" y=\"398\" font-size=\"15\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\">Cell 2</text><text x=\"30\" y=\"40\" font-size=\"16\" font-weight=\"700\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\">Electrical synapse</text><text x=\"400\" y=\"40\" font-size=\"16\" font-weight=\"700\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\">Chemical synapse: receiving membrane</text><line x1=\"360\" y1=\"30\" x2=\"360\" y2=\"480\" stroke=\"#a8a29e\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><rect x=\"390\" y=\"200\" width=\"390\" height=\"24\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"452\" y=\"186\" width=\"13\" height=\"52\" fill=\"#2563eb\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/><rect x=\"473\" y=\"186\" width=\"13\" height=\"52\" fill=\"#2563eb\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/><circle cx=\"469\" cy=\"180\" r=\"6\" fill=\"#7c3aed\"/><line x1=\"469\" y1=\"196\" x2=\"469\" y2=\"290\" stroke=\"#0891b2\" stroke-width=\"2.5\" marker-end=\"url(#b9b)\"/><circle cx=\"458\" cy=\"262\" r=\"4\" fill=\"#06b6d4\"/><circle cx=\"480\" cy=\"276\" r=\"4\" fill=\"#06b6d4\"/><circle cx=\"462\" cy=\"300\" r=\"4\" fill=\"#06b6d4\"/><path d=\"M590 182 L590 236 Q595 246 600 236 L600 188 Q605 178 610 188 L610 236 Q615 246 620 236 L620 188 Q625 178 630 188 L630 236 Q635 246 640 236 L640 188 Q645 178 650 188 L650 236\" fill=\"none\" stroke=\"#9333ea\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"620\" cy=\"174\" r=\"6\" fill=\"#7c3aed\"/><ellipse cx=\"612\" cy=\"262\" rx=\"18\" ry=\"13\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"2\"/><ellipse cx=\"640\" cy=\"266\" rx=\"12\" ry=\"10\" fill=\"#fbbf24\" stroke=\"#92400e\" stroke-width=\"2\"/><ellipse cx=\"656\" cy=\"276\" rx=\"8\" ry=\"7\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2\"/><line x1=\"640\" y1=\"284\" x2=\"664\" y2=\"318\" stroke=\"#16a34a\" stroke-width=\"2.5\" marker-end=\"url(#b9g)\"/><circle cx=\"672\" cy=\"334\" r=\"12\" fill=\"#bbf7d0\" stroke=\"#16a34a\" stroke-width=\"2\"/><line x1=\"679\" y1=\"346\" x2=\"696\" y2=\"376\" stroke=\"#16a34a\" stroke-width=\"2.5\" marker-end=\"url(#b9g)\"/><circle cx=\"703\" cy=\"392\" r=\"12\" fill=\"#bbf7d0\" stroke=\"#16a34a\" stroke-width=\"2\"/><line x1=\"696\" y1=\"404\" x2=\"668\" y2=\"440\" stroke=\"#16a34a\" stroke-width=\"2.5\" marker-end=\"url(#b9g)\"/><line x1=\"710\" y1=\"404\" x2=\"734\" y2=\"440\" stroke=\"#16a34a\" stroke-width=\"2.5\" marker-end=\"url(#b9g)\"/><text x=\"622\" y=\"462\" font-size=\"13\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\">ion channels</text><text x=\"716\" y=\"462\" font-size=\"13\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\">enzymes</text><circle cx=\"535\" cy=\"120\" r=\"6\" fill=\"#7c3aed\"/><circle cx=\"552\" cy=\"138\" r=\"6\" fill=\"#7c3aed\"/><circle cx=\"528\" cy=\"146\" r=\"6\" fill=\"#7c3aed\"/><circle cx=\"560\" cy=\"112\" r=\"6\" fill=\"#7c3aed\"/><circle cx=\"690\" cy=\"120\" r=\"6\" fill=\"#7c3aed\"/><circle cx=\"708\" cy=\"140\" r=\"6\" fill=\"#7c3aed\"/><text x=\"400\" y=\"80\" font-size=\"14\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\">Outside (cleft side)</text><text x=\"400\" y=\"480\" font-size=\"14\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\">Inside the receiving cell</text>",
+   "labels": [
+    {
+     "name": "Connexon",
+     "accept": [
+      "connexons",
+      "hemichannel",
+      "connexin hemichannel"
+     ],
+     "function": "Half-channel in one membrane that aligns with a partner",
+     "x": 100,
+     "y": 216,
+     "lx": 100,
+     "ly": 128
+    },
+    {
+     "name": "Gap-junction channel",
+     "accept": [
+      "gap junction",
+      "gap junction channel",
+      "gap-junction",
+      "gap junctions"
+     ],
+     "function": "Joins two cells directly for rapid, synchronized signaling",
+     "x": 282,
+     "y": 235,
+     "lx": 250,
+     "ly": 450
+    },
+    {
+     "name": "Ionic current",
+     "accept": [
+      "ion flow",
+      "ionic flow",
+      "current",
+      "ion current",
+      "ions"
+     ],
+     "function": "Passes straight from cell to cell, often in both directions",
+     "x": 175,
+     "y": 310,
+     "lx": 100,
+     "ly": 450
+    },
+    {
+     "name": "Neurotransmitter",
+     "accept": [
+      "transmitter",
+      "NT"
+     ],
+     "function": "Chemical messenger; its effect depends on what it binds",
+     "x": 552,
+     "y": 138,
+     "lx": 600,
+     "ly": 90
+    },
+    {
+     "name": "Ionotropic receptor",
+     "accept": [
+      "ionotropic",
+      "ligand-gated ion channel",
+      "ligand gated ion channel"
+     ],
+     "function": "Ligand-opened pore; rapid, brief conductance change",
+     "x": 458,
+     "y": 212,
+     "lx": 440,
+     "ly": 130
+    },
+    {
+     "name": "Metabotropic receptor",
+     "accept": [
+      "metabotropic",
+      "GPCR",
+      "G protein-coupled receptor",
+      "G protein coupled receptor"
+     ],
+     "function": "No pore; slower, longer-lasting responses",
+     "x": 640,
+     "y": 212,
+     "lx": 735,
+     "ly": 165
+    },
+    {
+     "name": "G protein",
+     "accept": [
+      "G-protein",
+      "G proteins",
+      "heterotrimeric G protein"
+     ],
+     "function": "First intracellular element activated after binding",
+     "x": 612,
+     "y": 262,
+     "lx": 520,
+     "ly": 330
+    },
+    {
+     "name": "Intracellular signaling pathway",
+     "accept": [
+      "intracellular signaling",
+      "signaling pathway",
+      "second messenger",
+      "second messengers",
+      "second messenger pathway",
+      "signaling cascade",
+      "intracellular pathway"
+     ],
+     "function": "Multistep cascade that amplifies and can outlast binding",
+     "x": 672,
+     "y": 334,
+     "lx": 750,
+     "ly": 320
+    }
+   ]
+  }
+ ]
+}

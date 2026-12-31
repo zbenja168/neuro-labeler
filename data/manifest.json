@@ -1,0 +1,186 @@
+[
+ {
+  "num": 1,
+  "week": 1,
+  "session": 1,
+  "title": "Organizing the Nervous System",
+  "diagrams": 3,
+  "labels": 23
+ },
+ {
+  "num": 2,
+  "week": 1,
+  "session": 1,
+  "title": "Development of the Nervous System",
+  "diagrams": 3,
+  "labels": 24
+ },
+ {
+  "num": 3,
+  "week": 1,
+  "session": 1,
+  "title": "Congenital Disorders of the Central Nervous System",
+  "diagrams": 3,
+  "labels": 24
+ },
+ {
+  "num": 4,
+  "week": 1,
+  "session": 1,
+  "title": "Cerebral Palsy (CP)",
+  "diagrams": 2,
+  "labels": 16
+ },
+ {
+  "num": 6,
+  "week": 1,
+  "session": 2,
+  "title": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+  "diagrams": 3,
+  "labels": 23
+ },
+ {
+  "num": 7,
+  "week": 1,
+  "session": 2,
+  "title": "Myelin and Axonal Conduction",
+  "diagrams": 2,
+  "labels": 15
+ },
+ {
+  "num": 8,
+  "week": 1,
+  "session": 2,
+  "title": "Neuronal Integration",
+  "diagrams": 3,
+  "labels": 26
+ },
+ {
+  "num": 9,
+  "week": 1,
+  "session": 2,
+  "title": "Synaptic Transmission",
+  "diagrams": 3,
+  "labels": 27
+ },
+ {
+  "num": 10,
+  "week": 1,
+  "session": 3,
+  "title": "Cerebral Hemispheres: Structures and Functions",
+  "diagrams": 3,
+  "labels": 35
+ },
+ {
+  "num": 11,
+  "week": 1,
+  "session": 3,
+  "title": "Introduction to Neuroimaging",
+  "diagrams": 3,
+  "labels": 19
+ },
+ {
+  "num": 12,
+  "week": 2,
+  "session": 1,
+  "title": "Ascending Somatosensory Pathways",
+  "diagrams": 2,
+  "labels": 21
+ },
+ {
+  "num": 13,
+  "week": 2,
+  "session": 1,
+  "title": "Descending Motor Pathways",
+  "diagrams": 3,
+  "labels": 26
+ },
+ {
+  "num": 14,
+  "week": 2,
+  "session": 1,
+  "title": "Signs of Upper and Lower Motor Neuron Lesions",
+  "diagrams": 1,
+  "labels": 11
+ },
+ {
+  "num": 15,
+  "week": 2,
+  "session": 1,
+  "title": "Spinal Reflexes",
+  "diagrams": 2,
+  "labels": 16
+ },
+ {
+  "num": 16,
+  "week": 2,
+  "session": 1,
+  "title": "Cerebrospinal Blood Supply",
+  "diagrams": 3,
+  "labels": 32
+ },
+ {
+  "num": 17,
+  "week": 2,
+  "session": 2,
+  "title": "Functional Organization of the Autonomic Nervous System",
+  "diagrams": 3,
+  "labels": 26
+ },
+ {
+  "num": 18,
+  "week": 2,
+  "session": 2,
+  "title": "Somatosensory Encoding and Perception",
+  "diagrams": 3,
+  "labels": 19
+ },
+ {
+  "num": 19,
+  "week": 2,
+  "session": 2,
+  "title": "Nociception and Ascending Pain Transmission",
+  "diagrams": 2,
+  "labels": 19
+ },
+ {
+  "num": 20,
+  "week": 2,
+  "session": 2,
+  "title": "Pain Modulation and Altered Pain Processing",
+  "diagrams": 2,
+  "labels": 19
+ },
+ {
+  "num": 21,
+  "week": 2,
+  "session": 3,
+  "title": "Peripheral Neuropathy",
+  "diagrams": 2,
+  "labels": 14
+ },
+ {
+  "num": 22,
+  "week": 2,
+  "session": 3,
+  "title": "SSRI & SNRI Medications",
+  "diagrams": 2,
+  "labels": 16
+ },
+ {
+  "num": 23,
+  "week": 2,
+  "session": 3,
+  "title": "Local Anesthetics",
+  "diagrams": 2,
+  "labels": 16
+ },
+ {
+  "num": 25,
+  "week": 2,
+  "session": 3,
+  "title": "Spinal Cord Lesions",
+  "diagrams": 3,
+  "labels": 19
+ }
+]

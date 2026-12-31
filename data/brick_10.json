@@ -1,0 +1,421 @@
+{
+ "brick": 10,
+ "title": "Cerebral Hemispheres: Structures and Functions",
+ "diagrams": [
+  {
+   "title": "Cerebral hemisphere, left lateral view (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/>\n<path d=\"M 500 380 C 505 420, 512 455, 520 490 L 560 490 C 548 450, 545 415, 548 380 Z\" fill=\"#e9dccb\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/>\n<ellipse cx=\"610\" cy=\"392\" rx=\"85\" ry=\"44\" fill=\"#e9dccb\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/>\n<path d=\"M 540 385 Q 610 365 680 385 M 535 400 Q 610 382 688 400 M 545 415 Q 610 400 678 415\" fill=\"none\" stroke=\"#b9a78c\" stroke-width=\"1.5\"/>\n<path d=\"M 400 62 C 300 50, 150 110, 125 215 C 112 275, 180 315, 285 310 L 365 286 C 385 200, 380 130, 400 62 Z\" fill=\"#f4c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<path d=\"M 400 62 C 480 55, 560 75, 612 115 L 596 240 L 540 235 L 365 286 C 385 200, 380 130, 400 62 Z\" fill=\"#c9dcf2\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<path d=\"M 612 115 C 680 160, 700 250, 660 310 C 640 335, 600 345, 578 335 L 596 240 Z\" fill=\"#d9c9ec\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<path d=\"M 285 312 L 540 237 L 596 240 L 578 335 C 520 380, 420 410, 330 400 C 270 392, 250 340, 285 312 Z\" fill=\"#cfe6c4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<path d=\"M 400 62 C 380 130, 385 200, 365 286 L 328 297 C 348 205, 340 130, 358 64 Z\" fill=\"#e88f7a\" stroke=\"#9a3412\" stroke-width=\"2\"/>\n<path d=\"M 400 62 C 380 130, 385 200, 365 286 L 402 275 C 424 200, 420 130, 442 62 Z\" fill=\"#8fb4e8\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n<path d=\"M 400 62 C 380 130, 385 200, 365 286\" fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"4\"/>\n<path d=\"M 285 311 L 540 236\" fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"5\"/>\n<path d=\"M 180 150 Q 240 130 300 150 M 165 215 Q 230 195 300 215 M 470 110 Q 520 100 570 125 M 330 345 Q 430 320 540 300 M 345 375 Q 440 360 530 335 M 630 200 Q 650 240 640 290\" fill=\"none\" stroke=\"#a08a6a\" stroke-width=\"2\"/>\n<ellipse cx=\"288\" cy=\"268\" rx=\"33\" ry=\"21\" fill=\"#b98ad6\" stroke=\"#6b21a8\" stroke-width=\"2\"/>\n<ellipse cx=\"512\" cy=\"278\" rx=\"34\" ry=\"20\" fill=\"#f2b84b\" stroke=\"#a16207\" stroke-width=\"2\"/>\n<ellipse cx=\"432\" cy=\"293\" rx=\"27\" ry=\"11\" fill=\"#5fb37a\" stroke=\"#166534\" stroke-width=\"2\"/>\n<path d=\"M 510 262 C 560 190, 400 190, 300 250\" fill=\"none\" stroke=\"#6b21a8\" stroke-width=\"4\" stroke-dasharray=\"9 6\"/>\n<text x=\"30\" y=\"250\" font-size=\"16\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Anterior</text>\n<text x=\"715\" y=\"250\" font-size=\"16\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Posterior</text>\n<text x=\"30\" y=\"485\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Left lateral view (schematic)</text>",
+   "labels": [
+    {
+     "name": "Frontal lobe",
+     "accept": [
+      "frontal"
+     ],
+     "function": "Higher executive functions; contains the motor areas",
+     "x": 205,
+     "y": 185
+    },
+    {
+     "name": "Parietal lobe",
+     "accept": [
+      "parietal"
+     ],
+     "function": "Integrates touch and pain; visuospatial processing",
+     "x": 535,
+     "y": 140
+    },
+    {
+     "name": "Temporal lobe",
+     "accept": [
+      "temporal"
+     ],
+     "function": "Processes hearing, emotion and memories",
+     "x": 340,
+     "y": 362
+    },
+    {
+     "name": "Occipital lobe",
+     "accept": [
+      "occipital"
+     ],
+     "function": "Major visual processing center",
+     "x": 645,
+     "y": 240
+    },
+    {
+     "name": "Central sulcus",
+     "accept": [
+      "central fissure",
+      "rolandic fissure",
+      "sulcus of rolando"
+     ],
+     "function": "Uninterrupted groove dividing motor strip from sensory strip",
+     "x": 392,
+     "y": 100,
+     "lx": 400,
+     "ly": 28
+    },
+    {
+     "name": "Lateral (Sylvian) fissure",
+     "accept": [
+      "lateral fissure",
+      "sylvian fissure",
+      "lateral sulcus",
+      "sylvian sulcus"
+     ],
+     "function": "Deep groove hiding the insula; taste and smell cortices lie within",
+     "x": 318,
+     "y": 301,
+     "lx": 215,
+     "ly": 395
+    },
+    {
+     "name": "Precentral gyrus",
+     "accept": [
+      "primary motor cortex",
+      "motor cortex",
+      "motor strip",
+      "m1"
+     ],
+     "function": "Upper motor neurons for voluntary movement of the opposite side",
+     "x": 356,
+     "y": 180,
+     "lx": 285,
+     "ly": 32
+    },
+    {
+     "name": "Postcentral gyrus",
+     "accept": [
+      "primary somatosensory cortex",
+      "somatosensory cortex",
+      "sensory strip",
+      "s1"
+     ],
+     "function": "Conscious touch from the opposite side; large hand and lip areas",
+     "x": 411,
+     "y": 180,
+     "lx": 515,
+     "ly": 30
+    },
+    {
+     "name": "Broca area",
+     "accept": [
+      "broca's area",
+      "brocas area",
+      "broca"
+     ],
+     "function": "Speech production; damage gives nonfluent speech, intact comprehension",
+     "x": 288,
+     "y": 270,
+     "lx": 120,
+     "ly": 340
+    },
+    {
+     "name": "Wernicke's area",
+     "accept": [
+      "wernicke area",
+      "wernickes area",
+      "wernicke"
+     ],
+     "function": "Language comprehension; damage gives fluent 'word salad'",
+     "x": 512,
+     "y": 280,
+     "lx": 735,
+     "ly": 330
+    },
+    {
+     "name": "Auditory area",
+     "accept": [
+      "primary auditory cortex",
+      "auditory cortex"
+     ],
+     "function": "Receives sound information for conscious hearing",
+     "x": 432,
+     "y": 294,
+     "lx": 425,
+     "ly": 448
+    },
+    {
+     "name": "Arcuate fasciculus",
+     "accept": [
+      "arcuate"
+     ],
+     "function": "White-matter connection between the two language areas",
+     "x": 461,
+     "y": 207
+    }
+   ]
+  },
+  {
+   "title": "Meninges and spaces, coronal section at the vertex (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/>\n<rect x=\"40\" y=\"42\" width=\"720\" height=\"30\" fill=\"#f1d3b3\" stroke=\"#a8754a\" stroke-width=\"2\"/>\n<rect x=\"40\" y=\"72\" width=\"720\" height=\"50\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<rect x=\"40\" y=\"156\" width=\"720\" height=\"60\" fill=\"#bfdbfe\"/>\n<rect x=\"380\" y=\"200\" width=\"40\" height=\"300\" fill=\"#bfdbfe\"/>\n<g><path d=\"M 40 500 L 40 215 Q 80 195 120 212 Q 135 240 150 212 Q 200 192 250 212 Q 265 240 280 212 Q 330 195 370 210 Q 382 216 382 240 L 382 500 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/><path d=\"M 68 500 L 68 252 Q 210 228 356 252 L 356 500 Z\" fill=\"#f5f0e1\" stroke=\"none\"/><path d=\"M 40 215 Q 80 195 120 212 Q 135 240 150 212 Q 200 192 250 212 Q 265 240 280 212 Q 330 195 370 210 Q 382 216 382 240 L 382 500\" fill=\"none\" stroke=\"#be185d\" stroke-width=\"3.5\"/></g><g transform=\"translate(800,0) scale(-1,1)\"><path d=\"M 40 500 L 40 215 Q 80 195 120 212 Q 135 240 150 212 Q 200 192 250 212 Q 265 240 280 212 Q 330 195 370 210 Q 382 216 382 240 L 382 500 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/><path d=\"M 68 500 L 68 252 Q 210 228 356 252 L 356 500 Z\" fill=\"#f5f0e1\" stroke=\"none\"/><path d=\"M 40 215 Q 80 195 120 212 Q 135 240 150 212 Q 200 192 250 212 Q 265 240 280 212 Q 330 195 370 210 Q 382 216 382 240 L 382 500\" fill=\"none\" stroke=\"#be185d\" stroke-width=\"3.5\"/></g>\n<line x1=\"70\" y1=\"156\" x2=\"78\" y2=\"200\" stroke=\"#8b7fd1\" stroke-width=\"1.5\"/><line x1=\"110\" y1=\"156\" x2=\"104\" y2=\"208\" stroke=\"#8b7fd1\" stroke-width=\"1.5\"/><line x1=\"170\" y1=\"156\" x2=\"176\" y2=\"200\" stroke=\"#8b7fd1\" stroke-width=\"1.5\"/><line x1=\"235\" y1=\"156\" x2=\"230\" y2=\"206\" stroke=\"#8b7fd1\" stroke-width=\"1.5\"/><line x1=\"310\" y1=\"156\" x2=\"316\" y2=\"198\" stroke=\"#8b7fd1\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"156\" x2=\"346\" y2=\"204\" stroke=\"#8b7fd1\" stroke-width=\"1.5\"/><line x1=\"450\" y1=\"156\" x2=\"455\" y2=\"204\" stroke=\"#8b7fd1\" stroke-width=\"1.5\"/><line x1=\"490\" y1=\"156\" x2=\"484\" y2=\"199\" stroke=\"#8b7fd1\" stroke-width=\"1.5\"/><line x1=\"590\" y1=\"156\" x2=\"596\" y2=\"200\" stroke=\"#8b7fd1\" stroke-width=\"1.5\"/><line x1=\"640\" y1=\"156\" x2=\"634\" y2=\"205\" stroke=\"#8b7fd1\" stroke-width=\"1.5\"/><line x1=\"700\" y1=\"156\" x2=\"706\" y2=\"200\" stroke=\"#8b7fd1\" stroke-width=\"1.5\"/><line x1=\"735\" y1=\"156\" x2=\"730\" y2=\"206\" stroke=\"#8b7fd1\" stroke-width=\"1.5\"/>\n<rect x=\"40\" y=\"145\" width=\"720\" height=\"11\" fill=\"#c4b5fd\" stroke=\"#6d5fc7\" stroke-width=\"2\"/>\n<rect x=\"40\" y=\"139\" width=\"720\" height=\"6\" fill=\"#ffffff\" stroke=\"none\"/>\n<rect x=\"40\" y=\"122\" width=\"720\" height=\"17\" fill=\"#f0e6cf\" stroke=\"#a8a29e\" stroke-width=\"2.5\"/>\n<rect x=\"394\" y=\"160\" width=\"12\" height=\"262\" fill=\"#f0e6cf\" stroke=\"#a8a29e\" stroke-width=\"2.5\"/>\n<polygon points=\"366,123 434,123 400,170\" fill=\"#2563eb\" stroke=\"#a8a29e\" stroke-width=\"3\"/>\n<path d=\"M 215 204 C 225 165, 300 150, 376 134\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<circle cx=\"620\" cy=\"121\" r=\"9\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/>\n<circle cx=\"535\" cy=\"204\" r=\"9\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/>\n<text x=\"48\" y=\"62\" font-size=\"14\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Scalp</text>\n<text x=\"436\" y=\"470\" font-size=\"14\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Midline</text>\n<text x=\"80\" y=\"480\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Coronal section at the vertex (schematic)</text>",
+   "labels": [
+    {
+     "name": "Skull",
+     "accept": [
+      "skull bone",
+      "bone",
+      "calvaria",
+      "cranium"
+     ],
+     "function": "Bony case; its inner surface is tightly adherent to the outer meninx",
+     "x": 130,
+     "y": 97
+    },
+    {
+     "name": "Dura mater",
+     "accept": [
+      "dura"
+     ],
+     "function": "Thickest outer layer, derived from mesoderm",
+     "x": 250,
+     "y": 130,
+     "lx": 235,
+     "ly": 20
+    },
+    {
+     "name": "Dural venous sinus",
+     "accept": [
+      "superior sagittal sinus",
+      "venous sinus",
+      "dural sinus",
+      "sss"
+     ],
+     "function": "Venous channel formed where the outer meningeal layer splits in two",
+     "x": 400,
+     "y": 140,
+     "lx": 370,
+     "ly": 20
+    },
+    {
+     "name": "Subdural space",
+     "accept": [
+      "subdural"
+     ],
+     "function": "Potential space filled by venous blood after a fall in the elderly",
+     "x": 505,
+     "y": 142,
+     "lx": 500,
+     "ly": 20
+    },
+    {
+     "name": "Meningeal artery",
+     "accept": [
+      "middle meningeal artery",
+      "mma"
+     ],
+     "function": "Tearing causes hemorrhage between bone and the outermost meninx",
+     "x": 620,
+     "y": 121,
+     "lx": 625,
+     "ly": 20
+    },
+    {
+     "name": "Arachnoid mater",
+     "accept": [
+      "arachnoid"
+     ],
+     "function": "Spider web-like middle layer derived from neural crest",
+     "x": 705,
+     "y": 150,
+     "lx": 745,
+     "ly": 20
+    },
+    {
+     "name": "Subarachnoid space",
+     "accept": [
+      "subarachnoid",
+      "sas"
+     ],
+     "function": "CSF-filled; site of bleeding from a ruptured aneurysm",
+     "x": 85,
+     "y": 180
+    },
+    {
+     "name": "Bridging vein",
+     "accept": [
+      "bridging veins"
+     ],
+     "function": "Tears when the brain shifts in a fall, especially with atrophy",
+     "x": 271,
+     "y": 160,
+     "lx": 165,
+     "ly": 310
+    },
+    {
+     "name": "Pia mater",
+     "accept": [
+      "pia"
+     ],
+     "function": "Thin innermost layer adhering tightly to the brain surface",
+     "x": 328,
+     "y": 203,
+     "lx": 300,
+     "ly": 370
+    },
+    {
+     "name": "Falx cerebri",
+     "accept": [
+      "falx"
+     ],
+     "function": "Midline septum; the cingulate gyrus can herniate beneath it",
+     "x": 400,
+     "y": 320
+    },
+    {
+     "name": "Cerebral artery",
+     "accept": [
+      "cerebral blood vessel",
+      "cerebral vessel",
+      "cortical artery"
+     ],
+     "function": "Surface vessel in CSF; its rupture causes thunderclap headache",
+     "x": 535,
+     "y": 204,
+     "lx": 560,
+     "ly": 330
+    }
+   ]
+  },
+  {
+   "title": "Midline structures, medial view of hemisected brain (schematic)",
+   "viewBox": "0 0 800 520",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"520\" fill=\"#f8f5ee\"/>\n<ellipse cx=\"620\" cy=\"412\" rx=\"85\" ry=\"60\" fill=\"#e9dccb\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/>\n<path d=\"M 545 412 L 690 412 M 560 412 L 640 370 M 580 412 L 660 450 M 570 412 L 610 365 M 585 412 L 620 462\" fill=\"none\" stroke=\"#b9a78c\" stroke-width=\"2\"/>\n<path d=\"M 110 250 C 95 120, 250 45, 420 50 C 590 52, 705 140, 690 270 C 684 325, 630 345, 575 330 C 540 318, 520 300, 470 305 C 400 312, 330 345, 250 335 C 170 328, 115 300, 110 250 Z\" fill=\"#ead9c6\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<path d=\"M 180 120 Q 260 80 350 85 M 150 200 Q 170 170 205 160 M 450 85 Q 520 90 570 120 M 640 180 Q 660 230 645 290 M 150 280 Q 190 300 240 305\" fill=\"none\" stroke=\"#b9a78c\" stroke-width=\"2\"/>\n<path d=\"M 262 285 C 215 255, 215 160, 320 148 C 405 135, 500 145, 535 205 C 548 228, 542 250, 528 258\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"31\" stroke-linecap=\"round\"/>\n<path d=\"M 262 285 C 215 255, 215 160, 320 148 C 405 135, 500 145, 535 205 C 548 228, 542 250, 528 258\" fill=\"none\" stroke=\"#e9a48c\" stroke-width=\"27\" stroke-linecap=\"round\"/>\n<polygon points=\"296,256 300,205 340,190 420,186 470,205 420,208 375,225 350,262 345,285\" fill=\"#dbe4ff\" stroke=\"#8b9bd6\" stroke-width=\"1.5\"/>\n<path d=\"M 480 238 C 430 200, 360 212, 345 290\" fill=\"none\" stroke=\"#a8a29e\" stroke-width=\"5\"/>\n<path d=\"M 285 262 C 250 250, 255 190, 320 180 C 400 168, 470 175, 505 215 C 515 232, 505 245, 492 245\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"25\" stroke-linecap=\"round\"/>\n<path d=\"M 285 262 C 250 250, 255 190, 320 180 C 400 168, 470 175, 505 215 C 515 232, 505 245, 492 245\" fill=\"none\" stroke=\"#fbf7ea\" stroke-width=\"20\" stroke-linecap=\"round\"/>\n<path d=\"M 620 97 C 610 150, 597 200, 585 252\" fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"4\"/>\n<ellipse cx=\"430\" cy=\"274\" rx=\"50\" ry=\"28\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/>\n<ellipse cx=\"365\" cy=\"311\" rx=\"28\" ry=\"16\" fill=\"#86c99a\" stroke=\"#166534\" stroke-width=\"2\"/>\n<line x1=\"348\" y1=\"324\" x2=\"312\" y2=\"350\" stroke=\"#166534\" stroke-width=\"4\"/>\n<circle cx=\"302\" cy=\"360\" r=\"14\" fill=\"#f2b84b\" stroke=\"#a16207\" stroke-width=\"2\"/>\n<ellipse cx=\"496\" cy=\"279\" rx=\"10\" ry=\"6\" fill=\"#b98ad6\" stroke=\"#6b21a8\" stroke-width=\"2\"/>\n<polygon points=\"500,346 547,388 507,442\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n<path d=\"M 425 305 L 510 298 L 522 345 L 432 348 Z\" fill=\"#cfe0b8\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/>\n<circle cx=\"519\" cy=\"312\" r=\"9\" fill=\"#cfe0b8\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/>\n<circle cx=\"524\" cy=\"333\" r=\"9\" fill=\"#cfe0b8\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/>\n<path d=\"M 488 300 L 500 346\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5\"/>\n<path d=\"M 432 348 L 500 346 L 506 420 L 440 418 C 388 410, 388 356, 432 348 Z\" fill=\"#f3d58a\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/>\n<path d=\"M 440 418 L 506 420 L 507 442 L 500 508 L 456 508 Z\" fill=\"#e7b6a6\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/>\n<text x=\"25\" y=\"250\" font-size=\"16\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Anterior</text>\n<text x=\"715\" y=\"250\" font-size=\"16\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Posterior</text>\n<text x=\"650\" y=\"495\" font-size=\"14\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Cerebellum</text>\n<text x=\"25\" y=\"505\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Medial view, hemisected brain (schematic)</text>",
+   "labels": [
+    {
+     "name": "Corpus callosum",
+     "accept": [
+      "callosum"
+     ],
+     "function": "Largest commissure; most communication between the hemispheres",
+     "x": 400,
+     "y": 175,
+     "lx": 420,
+     "ly": 100
+    },
+    {
+     "name": "Cingulate gyrus",
+     "accept": [
+      "cingulate",
+      "cingulate cortex"
+     ],
+     "function": "Limbic cortex; pushed under the falx in subfalcine herniation",
+     "x": 300,
+     "y": 151,
+     "lx": 150,
+     "ly": 45
+    },
+    {
+     "name": "Septum pellucidum",
+     "accept": [
+      "septum"
+     ],
+     "function": "Thin membrane separating the two lateral ventricles",
+     "x": 335,
+     "y": 222,
+     "lx": 195,
+     "ly": 292
+    },
+    {
+     "name": "Thalamus",
+     "accept": [
+      "thalami"
+     ],
+     "function": "Paired deep gray mass of the diencephalon",
+     "x": 432,
+     "y": 274
+    },
+    {
+     "name": "Hypothalamus",
+     "accept": [],
+     "function": "Its embryonic outgrowth forms the posterior lobe of the gland below",
+     "x": 362,
+     "y": 312,
+     "lx": 180,
+     "ly": 385
+    },
+    {
+     "name": "Pituitary gland",
+     "accept": [
+      "pituitary",
+      "hypophysis"
+     ],
+     "function": "Midline gland with dual origin: oral ectoderm and diencephalon",
+     "x": 302,
+     "y": 361,
+     "lx": 290,
+     "ly": 455
+    },
+    {
+     "name": "Pineal gland",
+     "accept": [
+      "pineal",
+      "pineal body"
+     ],
+     "function": "Unpaired midline gland at the back of the diencephalon",
+     "x": 497,
+     "y": 279,
+     "lx": 605,
+     "ly": 292
+    },
+    {
+     "name": "Tectum",
+     "accept": [
+      "midbrain tectum",
+      "colliculi",
+      "superior and inferior colliculi"
+     ],
+     "function": "Roof of the midbrain bearing superior and inferior colliculi",
+     "x": 520,
+     "y": 314,
+     "lx": 715,
+     "ly": 350
+    },
+    {
+     "name": "Cerebral aqueduct",
+     "accept": [
+      "aqueduct",
+      "aqueduct of sylvius",
+      "sylvian aqueduct"
+     ],
+     "function": "Narrow channel connecting the third and fourth ventricles",
+     "x": 491,
+     "y": 314,
+     "lx": 350,
+     "ly": 392
+    },
+    {
+     "name": "Pons",
+     "accept": [],
+     "function": "Base bulges anteriorly; fourth ventricle lies behind its tegmentum",
+     "x": 455,
+     "y": 385
+    },
+    {
+     "name": "Medulla oblongata",
+     "accept": [
+      "medulla"
+     ],
+     "function": "Caudal-most brainstem; respiratory centers, pyramids and olive",
+     "x": 479,
+     "y": 468
+    },
+    {
+     "name": "Parieto-occipital sulcus",
+     "accept": [
+      "parietooccipital sulcus",
+      "parieto occipital sulcus",
+      "parieto-occipital fissure"
+     ],
+     "function": "Anterior boundary of the visual lobe, seen best on medial view",
+     "x": 603,
+     "y": 180,
+     "lx": 740,
+     "ly": 120
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "brick": 14,
+ "title": "Signs of Upper and Lower Motor Neuron Lesions",
+ "diagrams": [
+  {
+   "title": "Two-neuron motor pathway: cortex to muscle (schematic)",
+   "viewBox": "0 0 800 640",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"640\" fill=\"#f8f5ee\"/> <text x=\"400\" y=\"24\" text-anchor=\"middle\" font-family=\"Segoe UI\" font-size=\"16\" fill=\"#3b1d0a\">Brain (coronal schematic)</text> <!-- brain --> <ellipse cx=\"400\" cy=\"135\" rx=\"215\" ry=\"100\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/> <ellipse cx=\"400\" cy=\"140\" rx=\"193\" ry=\"80\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"1.5\"/> <line x1=\"400\" y1=\"36\" x2=\"400\" y2=\"120\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <!-- deep gray nuclei, the gap between each pair is the passage --> <ellipse cx=\"282\" cy=\"160\" rx=\"30\" ry=\"21\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <ellipse cx=\"356\" cy=\"166\" rx=\"26\" ry=\"19\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <ellipse cx=\"518\" cy=\"160\" rx=\"30\" ry=\"21\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <ellipse cx=\"444\" cy=\"166\" rx=\"26\" ry=\"19\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <!-- brainstem --> <rect x=\"366\" y=\"212\" width=\"68\" height=\"150\" rx=\"10\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/> <line x1=\"366\" y1=\"258\" x2=\"434\" y2=\"258\" stroke=\"#a8a29e\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/> <line x1=\"366\" y1=\"306\" x2=\"434\" y2=\"306\" stroke=\"#a8a29e\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/> <line x1=\"400\" y1=\"212\" x2=\"400\" y2=\"362\" stroke=\"#a8a29e\" stroke-width=\"1\" stroke-dasharray=\"2 5\"/> <text x=\"352\" y=\"290\" text-anchor=\"end\" font-family=\"Segoe UI\" font-size=\"14\" fill=\"#3b1d0a\">Brainstem</text> <!-- first neuron --> <path d=\"M286,62 L319,163 L383,222 L383,318 L417,346 L417,362\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linejoin=\"round\"/> <circle cx=\"286\" cy=\"56\" r=\"10\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/> <!-- spinal cord cross-section --> <text x=\"250\" y=\"398\" text-anchor=\"middle\" font-family=\"Segoe UI\" font-size=\"14\" fill=\"#3b1d0a\">Posterior</text> <text x=\"250\" y=\"578\" text-anchor=\"middle\" font-family=\"Segoe UI\" font-size=\"14\" fill=\"#3b1d0a\">Anterior</text> <text x=\"130\" y=\"476\" text-anchor=\"middle\" font-family=\"Segoe UI\" font-size=\"15\" fill=\"#3b1d0a\">Spinal cord</text> <text x=\"130\" y=\"496\" text-anchor=\"middle\" font-family=\"Segoe UI\" font-size=\"14\" fill=\"#3b1d0a\">(cross-section)</text> <ellipse cx=\"400\" cy=\"472\" rx=\"122\" ry=\"80\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/> <path d=\"M400,462 C385,455 372,432 355,418 C345,410 338,424 349,440 C360,455 352,470 345,485 C333,512 345,532 366,526 C386,520 390,490 400,482 C410,490 414,520 434,526 C455,532 467,512 455,485 C448,470 440,455 451,440 C462,424 455,410 445,418 C428,432 415,455 400,462 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <ellipse cx=\"489\" cy=\"462\" rx=\"15\" ry=\"22\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2.5\"/> <path d=\"M480,478 L450,502\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/> <!-- sensory root with ganglion --> <path d=\"M449,420 C470,388 540,378 578,408 C604,432 622,468 640,498\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"6\"/> <ellipse cx=\"580\" cy=\"410\" rx=\"17\" ry=\"12\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"2.5\"/> <path d=\"M417,362 C420,400 489,395 489,442\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-dasharray=\"8 5\"/> <!-- second neuron --> <path d=\"M444,508 C456,566 540,596 592,560 C616,542 630,520 640,502\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"6\"/> <circle cx=\"444\" cy=\"506\" r=\"9\" fill=\"#ea580c\" stroke=\"#7c2d12\" stroke-width=\"2\"/> <!-- mixed nerve and muscle --> <path d=\"M638,500 L716,500\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"8\" stroke-linecap=\"round\"/> <ellipse cx=\"752\" cy=\"500\" rx=\"38\" ry=\"24\" fill=\"#e07a5f\" stroke=\"#9a3412\" stroke-width=\"3\"/> <text x=\"752\" y=\"546\" text-anchor=\"middle\" font-family=\"Segoe UI\" font-size=\"14\" fill=\"#3b1d0a\">Muscle</text>",
+   "labels": [
+    {
+     "name": "Primary motor cortex",
+     "accept": [
+      "motor cortex",
+      "M1",
+      "precentral gyrus"
+     ],
+     "function": "Houses the cell bodies of the first neuron of the two-neuron system",
+     "x": 250,
+     "y": 68,
+     "lx": 120,
+     "ly": 60
+    },
+    {
+     "name": "Upper motor neuron",
+     "accept": [
+      "UMN",
+      "upper motor neurone"
+     ],
+     "function": "Damage gives spasticity, clonus and an extensor plantar response",
+     "x": 302,
+     "y": 110,
+     "lx": 110,
+     "ly": 130
+    },
+    {
+     "name": "Posterior limb of internal capsule",
+     "accept": [
+      "internal capsule",
+      "posterior limb",
+      "posterior limb of the internal capsule",
+      "PLIC"
+     ],
+     "function": "Passage the descending fibers take between the cortex and brainstem",
+     "x": 319,
+     "y": 163,
+     "lx": 130,
+     "ly": 215
+    },
+    {
+     "name": "Medulla",
+     "accept": [
+      "medulla oblongata",
+      "decussation",
+      "pyramidal decussation",
+      "medullary decussation"
+     ],
+     "function": "Level at which the descending fibers cross to the opposite side",
+     "x": 400,
+     "y": 332,
+     "lx": 560,
+     "ly": 300
+    },
+    {
+     "name": "Lateral corticospinal tract",
+     "accept": [
+      "pyramidal tract",
+      "corticospinal tract",
+      "LCST",
+      "lateral corticospinal"
+     ],
+     "function": "Crossed fibers descending the cord; a lesion gives same-side signs",
+     "x": 494,
+     "y": 466,
+     "lx": 580,
+     "ly": 480
+    },
+    {
+     "name": "Dorsal horn",
+     "accept": [
+      "posterior horn"
+     ],
+     "function": "Gray matter containing sensory, not motor, neurons",
+     "x": 352,
+     "y": 428,
+     "lx": 255,
+     "ly": 435
+    },
+    {
+     "name": "Ventral horn",
+     "accept": [
+      "anterior horn"
+     ],
+     "function": "Gray matter where the first neuron synapses on the second",
+     "x": 356,
+     "y": 508,
+     "lx": 250,
+     "ly": 530
+    },
+    {
+     "name": "Lower motor neuron",
+     "accept": [
+      "LMN",
+      "lower motor neurone",
+      "alpha motor neuron"
+     ],
+     "function": "Talks directly to muscle; damage gives atrophy and areflexia",
+     "x": 444,
+     "y": 506,
+     "lx": 400,
+     "ly": 600
+    },
+    {
+     "name": "Dorsal root",
+     "accept": [
+      "posterior root",
+      "dorsal nerve root"
+     ],
+     "function": "Carries sensory information into the cord",
+     "x": 520,
+     "y": 386,
+     "lx": 520,
+     "ly": 345
+    },
+    {
+     "name": "Ventral root",
+     "accept": [
+      "anterior root",
+      "ventral nerve root"
+     ],
+     "function": "Where motor axons leave the cord anteriorly",
+     "x": 540,
+     "y": 580,
+     "lx": 580,
+     "ly": 615
+    },
+    {
+     "name": "Spinal nerve",
+     "accept": [
+      "mixed spinal nerve"
+     ],
+     "function": "Formed by two joining roots; exits via the intervertebral foramen",
+     "x": 680,
+     "y": 500,
+     "lx": 690,
+     "ly": 440
+    }
+   ]
+  }
+ ]
+}

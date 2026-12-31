@@ -1,0 +1,225 @@
+{
+ "brick": 15,
+ "title": "Spinal Reflexes",
+ "diagrams": [
+  {
+   "title": "Stretch and inverse stretch reflex circuits (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/><ellipse cx=\"180\" cy=\"240\" rx=\"150\" ry=\"150\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M110 150 C130 150 150 200 180 215 C210 200 230 145 250 145 C280 145 280 200 268 240 C295 275 295 335 258 348 C225 355 200 290 180 265 C160 290 135 355 102 348 C65 335 65 275 92 240 C80 200 85 150 110 150 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><rect x=\"540\" y=\"22\" width=\"120\" height=\"26\" rx=\"8\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><rect x=\"540\" y=\"438\" width=\"120\" height=\"26\" rx=\"8\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><rect x=\"588\" y=\"48\" width=\"24\" height=\"84\" fill=\"#f5f0e1\" stroke=\"#a8a29e\" stroke-width=\"2.5\"/><rect x=\"588\" y=\"352\" width=\"24\" height=\"86\" fill=\"#f5f0e1\" stroke=\"#a8a29e\" stroke-width=\"2.5\"/><ellipse cx=\"600\" cy=\"240\" rx=\"62\" ry=\"120\" fill=\"#e07a5f\" stroke=\"#9a3412\" stroke-width=\"3\"/><g stroke=\"#9a3412\" stroke-width=\"1.5\" opacity=\"0.55\" fill=\"none\"><path d=\"M565 160 C555 220 555 270 565 325\"/><path d=\"M635 160 C645 220 645 270 635 325\"/><path d=\"M648 200 C655 235 655 255 648 290\"/><path d=\"M552 200 C545 235 545 255 552 290\"/></g><path d=\"M591 92 C470 60 360 90 300 150 L250 158 C240 180 232 210 228 232\" fill=\"none\" stroke=\"#0891b2\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M587 215 C480 200 380 170 300 172 L268 172 C262 200 262 260 258 302\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M229 246 L247 304\" fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"226\" cy=\"241\" r=\"8\" fill=\"#3b1d0a\" stroke=\"#fff\" stroke-width=\"1.5\"/><path d=\"M260 324 C330 410 460 390 547 300\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M540 290 L556 310\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"255\" cy=\"318\" r=\"11\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"1.5\"/><path d=\"M284 302 C360 300 480 290 597 262\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"282\" cy=\"301\" r=\"6\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"1.5\"/><ellipse cx=\"600\" cy=\"215\" rx=\"13\" ry=\"48\" fill=\"#fde68a\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><path d=\"M596 175 L596 255 M604 175 L604 255\" stroke=\"#9a3412\" stroke-width=\"1.5\"/><path d=\"M589 204 L611 209 L589 214 L611 219 L589 224\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><ellipse cx=\"600\" cy=\"92\" rx=\"9\" ry=\"20\" fill=\"#a5f3fc\" stroke=\"#0891b2\" stroke-width=\"2.5\"/><text x=\"236\" y=\"296\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"20\" font-weight=\"700\">-</text><text x=\"266\" y=\"278\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"16\" font-weight=\"700\">+</text><g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\"><text x=\"158\" y=\"80\">Dorsal</text><text x=\"155\" y=\"412\">Ventral</text><text x=\"105\" y=\"440\">Spinal cord (cross-section)</text><text x=\"668\" y=\"40\">Bone</text><text x=\"668\" y=\"456\">Bone</text></g><text x=\"60\" y=\"478\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"13\">+ / - = effect on the next cell</text>",
+   "labels": [
+    {
+     "name": "Muscle spindle",
+     "accept": [
+      "spindle",
+      "muscle spindles"
+     ],
+     "function": "Proprioceptor that detects changes in muscle length",
+     "x": 604,
+     "y": 190,
+     "lx": 722,
+     "ly": 190
+    },
+    {
+     "name": "Group Ia afferent",
+     "accept": [
+      "Ia afferent",
+      "Ia",
+      "Ia fiber",
+      "group Ia",
+      "primary afferent",
+      "1a afferent",
+      "1a"
+     ],
+     "function": "Senses speed of stretch; synapses directly on the motor neuron",
+     "x": 433,
+     "y": 187,
+     "lx": 440,
+     "ly": 232
+    },
+    {
+     "name": "Group Ib afferent",
+     "accept": [
+      "Ib afferent",
+      "Ib",
+      "Ib fiber",
+      "group Ib",
+      "1b afferent",
+      "1b"
+     ],
+     "function": "Carries the tension signal to an interneuron in the cord",
+     "x": 423,
+     "y": 87,
+     "lx": 410,
+     "ly": 40
+    },
+    {
+     "name": "Golgi tendon organ",
+     "accept": [
+      "GTO",
+      "tendon organ",
+      "Golgi tendon organs"
+     ],
+     "function": "Fires when tightening collagen bundles pinch its endings",
+     "x": 602,
+     "y": 92,
+     "lx": 722,
+     "ly": 92
+    },
+    {
+     "name": "Inhibitory interneuron",
+     "accept": [
+      "interneuron",
+      "inhibitory neuron"
+     ],
+     "function": "Quiets the motor neuron so the muscle relaxes and lengthens",
+     "x": 226,
+     "y": 241,
+     "lx": 128,
+     "ly": 215
+    },
+    {
+     "name": "Alpha motor neuron",
+     "accept": [
+      "alpha motor neuron",
+      "a motor neuron",
+      "alpha MN",
+      "alpha motoneuron",
+      "lower motor neuron"
+     ],
+     "function": "Final output that makes force-generating fibers contract",
+     "x": 397,
+     "y": 378,
+     "lx": 400,
+     "ly": 432
+    },
+    {
+     "name": "Gamma motor neuron",
+     "accept": [
+      "gamma MN",
+      "gamma motoneuron",
+      "g motor neuron"
+     ],
+     "function": "Keeps the receptor's own fibers taut to set stretch sensitivity",
+     "x": 425,
+     "y": 292,
+     "lx": 500,
+     "ly": 335
+    },
+    {
+     "name": "Extrafusal fibers",
+     "accept": [
+      "extrafusal fiber",
+      "extrafusal muscle fibers",
+      "extrafusal"
+     ],
+     "function": "Majority of muscle mass; shorten to produce movement",
+     "x": 640,
+     "y": 305,
+     "lx": 725,
+     "ly": 330
+    }
+   ]
+  },
+  {
+   "title": "Withdrawal and crossed-extensor reflexes (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/><ellipse cx=\"400\" cy=\"180\" rx=\"160\" ry=\"125\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M320 85 C340 85 370 135 400 148 C430 135 460 85 480 85 C510 85 510 140 495 170 C520 205 520 265 485 275 C455 282 425 225 400 200 C375 225 345 282 315 275 C280 265 280 205 305 170 C290 140 290 85 320 85 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><line x1=\"400\" y1=\"20\" x2=\"400\" y2=\"475\" stroke=\"#a8a29e\" stroke-width=\"1.5\" stroke-dasharray=\"6 6\"/><ellipse cx=\"170\" cy=\"400\" rx=\"36\" ry=\"46\" fill=\"#e07a5f\" stroke=\"#9a3412\" stroke-width=\"3\"/><ellipse cx=\"330\" cy=\"400\" rx=\"21\" ry=\"60\" fill=\"#e07a5f\" stroke=\"#9a3412\" stroke-width=\"3\"/><ellipse cx=\"470\" cy=\"400\" rx=\"36\" ry=\"46\" fill=\"#e07a5f\" stroke=\"#9a3412\" stroke-width=\"3\"/><ellipse cx=\"630\" cy=\"400\" rx=\"21\" ry=\"60\" fill=\"#e07a5f\" stroke=\"#9a3412\" stroke-width=\"3\"/><g fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"><path d=\"M72 372 C60 220 180 100 322 102\"/><path d=\"M322 102 C326 130 328 150 328 166\" stroke-width=\"3\"/><path d=\"M322 102 C345 115 362 135 368 156\" stroke-width=\"3\"/><path d=\"M322 102 C370 100 420 120 430 156\" stroke-width=\"3\"/><path d=\"M322 102 C390 80 465 120 472 166\" stroke-width=\"3\"/></g><g fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M328 183 L330 228\"/><path d=\"M430 173 L431 202\"/></g><g fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"><path d=\"M368 173 L368 202\"/><path d=\"M472 183 L470 228\"/></g><g fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"><path d=\"M330 238 C310 300 210 300 176 354\"/><path d=\"M368 212 C372 270 340 300 332 340\"/><path d=\"M432 212 C428 270 460 310 468 354\"/><path d=\"M470 238 C490 300 590 300 626 340\"/></g><g stroke=\"#fff\" stroke-width=\"1.5\"><circle cx=\"330\" cy=\"238\" r=\"9\" fill=\"#dc2626\"/><circle cx=\"368\" cy=\"212\" r=\"9\" fill=\"#dc2626\"/><circle cx=\"432\" cy=\"212\" r=\"9\" fill=\"#dc2626\"/><circle cx=\"470\" cy=\"238\" r=\"9\" fill=\"#dc2626\"/><circle cx=\"328\" cy=\"174\" r=\"8\" fill=\"#3b1d0a\"/><circle cx=\"430\" cy=\"165\" r=\"8\" fill=\"#3b1d0a\"/></g><g stroke=\"#3b1d0a\" stroke-width=\"2.5\" fill=\"#fff\"><circle cx=\"368\" cy=\"165\" r=\"8\"/><circle cx=\"472\" cy=\"174\" r=\"8\"/></g><circle cx=\"72\" cy=\"372\" r=\"9\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"1.5\"/><path d=\"M14 372 L52 372 M42 364 L54 372 L42 380\" fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"3\" stroke-linecap=\"round\"/><g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"17\" font-weight=\"700\"><text x=\"308\" y=\"216\">+</text><text x=\"350\" y=\"196\">-</text><text x=\"440\" y=\"196\">+</text><text x=\"482\" y=\"216\">-</text></g><g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\"><text x=\"12\" y=\"352\">Painful</text><text x=\"12\" y=\"402\">stimulus</text><text x=\"412\" y=\"48\">Dorsal</text><text x=\"195\" y=\"488\" font-weight=\"700\">Stimulated side</text><text x=\"500\" y=\"488\" font-weight=\"700\">Opposite side</text></g><text x=\"12\" y=\"22\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"13\">+ / - = effect on the next cell.  Wide muscle = contracting, thin = relaxed.</text>",
+   "labels": [
+    {
+     "name": "Pain receptor",
+     "accept": [
+      "receptor",
+      "nociceptor",
+      "pain receptors"
+     ],
+     "function": "Starts the arc only when a stimulus threatens tissue damage",
+     "x": 72,
+     "y": 372,
+     "lx": 72,
+     "ly": 440
+    },
+    {
+     "name": "Afferent neuron",
+     "accept": [
+      "sensory neuron",
+      "afferent fiber",
+      "afferent",
+      "pain afferent",
+      "sensory fiber"
+     ],
+     "function": "Carries the signal into the cord to several interneurons",
+     "x": 139,
+     "y": 179,
+     "lx": 110,
+     "ly": 120
+    },
+    {
+     "name": "Excitatory interneuron",
+     "accept": [
+      "excitatory neuron"
+     ],
+     "function": "Activates a motor neuron so that its muscle contracts",
+     "x": 328,
+     "y": 174,
+     "lx": 205,
+     "ly": 215
+    },
+    {
+     "name": "Inhibitory interneuron",
+     "accept": [
+      "inhibitory neuron"
+     ],
+     "function": "Silences a motor neuron so that its muscle relaxes",
+     "x": 472,
+     "y": 174,
+     "lx": 625,
+     "ly": 150
+    },
+    {
+     "name": "Ipsilateral flexor",
+     "accept": [
+      "flexor",
+      "ipsilateral flexors",
+      "flexor muscle",
+      "ipsilateral flexor muscle"
+     ],
+     "function": "Contracts to pull the limb away from the stimulus",
+     "x": 170,
+     "y": 405
+    },
+    {
+     "name": "Ipsilateral extensor",
+     "accept": [
+      "extensor",
+      "ipsilateral extensors",
+      "ipsilateral extensor muscle"
+     ],
+     "function": "Relaxes so the stimulated limb is free to bend",
+     "x": 330,
+     "y": 405
+    },
+    {
+     "name": "Contralateral extensor",
+     "accept": [
+      "contralateral extensors",
+      "crossed extensor",
+      "contralateral extensor muscle"
+     ],
+     "function": "Contracts to support body weight and keep balance",
+     "x": 470,
+     "y": 405
+    },
+    {
+     "name": "Contralateral flexor",
+     "accept": [
+      "contralateral flexors",
+      "contralateral flexor muscle"
+     ],
+     "function": "Relaxes in the supporting limb during the crossed response",
+     "x": 630,
+     "y": 405
+    }
+   ]
+  }
+ ]
+}

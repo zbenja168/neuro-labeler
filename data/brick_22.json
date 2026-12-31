@@ -1,0 +1,248 @@
+{
+ "brick": 22,
+ "title": "SSRI & SNRI Medications",
+ "diagrams": [
+  {
+   "title": "Monoamine synapse and the reuptake step blocked by SSRIs and SNRIs (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/><rect x=\"170\" y=\"0\" width=\"60\" height=\"120\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><ellipse cx=\"200\" cy=\"190\" rx=\"120\" ry=\"90\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"172\" y=\"96\" width=\"56\" height=\"30\" fill=\"#f5f0e1\"/><circle cx=\"155\" cy=\"165\" r=\"20\" fill=\"#fff\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><circle cx=\"148\" cy=\"160\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"161\" cy=\"159\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"155\" cy=\"172\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"147\" cy=\"171\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"163\" cy=\"170\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"215\" cy=\"150\" r=\"20\" fill=\"#fff\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><circle cx=\"208\" cy=\"145\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"221\" cy=\"144\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"215\" cy=\"157\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"207\" cy=\"156\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"223\" cy=\"155\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"245\" cy=\"205\" r=\"20\" fill=\"#fff\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><circle cx=\"238\" cy=\"200\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"251\" cy=\"199\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"245\" cy=\"212\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"237\" cy=\"211\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"253\" cy=\"210\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"180\" cy=\"256\" r=\"17\" fill=\"#fff\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><circle cx=\"174\" cy=\"252\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"186\" cy=\"251\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"180\" cy=\"261\" r=\"3\" fill=\"#7c3aed\"/><circle cx=\"160\" cy=\"300\" r=\"4\" fill=\"#7c3aed\"/><circle cx=\"185\" cy=\"312\" r=\"4\" fill=\"#7c3aed\"/><circle cx=\"205\" cy=\"298\" r=\"4\" fill=\"#7c3aed\"/><circle cx=\"225\" cy=\"318\" r=\"4\" fill=\"#7c3aed\"/><circle cx=\"170\" cy=\"330\" r=\"4\" fill=\"#7c3aed\"/><circle cx=\"250\" cy=\"304\" r=\"4\" fill=\"#7c3aed\"/><circle cx=\"210\" cy=\"336\" r=\"4\" fill=\"#7c3aed\"/><rect x=\"570\" y=\"0\" width=\"60\" height=\"120\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><ellipse cx=\"600\" cy=\"190\" rx=\"120\" ry=\"90\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"572\" y=\"96\" width=\"56\" height=\"30\" fill=\"#f5f0e1\"/><circle cx=\"555\" cy=\"165\" r=\"20\" fill=\"#fff\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><circle cx=\"548\" cy=\"160\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"561\" cy=\"159\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"555\" cy=\"172\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"547\" cy=\"171\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"563\" cy=\"170\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"615\" cy=\"150\" r=\"20\" fill=\"#fff\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><circle cx=\"608\" cy=\"145\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"621\" cy=\"144\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"615\" cy=\"157\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"607\" cy=\"156\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"623\" cy=\"155\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"645\" cy=\"205\" r=\"20\" fill=\"#fff\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><circle cx=\"638\" cy=\"200\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"651\" cy=\"199\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"645\" cy=\"212\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"637\" cy=\"211\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"653\" cy=\"210\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"580\" cy=\"256\" r=\"17\" fill=\"#fff\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><circle cx=\"574\" cy=\"252\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"586\" cy=\"251\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"580\" cy=\"261\" r=\"3\" fill=\"#ea580c\"/><circle cx=\"560\" cy=\"300\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"585\" cy=\"312\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"605\" cy=\"298\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"625\" cy=\"318\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"570\" cy=\"330\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"650\" cy=\"304\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"610\" cy=\"336\" r=\"4\" fill=\"#ea580c\"/><rect x=\"60\" y=\"362\" width=\"280\" height=\"150\" rx=\"14\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"460\" y=\"362\" width=\"280\" height=\"150\" rx=\"14\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M186,350 L186,372 L214,372 L214,350 L206,350 L206,362 L194,362 L194,350 Z\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><path d=\"M586,350 L586,372 L614,372 L614,350 L606,350 L606,362 L594,362 L594,350 Z\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><polyline points=\"200,8 188,26 212,44 188,62 200,78\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\"/><polygon points=\"191,76 209,76 200,94\" fill=\"#dc2626\"/><rect x=\"69\" y=\"174\" width=\"22\" height=\"32\" rx=\"4\" fill=\"#2563eb\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><line x1=\"80\" y1=\"176\" x2=\"80\" y2=\"204\" stroke=\"#fff\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"190\" r=\"3.5\" fill=\"#1e3a8a\"/><circle cx=\"100\" cy=\"190\" r=\"3.5\" fill=\"#1e3a8a\"/><circle cx=\"112\" cy=\"190\" r=\"3.5\" fill=\"#1e3a8a\"/><rect x=\"709\" y=\"174\" width=\"22\" height=\"32\" rx=\"4\" fill=\"#2563eb\" stroke=\"#1e3a8a\" stroke-width=\"2\"/><line x1=\"720\" y1=\"176\" x2=\"720\" y2=\"204\" stroke=\"#fff\" stroke-width=\"3\"/><circle cx=\"750\" cy=\"190\" r=\"3.5\" fill=\"#1e3a8a\"/><circle cx=\"700\" cy=\"190\" r=\"3.5\" fill=\"#1e3a8a\"/><circle cx=\"688\" cy=\"190\" r=\"3.5\" fill=\"#1e3a8a\"/><polyline points=\"172,268 168,273 174,277 170,283\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3.5\"/><polyline points=\"188,268 192,273 186,277 190,283\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3.5\"/><polyline points=\"572,268 568,273 574,277 570,283\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3.5\"/><polyline points=\"588,268 592,273 586,277 590,283\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3.5\"/><circle cx=\"290\" cy=\"250\" r=\"15\" fill=\"#eab308\" stroke=\"#854d0e\" stroke-width=\"3\"/><circle cx=\"510\" cy=\"250\" r=\"15\" fill=\"#0d9488\" stroke=\"#134e4a\" stroke-width=\"3\"/><path d=\"M262,300 Q292,292 286,270\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><polygon points=\"280,272 292,272 286,261\" fill=\"#7c3aed\"/><path d=\"M538,300 Q508,292 514,270\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/><polygon points=\"508,272 520,272 514,261\" fill=\"#ea580c\"/><line x1=\"352\" y1=\"196\" x2=\"306\" y2=\"238\" stroke=\"#0b1220\" stroke-width=\"3\"/><line x1=\"298\" y1=\"230\" x2=\"314\" y2=\"246\" stroke=\"#0b1220\" stroke-width=\"4\"/><line x1=\"448\" y1=\"150\" x2=\"496\" y2=\"236\" stroke=\"#0b1220\" stroke-width=\"3\"/><line x1=\"486\" y1=\"242\" x2=\"506\" y2=\"230\" stroke=\"#0b1220\" stroke-width=\"4\"/><rect x=\"330\" y=\"172\" width=\"96\" height=\"26\" rx=\"13\" fill=\"#fff\" stroke=\"#0b1220\" stroke-width=\"2\"/><text x=\"378\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">SSRI or SNRI</text><rect x=\"388\" y=\"126\" width=\"88\" height=\"26\" rx=\"13\" fill=\"#fff\" stroke=\"#0b1220\" stroke-width=\"2\"/><text x=\"432\" y=\"144\" font-size=\"14\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">SNRI only</text><text x=\"400\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Two nerve terminals</text><text x=\"400\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">(bars = site of drug block)</text><text x=\"400\" y=\"480\" font-size=\"16\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Target cells</text>",
+   "labels": [
+    {
+     "name": "Action potential",
+     "accept": [
+      "AP",
+      "nerve impulse",
+      "depolarization"
+     ],
+     "function": "Depolarizes the terminal to start transmitter release",
+     "x": 200,
+     "y": 50,
+     "lx": 90,
+     "ly": 50
+    },
+    {
+     "name": "Voltage-gated calcium channel",
+     "accept": [
+      "calcium channel",
+      "Ca channel",
+      "VGCC",
+      "voltage gated calcium channel",
+      "Ca2+ channel"
+     ],
+     "function": "Opens on depolarization; ion influx triggers vesicle fusion",
+     "x": 80,
+     "y": 190,
+     "lx": 45,
+     "ly": 130
+    },
+    {
+     "name": "Synaptic vesicle",
+     "accept": [
+      "vesicle",
+      "synaptic vesicles",
+      "vesicles"
+     ],
+     "function": "Stores synthesized neurotransmitter before release",
+     "x": 215,
+     "y": 150,
+     "lx": 330,
+     "ly": 95
+    },
+    {
+     "name": "SNARE proteins",
+     "accept": [
+      "SNARE",
+      "SNAREs",
+      "SNARE complex"
+     ],
+     "function": "Mediate docking and membrane fusion for exocytosis",
+     "x": 180,
+     "y": 276,
+     "lx": 60,
+     "ly": 300
+    },
+    {
+     "name": "Synaptic cleft",
+     "accept": [
+      "cleft",
+      "synapse",
+      "synaptic space"
+     ],
+     "function": "Space where transmitter lingers longer under these drugs",
+     "x": 135,
+     "y": 322
+    },
+    {
+     "name": "SERT",
+     "accept": [
+      "serotonin transporter",
+      "5-HT transporter",
+      "serotonin reuptake transporter"
+     ],
+     "function": "Clears 5-HT back into the terminal; blocked by both classes",
+     "x": 290,
+     "y": 250,
+     "lx": 385,
+     "ly": 262
+    },
+    {
+     "name": "NET",
+     "accept": [
+      "norepinephrine transporter",
+      "noradrenaline transporter",
+      "NE transporter"
+     ],
+     "function": "Clears NE back into the terminal; spared by SSRIs",
+     "x": 510,
+     "y": 250,
+     "lx": 415,
+     "ly": 320
+    },
+    {
+     "name": "Postsynaptic receptor",
+     "accept": [
+      "receptor",
+      "receptors",
+      "postsynaptic receptors",
+      "serotonin receptor"
+     ],
+     "function": "Binds transmitter; not directly stimulated by these drugs",
+     "x": 200,
+     "y": 364,
+     "lx": 200,
+     "ly": 430
+    }
+   ]
+  },
+  {
+   "title": "SSRI and SNRI adverse effects by body site (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/><rect x=\"385\" y=\"105\" width=\"30\" height=\"30\" fill=\"#f1d3b3\" stroke=\"#a8763e\" stroke-width=\"3\"/><rect x=\"282\" y=\"135\" width=\"38\" height=\"180\" rx=\"16\" fill=\"#f1d3b3\" stroke=\"#a8763e\" stroke-width=\"3\"/><rect x=\"480\" y=\"135\" width=\"38\" height=\"180\" rx=\"16\" fill=\"#f1d3b3\" stroke=\"#a8763e\" stroke-width=\"3\"/><rect x=\"335\" y=\"350\" width=\"58\" height=\"160\" fill=\"#f1d3b3\" stroke=\"#a8763e\" stroke-width=\"3\"/><rect x=\"407\" y=\"350\" width=\"58\" height=\"160\" fill=\"#f1d3b3\" stroke=\"#a8763e\" stroke-width=\"3\"/><rect x=\"318\" y=\"125\" width=\"164\" height=\"245\" rx=\"26\" fill=\"#f1d3b3\" stroke=\"#a8763e\" stroke-width=\"3\"/><circle cx=\"400\" cy=\"65\" r=\"46\" fill=\"#f1d3b3\" stroke=\"#a8763e\" stroke-width=\"3\"/><ellipse cx=\"400\" cy=\"55\" rx=\"32\" ry=\"22\" fill=\"#f4a6b8\" stroke=\"#9d174d\" stroke-width=\"2.5\"/><path d=\"M376,55 q8,-10 16,0 q8,10 16,0 q8,-10 16,0\" fill=\"none\" stroke=\"#9d174d\" stroke-width=\"2\"/><path d=\"M400,205 C374,186 380,162 400,176 C420,162 426,186 400,205 Z\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2.5\"/><rect x=\"96\" y=\"120\" width=\"120\" height=\"44\" rx=\"6\" fill=\"#fff\" stroke=\"#7c6a4f\" stroke-width=\"2\"/><polyline points=\"102,146 122,146 128,140 134,146 142,146 147,126 153,158 158,146 176,146 186,136 198,146 210,146\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><path d=\"M332,232 Q362,214 402,226 Q398,250 366,256 Q338,256 332,232 Z\" fill=\"#a16207\" stroke=\"#713f12\" stroke-width=\"2.5\"/><path d=\"M452,228 C470,228 472,264 452,264 C444,258 446,250 450,246 C446,242 444,234 452,228 Z\" fill=\"#b45309\" stroke=\"#7c2d12\" stroke-width=\"2.5\"/><ellipse cx=\"400\" cy=\"298\" rx=\"52\" ry=\"26\" fill=\"#fbcfe8\" stroke=\"#9d174d\" stroke-width=\"2.5\"/><path d=\"M360,298 q10,-14 20,0 q10,14 20,0 q10,-14 20,0 q10,14 20,0\" fill=\"none\" stroke=\"#9d174d\" stroke-width=\"2.5\"/><path d=\"M330,336 Q400,352 470,336 L462,366 Q400,384 338,366 Z\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><rect x=\"474\" y=\"170\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M524,193 Q560,193 560,215\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"560\" cy=\"228\" r=\"14\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><line x1=\"560\" y1=\"228\" x2=\"567\" y2=\"220\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><circle cx=\"436\" cy=\"440\" r=\"14\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><line x1=\"530\" y1=\"398\" x2=\"476\" y2=\"432\" stroke=\"#7c6a4f\" stroke-width=\"5\"/><polygon points=\"462,430 478,422 482,440\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><path d=\"M452,418 l-6,-8 M458,412 l-3,-10 M446,424 l-9,-4\" stroke=\"#0b1220\" stroke-width=\"2\" fill=\"none\"/><text x=\"20\" y=\"30\" font-size=\"16\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Where each effect shows up</text><text x=\"20\" y=\"52\" font-size=\"13\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">(patient faces you)</text>",
+   "labels": [
+    {
+     "name": "Activation or insomnia",
+     "accept": [
+      "insomnia",
+      "activation",
+      "jitteriness",
+      "restlessness",
+      "activation/insomnia",
+      "insomnia or activation",
+      "trouble sleeping"
+     ],
+     "function": "Early and common; lower start dose and morning dosing help",
+     "x": 400,
+     "y": 50,
+     "lx": 590,
+     "ly": 55
+    },
+    {
+     "name": "QT prolongation",
+     "accept": [
+      "QT",
+      "prolonged QT",
+      "QTc prolongation",
+      "long QT",
+      "QT interval prolongation"
+     ],
+     "function": "Dose-dependent with citalopram; respect dose limits",
+     "x": 400,
+     "y": 188,
+     "lx": 236,
+     "ly": 142
+    },
+    {
+     "name": "Increased blood pressure",
+     "accept": [
+      "hypertension",
+      "high blood pressure",
+      "elevated blood pressure",
+      "blood pressure",
+      "increased BP",
+      "raised blood pressure"
+     ],
+     "function": "Dose-related with venlafaxine and other dual inhibitors",
+     "x": 499,
+     "y": 193,
+     "lx": 650,
+     "ly": 160
+    },
+    {
+     "name": "Hepatotoxicity",
+     "accept": [
+      "liver toxicity",
+      "liver injury",
+      "hepatic toxicity",
+      "liver damage",
+      "jaundice"
+     ],
+     "function": "Reported with duloxetine; avoid in heavy alcohol use",
+     "x": 362,
+     "y": 238,
+     "lx": 200,
+     "ly": 265
+    },
+    {
+     "name": "Hyponatremia/SIADH",
+     "accept": [
+      "hyponatremia",
+      "SIADH",
+      "low sodium",
+      "hyponatremia / SIADH"
+     ],
+     "function": "Older adults on diuretics; headache, confusion, falls",
+     "x": 458,
+     "y": 246,
+     "lx": 650,
+     "ly": 270
+    },
+    {
+     "name": "Nausea and diarrhea",
+     "accept": [
+      "GI effects",
+      "gastrointestinal effects",
+      "nausea",
+      "diarrhea",
+      "GI upset",
+      "nausea/diarrhea",
+      "gastrointestinal upset"
+     ],
+     "function": "Common at start; take with food and titrate slowly",
+     "x": 400,
+     "y": 300,
+     "lx": 200,
+     "ly": 330
+    },
+    {
+     "name": "Sexual dysfunction",
+     "accept": [
+      "decreased libido",
+      "reduced libido",
+      "anorgasmia",
+      "delayed orgasm",
+      "erectile dysfunction"
+     ],
+     "function": "Often unreported; document baseline and ask directly",
+     "x": 400,
+     "y": 360,
+     "lx": 650,
+     "ly": 360
+    },
+    {
+     "name": "Serotonin syndrome",
+     "accept": [
+      "clonus",
+      "hyperreflexia",
+      "hyperreflexia and clonus",
+      "serotonin toxicity"
+     ],
+     "function": "Fever, clonus, rigidity; never combine with MAOIs",
+     "x": 436,
+     "y": 440,
+     "lx": 650,
+     "ly": 462
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "brick": 11,
+ "title": "Introduction to Neuroimaging",
+ "diagrams": [
+  {
+   "title": "Intracranial hemorrhage patterns, axial view (schematic)",
+   "viewBox": "0 0 800 545",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"545\" fill=\"#f8f5ee\"/>\n<ellipse cx=\"400\" cy=\"270\" rx=\"190\" ry=\"215\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<ellipse cx=\"400\" cy=\"270\" rx=\"172\" ry=\"197\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/>\n<ellipse cx=\"400\" cy=\"270\" rx=\"140\" ry=\"162\" fill=\"#f5f0e1\" stroke=\"none\"/>\n<line x1=\"479.5\" y1=\"98.7\" x2=\"469.4\" y2=\"120.4\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n<line x1=\"435.2\" y1=\"80.2\" x2=\"430.8\" y2=\"104.3\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n<line x1=\"364.8\" y1=\"80.2\" x2=\"369.2\" y2=\"104.3\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n<line x1=\"320.5\" y1=\"98.7\" x2=\"330.6\" y2=\"120.4\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n<line x1=\"310.2\" y1=\"434.6\" x2=\"321.6\" y2=\"413.7\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n<line x1=\"353.3\" y1=\"456.5\" x2=\"359.2\" y2=\"432.9\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n<line x1=\"435.2\" y1=\"459.8\" x2=\"430.8\" y2=\"435.7\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n<line x1=\"566.8\" y1=\"303.7\" x2=\"545.7\" y2=\"299.4\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n<line x1=\"471.6\" y1=\"445.9\" x2=\"462.5\" y2=\"423.5\" stroke=\"#dc2626\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<line x1=\"502.0\" y1=\"425.0\" x2=\"489.0\" y2=\"405.3\" stroke=\"#dc2626\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<line x1=\"527.9\" y1=\"397.3\" x2=\"511.6\" y2=\"381.1\" stroke=\"#dc2626\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path d=\"M400 74 L400 196 M400 348 L400 466\" stroke=\"#57534e\" stroke-width=\"5\" fill=\"none\"/>\n<path d=\"M388 205 Q358 232 372 270 Q380 305 362 337 Q393 318 393 270 Q393 232 388 205 Z\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n<path d=\"M412 205 Q442 232 428 270 Q420 305 438 337 Q407 318 407 270 Q407 232 412 205 Z\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n<path d=\"M529.2 140 A172 197 0 0 1 571.8 260 Q470 215 529.2 140 Z\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/>\n<path d=\"M283.6 125 A172 197 0 0 0 283.6 415 Q222 270 283.6 125 Z\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/>\n<path d=\"M462 318 Q480 300 500 315 Q515 335 500 355 Q478 368 462 352 Q450 335 462 318 Z\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/>\n<g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\"><text x=\"20\" y=\"28\">Axial section, schematic</text><text x=\"20\" y=\"530\" fill=\"#7f1d1d\">Red = acute blood (bright on CT)</text></g>",
+   "labels": [
+    {
+     "name": "Epidural hematoma",
+     "accept": [
+      "EDH",
+      "epidural hemorrhage",
+      "extradural hematoma",
+      "epidural"
+     ],
+     "function": "Lens-shaped bleed from the middle meningeal artery",
+     "x": 540,
+     "y": 205,
+     "lx": 700,
+     "ly": 170
+    },
+    {
+     "name": "Subdural hematoma",
+     "accept": [
+      "SDH",
+      "subdural hemorrhage",
+      "subdural"
+     ],
+     "function": "Crescent-shaped bleed from torn bridging veins",
+     "x": 241,
+     "y": 270,
+     "lx": 85,
+     "ly": 270
+    },
+    {
+     "name": "Intracerebral hemorrhage",
+     "accept": [
+      "ICH",
+      "intraparenchymal hemorrhage",
+      "parenchymal hemorrhage",
+      "intracerebral hematoma"
+     ],
+     "function": "Parenchymal bleed from small vessels damaged by hypertension",
+     "x": 482,
+     "y": 335,
+     "lx": 705,
+     "ly": 345
+    },
+    {
+     "name": "Subarachnoid hemorrhage",
+     "accept": [
+      "SAH",
+      "subarachnoid blood",
+      "subarachnoid"
+     ],
+     "function": "Blood in sulci and cisterns, usually from a ruptured aneurysm",
+     "x": 495,
+     "y": 415,
+     "lx": 690,
+     "ly": 480
+    },
+    {
+     "name": "Falx cerebri",
+     "accept": [
+      "falx"
+     ],
+     "function": "Dural fold; brain herniates beneath it in midline shift",
+     "x": 400,
+     "y": 120,
+     "lx": 400,
+     "ly": 24
+    },
+    {
+     "name": "Lateral ventricle",
+     "accept": [
+      "ventricle",
+      "ventricles",
+      "lateral ventricles"
+     ],
+     "function": "CSF-filled cavity that enlarges in hydrocephalus",
+     "x": 378,
+     "y": 290,
+     "lx": 290,
+     "ly": 518
+    },
+    {
+     "name": "Skull",
+     "accept": [
+      "bone",
+      "cortical bone",
+      "calvarium",
+      "cranium"
+     ],
+     "function": "Densest tissue on CT, above +1000 HU; black on T1 and T2 MRI",
+     "x": 310,
+     "y": 92,
+     "lx": 150,
+     "ly": 60
+    }
+   ]
+  },
+  {
+   "title": "Imaging pathway for suspected acute stroke (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/>\n<rect x=\"240\" y=\"18\" width=\"320\" height=\"44\" rx=\"8\" fill=\"#fde68a\" stroke=\"#7c6a4f\" stroke-width=\"2\"/>\n<rect x=\"315\" y=\"100\" width=\"170\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<rect x=\"60\" y=\"200\" width=\"170\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<rect x=\"315\" y=\"200\" width=\"170\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<rect x=\"580\" y=\"200\" width=\"180\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<rect x=\"580\" y=\"330\" width=\"180\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<rect x=\"315\" y=\"330\" width=\"170\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<rect x=\"215\" y=\"428\" width=\"370\" height=\"44\" rx=\"8\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n<g stroke=\"#3b1d0a\" stroke-width=\"3\" fill=\"none\"><path d=\"M400 62 L400 96\"/><path d=\"M315 127 L145 127 L145 196\"/><path d=\"M400 154 L400 196\"/><path d=\"M485 227 L576 227\"/><path d=\"M670 254 L670 326\"/><path d=\"M400 254 L400 326\"/><path d=\"M400 384 L400 424\"/></g>\n<g fill=\"#3b1d0a\"><polygon points=\"400,100 394,90 406,90\"/><polygon points=\"145,200 139,190 151,190\"/><polygon points=\"400,200 394,190 406,190\"/><polygon points=\"580,227 570,221 570,233\"/><polygon points=\"670,330 664,320 676,320\"/><polygon points=\"400,330 394,320 406,320\"/><polygon points=\"400,428 394,418 406,418\"/></g>\n<g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"15\"><text x=\"400\" y=\"46\" text-anchor=\"middle\" font-weight=\"700\">Sudden focal neurologic deficit</text><text x=\"500\" y=\"122\">1st study: takes seconds,</text><text x=\"500\" y=\"141\">available around the clock</text><text x=\"150\" y=\"118\" font-size=\"14\">bright collection seen</text><text x=\"145\" y=\"276\" text-anchor=\"middle\" font-size=\"14\">makes thrombolysis dangerous</text><text x=\"412\" y=\"181\" font-size=\"14\">none seen (scan often normal)</text><text x=\"530\" y=\"216\" text-anchor=\"middle\" font-size=\"14\">finds</text><text x=\"682\" y=\"286\" font-size=\"14\">treat</text><text x=\"682\" y=\"304\" font-size=\"14\">emergently</text><text x=\"388\" y=\"286\" text-anchor=\"end\" font-size=\"14\">no blocked artery,</text><text x=\"388\" y=\"304\" text-anchor=\"end\" font-size=\"14\">stroke still suspected</text><text x=\"400\" y=\"455\" text-anchor=\"middle\">Bright focal area = acute ischemia</text></g>",
+   "labels": [
+    {
+     "name": "Noncontrast head CT",
+     "accept": [
+      "noncontrast CT",
+      "NCCT",
+      "non-contrast CT",
+      "non-contrast head CT",
+      "head CT",
+      "CT head",
+      "noncontrast CT head",
+      "CT without contrast",
+      "CT"
+     ],
+     "function": "First study; fast, and shows acute blood as hyperdense",
+     "x": 400,
+     "y": 127
+    },
+    {
+     "name": "Intracranial hemorrhage",
+     "accept": [
+      "hemorrhage",
+      "bleed",
+      "bleeding",
+      "acute blood",
+      "blood",
+      "intracerebral hemorrhage",
+      "ICH",
+      "hemorrhagic stroke"
+     ],
+     "function": "Must be excluded before a clot-dissolving drug is given",
+     "x": 145,
+     "y": 227
+    },
+    {
+     "name": "CT angiography",
+     "accept": [
+      "CTA",
+      "CT angiogram",
+      "CT angio"
+     ],
+     "function": "Iodinated bolus timed to opacify arteries",
+     "x": 400,
+     "y": 227
+    },
+    {
+     "name": "Large-vessel occlusion",
+     "accept": [
+      "LVO",
+      "large vessel occlusion",
+      "arterial occlusion",
+      "occlusion",
+      "occluded artery",
+      "vessel occlusion"
+     ],
+     "function": "Treatable finding that sends the patient to a catheter procedure",
+     "x": 670,
+     "y": 227
+    },
+    {
+     "name": "Catheter embolectomy",
+     "accept": [
+      "embolectomy",
+      "mechanical thrombectomy",
+      "thrombectomy",
+      "catheter thrombectomy",
+      "catheter-based thrombectomy",
+      "endovascular thrombectomy"
+     ],
+     "function": "Endovascular clot removal, done without waiting for MRI",
+     "x": 670,
+     "y": 357
+    },
+    {
+     "name": "MRI with DWI",
+     "accept": [
+      "DWI",
+      "diffusion-weighted imaging",
+      "diffusion-weighted MRI",
+      "diffusion weighted imaging",
+      "diffusion weighted MRI",
+      "MRI DWI",
+      "DWI MRI",
+      "MRI"
+     ],
+     "function": "Most sensitive test; positive within minutes of ischemia",
+     "x": 400,
+     "y": 357
+    }
+   ]
+  },
+  {
+   "title": "CT attenuation scale (schematic)",
+   "viewBox": "0 0 900 400",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"900\" height=\"400\" fill=\"#f8f5ee\"/>\n<path d=\"M40 325 L860 325\" stroke=\"#3b1d0a\" stroke-width=\"3\"/><polygon points=\"868,325 856,318 856,332\" fill=\"#3b1d0a\"/><polygon points=\"32,325 44,318 44,332\" fill=\"#3b1d0a\"/>\n<rect x=\"15\" y=\"130\" width=\"120\" height=\"110\" fill=\"#000000\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<rect x=\"165\" y=\"130\" width=\"120\" height=\"110\" fill=\"#3a3a3a\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<rect x=\"315\" y=\"130\" width=\"120\" height=\"110\" fill=\"#6e6e6e\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<rect x=\"465\" y=\"130\" width=\"120\" height=\"110\" fill=\"#9c9c9c\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<rect x=\"615\" y=\"130\" width=\"120\" height=\"110\" fill=\"#d2d2d2\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<rect x=\"765\" y=\"130\" width=\"120\" height=\"110\" fill=\"#ffffff\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"15\" text-anchor=\"middle\"><text x=\"75\" y=\"268\">about -1000 HU</text><text x=\"225\" y=\"268\">negative HU</text><text x=\"375\" y=\"268\">0 HU</text><text x=\"525\" y=\"268\">30-40 HU</text><text x=\"675\" y=\"268\">about 50-80 HU</text><text x=\"825\" y=\"268\">above +1000 HU</text><text x=\"450\" y=\"40\" font-size=\"17\" font-weight=\"700\">CT attenuation in Hounsfield units (HU)</text><text x=\"130\" y=\"352\">Hypodense (dark)</text><text x=\"770\" y=\"352\">Hyperdense (bright)</text><text x=\"450\" y=\"385\" font-size=\"13\">Shades are illustrative; the displayed range depends on the window</text></g>",
+   "labels": [
+    {
+     "name": "Air",
+     "accept": [
+      "gas"
+     ],
+     "function": "Least attenuating material on the scale; appears black",
+     "x": 75,
+     "y": 185,
+     "lx": 75,
+     "ly": 95
+    },
+    {
+     "name": "Fat",
+     "accept": [
+      "adipose",
+      "adipose tissue"
+     ],
+     "function": "Hypodense on CT, yet bright on both T1 and T2 MRI",
+     "x": 225,
+     "y": 185,
+     "lx": 225,
+     "ly": 95
+    },
+    {
+     "name": "Water",
+     "accept": [
+      "CSF",
+      "cerebrospinal fluid",
+      "fluid"
+     ],
+     "function": "Reference point of the scale, defined as zero",
+     "x": 375,
+     "y": 185,
+     "lx": 375,
+     "ly": 95
+    },
+    {
+     "name": "Normal brain",
+     "accept": [
+      "brain",
+      "brain parenchyma",
+      "brain tissue",
+      "parenchyma",
+      "gray matter"
+     ],
+     "function": "Sits mid-grayscale on the standard head window",
+     "x": 525,
+     "y": 185,
+     "lx": 525,
+     "ly": 95
+    },
+    {
+     "name": "Acute blood",
+     "accept": [
+      "blood",
+      "clot",
+      "clotted blood",
+      "acute hemorrhage",
+      "hemorrhage",
+      "fresh blood",
+      "hematoma",
+      "acute clot"
+     ],
+     "function": "Hyperdense: clotting concentrates red cells and protein",
+     "x": 675,
+     "y": 185,
+     "lx": 675,
+     "ly": 95
+    },
+    {
+     "name": "Cortical bone",
+     "accept": [
+      "bone",
+      "skull"
+     ],
+     "function": "Needs a wide window centered high to show internal detail",
+     "x": 825,
+     "y": 185,
+     "lx": 825,
+     "ly": 95
+    }
+   ]
+  }
+ ]
+}

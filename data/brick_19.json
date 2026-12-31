@@ -1,0 +1,267 @@
+{
+ "brick": 19,
+ "title": "Nociception and Ascending Pain Transmission",
+ "diagrams": [
+  {
+   "title": "Ascending nociceptive pathway, stimulus on the left (schematic)",
+   "viewBox": "0 0 800 640",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"640\" fill=\"#f8f5ee\"/> <line x1=\"400\" y1=\"20\" x2=\"400\" y2=\"625\" stroke=\"#a8a29e\" stroke-width=\"2\" stroke-dasharray=\"8 6\"/> <text x=\"392\" y=\"20\" font-size=\"14\" text-anchor=\"end\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Left</text> <text x=\"408\" y=\"20\" font-size=\"14\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Right</text> <rect x=\"430\" y=\"40\" width=\"300\" height=\"46\" rx=\"22\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/> <ellipse cx=\"600\" cy=\"63\" rx=\"46\" ry=\"15\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2\"/> <ellipse cx=\"520\" cy=\"170\" rx=\"48\" ry=\"27\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/> <rect x=\"300\" y=\"235\" width=\"200\" height=\"52\" rx=\"24\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/> <ellipse cx=\"455\" cy=\"261\" rx=\"24\" ry=\"14\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <rect x=\"290\" y=\"330\" width=\"220\" height=\"52\" rx=\"24\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/> <ellipse cx=\"455\" cy=\"356\" rx=\"24\" ry=\"14\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <text x=\"300\" y=\"322\" font-size=\"13\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Pons / medulla</text> <ellipse cx=\"400\" cy=\"500\" rx=\"150\" ry=\"76\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/> <path d=\"M335 442 C350 470 370 490 400 490 C430 490 450 470 465 442 L478 450 C465 485 455 500 455 510 C458 530 470 545 475 555 L455 562 C440 540 425 515 400 515 C375 515 360 540 345 562 L325 555 C330 545 342 530 345 510 C345 500 335 485 322 450 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <text x=\"400\" y=\"418\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Dorsal</text> <text x=\"400\" y=\"594\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Ventral</text> <text x=\"180\" y=\"632\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Spinal cord (cross-section)</text> <ellipse cx=\"507\" cy=\"538\" rx=\"24\" ry=\"14\" fill=\"#7c3aed\" opacity=\"0.25\"/> <rect x=\"30\" y=\"430\" width=\"34\" height=\"120\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <text x=\"47\" y=\"422\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Skin</text> <path d=\"M8 470 L28 486 L18 490 L40 502\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/> <path d=\"M66 478 L84 490 M66 502 L84 490 M66 490 L84 490\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/> <path d=\"M84 490 C130 490 160 452 210 446 C260 440 305 440 338 458\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/> <circle cx=\"210\" cy=\"436\" r=\"10\" fill=\"#2563eb\" stroke=\"#1e3a8a\" stroke-width=\"2\"/> <circle cx=\"338\" cy=\"458\" r=\"4\" fill=\"#2563eb\"/> <circle cx=\"354\" cy=\"476\" r=\"9\" fill=\"#7c3aed\" stroke=\"#4c1d95\" stroke-width=\"2\"/> <path d=\"M356 484 C364 505 380 518 400 520 C440 524 478 530 507 538 C560 545 580 520 580 480 L580 215 C580 200 565 194 548 190\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"4\"/> <path d=\"M580 356 L484 356\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3\"/> <polygon points=\"479,356 490,350 490,362\" fill=\"#7c3aed\"/> <path d=\"M580 261 L484 261\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3\"/> <polygon points=\"479,261 490,255 490,267\" fill=\"#7c3aed\"/> <polygon points=\"544,189 556,186 553,198\" fill=\"#7c3aed\"/> <path d=\"M535 144 C550 120 575 100 592 82\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"4\"/> <polygon points=\"596,78 583,82 591,91\" fill=\"#16a34a\"/> <path d=\"M505 145 C495 120 485 105 478 90\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/>",
+   "labels": [
+    {
+     "name": "Nociceptor ending",
+     "accept": [
+      "nociceptor",
+      "peripheral ending",
+      "nociceptor peripheral ending",
+      "free nerve ending"
+     ],
+     "function": "Transduces a damaging stimulus into a receptor potential",
+     "x": 72,
+     "y": 490,
+     "lx": 100,
+     "ly": 575
+    },
+    {
+     "name": "Primary nociceptive afferent",
+     "accept": [
+      "primary afferent",
+      "first-order neuron",
+      "primary sensory neuron",
+      "first order neuron"
+     ],
+     "function": "A-delta or C fiber carrying action potentials into the cord",
+     "x": 150,
+     "y": 466,
+     "lx": 150,
+     "ly": 385
+    },
+    {
+     "name": "Dorsal horn",
+     "accept": [
+      "left dorsal horn",
+      "posterior horn"
+     ],
+     "function": "Local circuits integrate first-order input before any crossing",
+     "x": 330,
+     "y": 449,
+     "lx": 255,
+     "ly": 410
+    },
+    {
+     "name": "Dorsal-horn projection neuron",
+     "accept": [
+      "projection neuron",
+      "second-order neuron",
+      "second order neuron",
+      "dorsal horn projection neuron"
+     ],
+     "function": "Second-order cell; ascending output toward higher regions",
+     "x": 354,
+     "y": 476,
+     "lx": 290,
+     "ly": 608
+    },
+    {
+     "name": "Decussation",
+     "accept": [
+      "spinal decussation",
+      "midline crossing",
+      "crossing",
+      "anterior white commissure"
+     ],
+     "function": "Axons cross the midline here, within the spinal cord",
+     "x": 400,
+     "y": 520,
+     "lx": 450,
+     "ly": 608
+    },
+    {
+     "name": "Anterolateral pathway",
+     "accept": [
+      "anterolateral system",
+      "spinothalamic tract",
+      "ALS",
+      "anterolateral tract"
+     ],
+     "function": "Crossed axons ascend; lesion cuts opposite-side pain below it",
+     "x": 507,
+     "y": 538,
+     "lx": 660,
+     "ly": 560
+    },
+    {
+     "name": "Reticular formation",
+     "accept": [
+      "brainstem reticular formation",
+      "spinoreticular target"
+     ],
+     "function": "Contributes to arousal in response to noxious stimuli",
+     "x": 455,
+     "y": 356,
+     "lx": 220,
+     "ly": 356
+    },
+    {
+     "name": "Midbrain",
+     "accept": [
+      "midbrain regions",
+      "mesencephalon",
+      "spinomesencephalic target"
+     ],
+     "function": "Regions involved in descending pain modulation",
+     "x": 455,
+     "y": 261,
+     "lx": 220,
+     "ly": 261
+    },
+    {
+     "name": "Thalamus",
+     "accept": [
+      "thalamic neurons"
+     ],
+     "function": "Relays ascending nociceptive information to cortical regions",
+     "x": 510,
+     "y": 172,
+     "lx": 690,
+     "ly": 172
+    },
+    {
+     "name": "Somatosensory cortex",
+     "accept": [
+      "somatosensory cortical region",
+      "primary somatosensory cortex",
+      "S1"
+     ],
+     "function": "Perceived location, intensity, and quality of the stimulus",
+     "x": 612,
+     "y": 63,
+     "lx": 690,
+     "ly": 115
+    }
+   ]
+  },
+  {
+   "title": "Nociceptor signaling and afferent fiber types (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/> <text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Noxious stimulus</text> <path d=\"M40 44 L58 66 L48 70 L64 92\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/> <path d=\"M50 96 L84 110 M46 110 L84 110 M50 124 L84 110\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"4\"/> <line x1=\"84\" y1=\"110\" x2=\"640\" y2=\"110\" stroke=\"#eab308\" stroke-width=\"6\"/> <rect x=\"208\" y=\"97\" width=\"30\" height=\"26\" rx=\"5\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/> <polygon points=\"652,110 638,102 638,118\" fill=\"#eab308\"/> <text x=\"662\" y=\"115\" font-size=\"14\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">To spinal cord</text> <rect x=\"100\" y=\"150\" width=\"220\" height=\"100\" fill=\"#ffffff\" stroke=\"#a8a29e\" stroke-width=\"2\"/> <rect x=\"360\" y=\"150\" width=\"240\" height=\"100\" fill=\"#ffffff\" stroke=\"#a8a29e\" stroke-width=\"2\"/> <line x1=\"100\" y1=\"185\" x2=\"600\" y2=\"185\" stroke=\"#3b1d0a\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/> <path d=\"M100 235 L140 235 C162 235 170 183 200 183 C230 183 238 235 262 235 L320 235\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/> <polyline points=\"360,235 385,235 390,165 395,240 399,235 419,235 424,165 429,240 433,235 453,235 458,165 463,240 467,235 487,235 492,165 497,240 501,235 521,235 526,165 531,240 535,235 555,235 560,165 565,240 569,235 589,235 594,165 599,240 603,235 600,235\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/> <text x=\"102\" y=\"144\" font-size=\"12\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Recorded at the ending</text> <text x=\"362\" y=\"144\" font-size=\"12\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Recorded along the axon</text> <line x1=\"20\" y1=\"290\" x2=\"780\" y2=\"290\" stroke=\"#a8a29e\" stroke-width=\"1.5\"/> <line x1=\"40\" y1=\"345\" x2=\"400\" y2=\"345\" stroke=\"#eab308\" stroke-width=\"10\"/> <rect x=\"52\" y=\"335\" width=\"62\" height=\"20\" rx=\"8\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><rect x=\"124\" y=\"335\" width=\"62\" height=\"20\" rx=\"8\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><rect x=\"196\" y=\"335\" width=\"62\" height=\"20\" rx=\"8\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><rect x=\"268\" y=\"335\" width=\"62\" height=\"20\" rx=\"8\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><rect x=\"340\" y=\"335\" width=\"62\" height=\"20\" rx=\"8\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/> <line x1=\"40\" y1=\"420\" x2=\"400\" y2=\"420\" stroke=\"#eab308\" stroke-width=\"4\"/> <text x=\"40\" y=\"478\" font-size=\"13\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Two afferent fiber types (not to scale)</text> <line x1=\"470\" y1=\"465\" x2=\"775\" y2=\"465\" stroke=\"#3b1d0a\" stroke-width=\"2\"/> <line x1=\"470\" y1=\"465\" x2=\"470\" y2=\"305\" stroke=\"#3b1d0a\" stroke-width=\"2\"/> <text x=\"622\" y=\"485\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Time after one stimulus</text> <text x=\"476\" y=\"312\" font-size=\"13\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Sensation</text> <path d=\"M470 464 L492 464 L508 335 L528 455 C560 455 590 400 640 400 C700 400 730 448 772 460\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/>",
+   "labels": [
+    {
+     "name": "Sensory transduction",
+     "accept": [
+      "transduction",
+      "peripheral ending",
+      "nociceptor ending"
+     ],
+     "function": "Stimulus is converted to an electrical response at the ending",
+     "x": 60,
+     "y": 110,
+     "lx": 40,
+     "ly": 190
+    },
+    {
+     "name": "Trigger region",
+     "accept": [
+      "trigger zone",
+      "spike initiation zone"
+     ],
+     "function": "Site where voltage-gated channels initiate the spike",
+     "x": 223,
+     "y": 110,
+     "lx": 223,
+     "ly": 62
+    },
+    {
+     "name": "Receptor potential",
+     "accept": [
+      "graded potential",
+      "generator potential"
+     ],
+     "function": "Local graded response; size and length track the stimulus",
+     "x": 200,
+     "y": 184,
+     "lx": 200,
+     "ly": 270
+    },
+    {
+     "name": "Threshold",
+     "accept": [
+      "threshold potential",
+      "action potential threshold"
+     ],
+     "function": "Level the graded depolarization must reach for firing to begin",
+     "x": 340,
+     "y": 185,
+     "lx": 340,
+     "ly": 268
+    },
+    {
+     "name": "Action potentials",
+     "accept": [
+      "action potential",
+      "spikes",
+      "AP",
+      "APs",
+      "spike train"
+     ],
+     "function": "Fixed amplitude; frequency rises with a stronger stimulus",
+     "x": 560,
+     "y": 168,
+     "lx": 660,
+     "ly": 170
+    },
+    {
+     "name": "A-delta fiber",
+     "accept": [
+      "A delta fiber",
+      "A-delta",
+      "A delta",
+      "Adelta fiber",
+      "A-delta fibers"
+     ],
+     "function": "Larger and thinly myelinated, so it conducts faster",
+     "x": 228,
+     "y": 345,
+     "lx": 228,
+     "ly": 312
+    },
+    {
+     "name": "C fiber",
+     "accept": [
+      "C fibers",
+      "C-fiber",
+      "C"
+     ],
+     "function": "Smaller and unmyelinated, so it conducts slower",
+     "x": 228,
+     "y": 420,
+     "lx": 228,
+     "ly": 450
+    },
+    {
+     "name": "First pain",
+     "accept": [
+      "fast pain",
+      "first (fast) pain"
+     ],
+     "function": "Early, sharp, better-localized sensation",
+     "x": 508,
+     "y": 338,
+     "lx": 570,
+     "ly": 330
+    },
+    {
+     "name": "Second pain",
+     "accept": [
+      "slow pain",
+      "second (slow) pain"
+     ],
+     "function": "Later, prolonged, diffuse aching or burning",
+     "x": 640,
+     "y": 400,
+     "lx": 700,
+     "ly": 365
+    }
+   ]
+  }
+ ]
+}

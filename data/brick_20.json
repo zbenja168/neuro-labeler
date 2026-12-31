@@ -1,0 +1,278 @@
+{
+ "brick": 20,
+ "title": "Pain Modulation and Altered Pain Processing",
+ "diagrams": [
+  {
+   "title": "Segmental gating and descending inhibition in the dorsal horn (schematic)",
+   "viewBox": "0 0 800 520",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"520\" fill=\"#f8f5ee\"/>\n<line x1=\"10\" y1=\"200\" x2=\"790\" y2=\"200\" stroke=\"#a8a29e\" stroke-width=\"2\" stroke-dasharray=\"8 6\"/>\n<text x=\"16\" y=\"190\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"15\" font-style=\"italic\">Brainstem</text>\n<text x=\"16\" y=\"222\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"15\" font-style=\"italic\">Spinal cord</text>\n<rect x=\"225\" y=\"240\" width=\"370\" height=\"268\" rx=\"30\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<text x=\"470\" y=\"264\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\" font-style=\"italic\">Dorsal horn</text>\n<line x1=\"625\" y1=\"232\" x2=\"625\" y2=\"512\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-dasharray=\"6 6\"/>\n<text x=\"632\" y=\"505\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\" font-style=\"italic\">Midline</text>\n<rect x=\"300\" y=\"24\" width=\"130\" height=\"40\" rx=\"8\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<rect x=\"250\" y=\"112\" width=\"130\" height=\"40\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#16a34a\" stroke-width=\"3\"/>\n<rect x=\"500\" y=\"112\" width=\"130\" height=\"40\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#16a34a\" stroke-width=\"3\"/>\n<path d=\"M350 64 L326 104\" stroke=\"#7c6a4f\" stroke-width=\"3\" fill=\"none\"/><polygon points=\"320,112 322,98 333,104\" fill=\"#7c6a4f\"/>\n<path d=\"M486 400 L690 400 L690 250\" fill=\"none\" stroke=\"#5b21b6\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\n<polygon points=\"690,232 680,252 700,252\" fill=\"#5b21b6\"/>\n<text x=\"640\" y=\"224\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\" font-style=\"italic\">to higher centers</text>\n<path d=\"M565 388 L565 412\" fill=\"none\" stroke=\"#d6c7b8\" stroke-width=\"12\"/>\n<path d=\"M565 152 L565 490 L472 490 L438 444\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n<path d=\"M565 340 L486 386\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"4\"/>\n<circle cx=\"486\" cy=\"386\" r=\"5\" fill=\"#16a34a\"/><circle cx=\"438\" cy=\"444\" r=\"5\" fill=\"#16a34a\"/>\n<path d=\"M315 152 L324 288\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"4\"/><circle cx=\"324\" cy=\"288\" r=\"5\" fill=\"#16a34a\"/>\n<path d=\"M20 300 L306 304\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<text x=\"20\" y=\"332\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\" font-style=\"italic\">Touch / pressure</text>\n<path d=\"M20 480 L380 480 L446 426\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"446\" cy=\"426\" r=\"6\" fill=\"#ea580c\"/>\n<text x=\"20\" y=\"506\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\" font-style=\"italic\">Noxious stimulus</text>\n<path d=\"M347 322 L436 386\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><circle cx=\"436\" cy=\"386\" r=\"5\" fill=\"#1e293b\"/>\n<path d=\"M332 330 L398 458\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><circle cx=\"398\" cy=\"458\" r=\"5\" fill=\"#1e293b\"/>\n<circle cx=\"330\" cy=\"310\" r=\"20\" fill=\"#64748b\" stroke=\"#1e293b\" stroke-width=\"3\"/>\n<circle cx=\"460\" cy=\"400\" r=\"26\" fill=\"#a78bfa\" stroke=\"#5b21b6\" stroke-width=\"3\"/>\n<g font-family=\"Segoe UI, sans-serif\" font-weight=\"700\" font-size=\"22\">\n<text x=\"282\" y=\"328\" fill=\"#15803d\">+</text><text x=\"334\" y=\"262\" fill=\"#15803d\">+</text><text x=\"405\" y=\"446\" fill=\"#15803d\">+</text>\n<text x=\"398\" y=\"352\" fill=\"#b91c1c\">-</text><text x=\"346\" y=\"410\" fill=\"#b91c1c\">-</text>\n<text x=\"520\" y=\"352\" fill=\"#b91c1c\">-</text><text x=\"470\" y=\"480\" fill=\"#b91c1c\">-</text>\n</g>",
+   "labels": [
+    {
+     "name": "Periaqueductal gray",
+     "accept": [
+      "PAG",
+      "periaqueductal grey",
+      "periaqueductal gray matter"
+     ],
+     "function": "Integrates incoming pain signals with behavioral and emotional context",
+     "x": 365,
+     "y": 44
+    },
+    {
+     "name": "Rostral ventromedial medulla",
+     "accept": [
+      "RVM",
+      "nucleus raphe magnus",
+      "raphe magnus",
+      "raphe"
+     ],
+     "function": "Bidirectional output: can suppress or facilitate pain processing",
+     "x": 315,
+     "y": 132,
+     "lx": 175,
+     "ly": 132
+    },
+    {
+     "name": "Locus coeruleus",
+     "accept": [
+      "LC",
+      "locus ceruleus"
+     ],
+     "function": "Noradrenergic; directly quiets afferent terminal and output cell",
+     "x": 565,
+     "y": 132,
+     "lx": 700,
+     "ly": 132
+    },
+    {
+     "name": "A-beta mechanoreceptive afferent",
+     "accept": [
+      "A-beta",
+      "Abeta",
+      "A beta fiber",
+      "A-beta afferent",
+      "mechanoreceptive afferent",
+      "mechanoreceptor afferent",
+      "A-beta fiber"
+     ],
+     "function": "Large fiber whose activity recruits local inhibition (rubbing relief)",
+     "x": 130,
+     "y": 302,
+     "lx": 130,
+     "ly": 262
+    },
+    {
+     "name": "Nociceptive afferent",
+     "accept": [
+      "nociceptor",
+      "nociceptive primary afferent",
+      "C fiber",
+      "nociceptive fiber",
+      "primary nociceptive afferent"
+     ],
+     "function": "Carries the injury signal and excites the dorsal horn output cell",
+     "x": 150,
+     "y": 480,
+     "lx": 150,
+     "ly": 440
+    },
+    {
+     "name": "Inhibitory interneuron",
+     "accept": [
+      "local inhibitory interneuron",
+      "inhibitory local-circuit neuron",
+      "interneuron",
+      "local inhibitory neuron",
+      "local-circuit neuron"
+     ],
+     "function": "Local cell recruited by touch and raphe input to close the gate",
+     "x": 318,
+     "y": 316,
+     "lx": 262,
+     "ly": 380
+    },
+    {
+     "name": "Projection neuron",
+     "accept": [
+      "dorsal horn projection neuron",
+      "dorsal-horn projection neuron",
+      "second-order neuron"
+     ],
+     "function": "Its firing rate sets how much signal leaves for the crossed tract",
+     "x": 466,
+     "y": 408,
+     "lx": 515,
+     "ly": 448
+    },
+    {
+     "name": "Presynaptic inhibition",
+     "accept": [
+      "presynaptic"
+     ],
+     "function": "Cuts excitatory transmitter release from the afferent terminal",
+     "x": 398,
+     "y": 458,
+     "lx": 310,
+     "ly": 452
+    },
+    {
+     "name": "Postsynaptic inhibition",
+     "accept": [
+      "postsynaptic",
+      "shunting inhibition"
+     ],
+     "function": "Moves the output cell from threshold or shunts its excitation",
+     "x": 436,
+     "y": 386,
+     "lx": 440,
+     "ly": 310
+    },
+    {
+     "name": "Decussation",
+     "accept": [
+      "midline crossing",
+      "crossing",
+      "crossing of the midline",
+      "decussating axon"
+     ],
+     "function": "Axon passes to the opposite side of the cord before going up",
+     "x": 625,
+     "y": 400,
+     "lx": 655,
+     "ly": 450
+    },
+    {
+     "name": "Ascending pathway",
+     "accept": [
+      "ascending tract",
+      "ascending nociceptive pathway"
+     ],
+     "function": "Delivers dorsal horn output toward the brain",
+     "x": 690,
+     "y": 320,
+     "lx": 740,
+     "ly": 320
+    }
+   ]
+  },
+  {
+   "title": "Convergence-projection model of referred pain (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/>\n<rect x=\"340\" y=\"170\" width=\"210\" height=\"210\" rx=\"30\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<text x=\"352\" y=\"366\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\" font-style=\"italic\">Dorsal horn</text>\n<line x1=\"590\" y1=\"150\" x2=\"590\" y2=\"480\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-dasharray=\"6 6\"/>\n<text x=\"598\" y=\"474\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\" font-style=\"italic\">Midline</text>\n<path d=\"M110 175 C70 135 40 100 70 75 C92 58 110 78 110 92 C110 78 128 58 150 75 C180 100 150 135 110 175 Z\" fill=\"#e07a5f\" stroke=\"#9a3412\" stroke-width=\"3\"/>\n<path d=\"M40 330 L190 330 Q205 330 205 345 L205 425 Q205 440 190 440 L40 440 Z\" fill=\"#f1d3b3\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<path d=\"M40 362 L205 362\" stroke=\"#e07a5f\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n<path d=\"M150 120 C260 120 330 200 424 262\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"5\"/><circle cx=\"424\" cy=\"262\" r=\"6\" fill=\"#16a34a\"/>\n<path d=\"M205 390 C300 390 350 340 424 290\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5\"/><circle cx=\"424\" cy=\"290\" r=\"6\" fill=\"#2563eb\"/>\n<path d=\"M476 276 L680 276 L680 150\" fill=\"none\" stroke=\"#5b21b6\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\n<polygon points=\"680,132 670,152 690,152\" fill=\"#5b21b6\"/>\n<circle cx=\"450\" cy=\"276\" r=\"27\" fill=\"#a78bfa\" stroke=\"#5b21b6\" stroke-width=\"3\"/>\n<path d=\"M600 80 C600 40 650 22 690 28 C740 24 775 50 770 85 C772 115 740 128 700 126 C650 132 600 120 600 80 Z\" fill=\"#f1d3b3\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<path d=\"M630 70 C650 50 670 80 690 60 M700 95 C720 75 735 100 750 80\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"2\"/>\n<g font-family=\"Segoe UI, sans-serif\" font-weight=\"700\" font-size=\"22\" fill=\"#15803d\"><text x=\"396\" y=\"244\">+</text><text x=\"396\" y=\"322\">+</text></g>\n<text x=\"40\" y=\"472\" font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\" font-style=\"italic\">Both inputs enter on the same side of the cord</text>",
+   "labels": [
+    {
+     "name": "Viscus",
+     "accept": [
+      "visceral organ",
+      "organ",
+      "heart",
+      "viscera",
+      "internal organ",
+      "visceral source"
+     ],
+     "function": "Tissue that actually generates the pain signal",
+     "x": 110,
+     "y": 110,
+     "lx": 60,
+     "ly": 200
+    },
+    {
+     "name": "Visceral afferent",
+     "accept": [
+      "visceral nociceptive afferent",
+      "visceral fiber",
+      "cardiac afferent"
+     ],
+     "function": "Carries input from the internal organ into the dorsal horn",
+     "x": 268,
+     "y": 151,
+     "lx": 290,
+     "ly": 100
+    },
+    {
+     "name": "Somatic region",
+     "accept": [
+      "somatic tissue",
+      "skin and muscle",
+      "skin",
+      "somatic site",
+      "referred site",
+      "body wall"
+     ],
+     "function": "Uninjured tissue where the pain is perceived",
+     "x": 120,
+     "y": 420,
+     "lx": 120,
+     "ly": 300
+    },
+    {
+     "name": "Somatic afferent",
+     "accept": [
+      "somatic nociceptive afferent",
+      "somatic fiber",
+      "cutaneous afferent"
+     ],
+     "function": "Carries input from skin and muscle to the same spinal segment",
+     "x": 300,
+     "y": 368,
+     "lx": 290,
+     "ly": 420
+    },
+    {
+     "name": "Projection neuron",
+     "accept": [
+      "dorsal horn projection neuron",
+      "dorsal-horn projection neuron",
+      "shared projection neuron",
+      "second-order neuron"
+     ],
+     "function": "Site of convergence; its output cannot identify the source",
+     "x": 450,
+     "y": 276,
+     "lx": 450,
+     "ly": 215
+    },
+    {
+     "name": "Decussation",
+     "accept": [
+      "midline crossing",
+      "crossing",
+      "crossing of the midline"
+     ],
+     "function": "Occurs after convergence, so referral can keep its sidedness",
+     "x": 590,
+     "y": 276,
+     "lx": 620,
+     "ly": 330
+    },
+    {
+     "name": "Ascending pathway",
+     "accept": [
+      "ascending tract",
+      "ascending nociceptive pathway"
+     ],
+     "function": "Shared route that both inputs use to reach the brain",
+     "x": 680,
+     "y": 210,
+     "lx": 735,
+     "ly": 210
+    },
+    {
+     "name": "Higher processing regions",
+     "accept": [
+      "brain",
+      "cortex",
+      "higher centers",
+      "higher brain regions",
+      "central processing"
+     ],
+     "function": "Must infer the origin and may attribute it to the familiar map",
+     "x": 690,
+     "y": 78,
+     "lx": 540,
+     "ly": 60
+    }
+   ]
+  }
+ ]
+}

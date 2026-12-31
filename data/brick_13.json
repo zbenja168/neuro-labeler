@@ -1,0 +1,394 @@
+{
+ "brick": 13,
+ "title": "Descending Motor Pathways",
+ "diagrams": [
+  {
+   "title": "Corticospinal tract: cortex to muscle (coronal schematic)",
+   "viewBox": "0 0 800 720",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"720\" fill=\"#f8f5ee\"/> <ellipse cx=\"400\" cy=\"170\" rx=\"300\" ry=\"150\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <ellipse cx=\"400\" cy=\"172\" rx=\"272\" ry=\"124\" fill=\"#f5f0e1\" stroke=\"#a8a29e\" stroke-width=\"1.5\"/> <line x1=\"400\" y1=\"20\" x2=\"400\" y2=\"120\" stroke=\"#7c6a4f\" stroke-width=\"3\"/> <path d=\"M372,150 q-30,-22 -52,6 q28,10 52,-6 Z\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/> <path d=\"M428,150 q30,-22 52,6 q-28,10 -52,-6 Z\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/> <ellipse cx=\"364\" cy=\"218\" rx=\"32\" ry=\"26\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <ellipse cx=\"436\" cy=\"218\" rx=\"32\" ry=\"26\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <ellipse cx=\"258\" cy=\"216\" rx=\"42\" ry=\"30\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <ellipse cx=\"542\" cy=\"216\" rx=\"42\" ry=\"30\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <rect x=\"338\" y=\"296\" width=\"124\" height=\"60\" rx=\"14\" fill=\"#efe6d2\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <ellipse cx=\"400\" cy=\"402\" rx=\"88\" ry=\"44\" fill=\"#efe6d2\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <path d=\"M348,448 L452,448 L430,540 L370,540 Z\" fill=\"#efe6d2\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <rect x=\"372\" y=\"540\" width=\"56\" height=\"62\" fill=\"#efe6d2\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <line x1=\"400\" y1=\"300\" x2=\"400\" y2=\"600\" stroke=\"#a8a29e\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/> <ellipse cx=\"400\" cy=\"656\" rx=\"125\" ry=\"46\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <path d=\"M400,648 L372,640 L352,622 L340,628 L356,652 L330,668 L346,686 L376,676 L400,664 L424,676 L454,686 L470,668 L444,652 L460,628 L448,622 L428,640 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <g stroke=\"#f0a3a3\" stroke-width=\"2\" fill=\"none\"> <path d=\"M130,150 Q230,170 314,208\"/><path d=\"M150,105 Q240,150 314,208\"/><path d=\"M250,62 Q290,140 314,208\"/><path d=\"M320,45 Q325,130 314,208\"/> </g> <path d=\"M190,84 Q262,140 314,212 Q330,250 372,300 L380,356 L384,446 L388,500\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\"/> <polygon points=\"190,66 176,90 204,90\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1.5\"/> <path d=\"M388,500 L416,534 L416,602 L474,640 L452,664\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\"/> <path d=\"M388,500 L390,602 L388,672\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/> <circle cx=\"448\" cy=\"668\" r=\"8\" fill=\"#9a3412\" stroke=\"#3b1d0a\" stroke-width=\"1.5\"/> <path d=\"M448,668 Q470,706 560,700 L668,676\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"4\"/> <ellipse cx=\"706\" cy=\"668\" rx=\"46\" ry=\"17\" fill=\"#e07a5f\" stroke=\"#9a3412\" stroke-width=\"2.5\"/> <text x=\"706\" y=\"640\" font-size=\"14\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Skeletal muscle</text> <text x=\"476\" y=\"331\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Midbrain</text> <text x=\"120\" y=\"28\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Left hemisphere</text> <text x=\"570\" y=\"28\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Right hemisphere</text> <text x=\"150\" y=\"662\" font-size=\"14\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Cord, transverse section</text> <text x=\"150\" y=\"680\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">(anterior at bottom)</text> <text x=\"690\" y=\"352\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Coronal view;</text> <text x=\"690\" y=\"369\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">dashed line = midline</text>",
+   "labels": [
+    {
+     "name": "Primary motor cortex",
+     "accept": [
+      "motor cortex",
+      "precentral gyrus",
+      "M1",
+      "primary motor area"
+     ],
+     "function": "Precentral gyrus site where the voluntary command neurons begin",
+     "x": 190,
+     "y": 80,
+     "lx": 70,
+     "ly": 60
+    },
+    {
+     "name": "Corona radiata",
+     "accept": [
+      "corona radiata fibers"
+     ],
+     "function": "White matter fan the axons pass through first, just under the cortex",
+     "x": 252,
+     "y": 136,
+     "lx": 60,
+     "ly": 250
+    },
+    {
+     "name": "Posterior limb of internal capsule",
+     "accept": [
+      "posterior limb of the internal capsule",
+      "internal capsule",
+      "posterior limb",
+      "PLIC",
+      "internal capsule posterior limb"
+     ],
+     "function": "Narrow passage between deep nuclei; infarct gives opposite hemiparesis",
+     "x": 316,
+     "y": 218,
+     "lx": 180,
+     "ly": 330
+    },
+    {
+     "name": "Basis pons",
+     "accept": [
+      "basilar pons",
+      "pons",
+      "basis pontis",
+      "ventral pons"
+     ],
+     "function": "Brainstem level the fibers descend through right after the midbrain",
+     "x": 382,
+     "y": 402,
+     "lx": 230,
+     "ly": 410
+    },
+    {
+     "name": "Medullary pyramid",
+     "accept": [
+      "pyramid",
+      "medullary pyramids",
+      "pyramids"
+     ],
+     "function": "Bulge carrying the still-uncrossed fibers just above their crossing",
+     "x": 386,
+     "y": 470,
+     "lx": 240,
+     "ly": 480
+    },
+    {
+     "name": "Pyramidal decussation",
+     "accept": [
+      "decussation",
+      "decussation of the pyramids",
+      "motor decussation"
+     ],
+     "function": "About 90% of fibers cross here; lesions below it give same-side signs",
+     "x": 402,
+     "y": 517,
+     "lx": 560,
+     "ly": 490
+    },
+    {
+     "name": "Lateral corticospinal tract",
+     "accept": [
+      "lateral CST",
+      "LCST",
+      "lateral corticospinal"
+     ],
+     "function": "Crossed fibers driving fine movement of distal limb muscles",
+     "x": 416,
+     "y": 572,
+     "lx": 560,
+     "ly": 560
+    },
+    {
+     "name": "Anterior corticospinal tract",
+     "accept": [
+      "anterior CST",
+      "ACST",
+      "medial corticospinal tract",
+      "ventral corticospinal tract",
+      "medial CST",
+      "anterior corticospinal"
+     ],
+     "function": "Uncrossed 10% of fibers that end bilaterally for axial muscles",
+     "x": 390,
+     "y": 572,
+     "lx": 250,
+     "ly": 560
+    },
+    {
+     "name": "Lower motor neuron",
+     "accept": [
+      "LMN",
+      "anterior horn cell",
+      "ventral horn cell",
+      "alpha motor neuron",
+      "lower motor neuron cell body",
+      "anterior horn"
+     ],
+     "function": "Cell whose loss causes flaccid weakness, fasciculations and atrophy",
+     "x": 448,
+     "y": 668,
+     "lx": 590,
+     "ly": 620
+    }
+   ]
+  },
+  {
+   "title": "Spinal cord cross-section: lateral and medial motor systems",
+   "viewBox": "0 0 800 560",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"560\" fill=\"#f8f5ee\"/> <ellipse cx=\"400\" cy=\"280\" rx=\"270\" ry=\"212\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/> <line x1=\"400\" y1=\"492\" x2=\"400\" y2=\"322\" stroke=\"#7c6a4f\" stroke-width=\"3\"/> <line x1=\"400\" y1=\"68\" x2=\"400\" y2=\"240\" stroke=\"#a8a29e\" stroke-width=\"2\"/> <path d=\"M400,258 L430,254 C445,200 468,150 498,108 L522,120 C502,170 492,220 492,258 C545,268 566,310 554,372 C542,414 498,422 470,400 C450,380 440,332 430,306 L400,302 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <path d=\"M400,258 L370,254 C355,200 332,150 302,108 L278,120 C298,170 308,220 308,258 C255,268 234,310 246,372 C258,414 302,422 330,400 C350,380 360,332 370,306 L400,302 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <circle cx=\"400\" cy=\"280\" r=\"5\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/> <line x1=\"500\" y1=\"270\" x2=\"500\" y2=\"414\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/> <circle cx=\"470\" cy=\"340\" r=\"6\" fill=\"#9a3412\"/><circle cx=\"478\" cy=\"372\" r=\"6\" fill=\"#9a3412\"/> <circle cx=\"528\" cy=\"330\" r=\"6\" fill=\"#9a3412\"/><circle cx=\"530\" cy=\"368\" r=\"6\" fill=\"#9a3412\"/> <path d=\"M478,372 Q500,440 540,474 M530,368 Q540,430 540,474 M540,474 L640,528\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"3.5\"/> <ellipse cx=\"216\" cy=\"212\" rx=\"42\" ry=\"36\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/> <ellipse cx=\"196\" cy=\"290\" rx=\"32\" ry=\"24\" fill=\"#f97316\" stroke=\"#9a3412\" stroke-width=\"2\"/> <ellipse cx=\"373\" cy=\"430\" rx=\"18\" ry=\"34\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/> <ellipse cx=\"312\" cy=\"446\" rx=\"30\" ry=\"18\" fill=\"#a855f7\" stroke=\"#6b21a8\" stroke-width=\"2\"/> <text x=\"400\" y=\"34\" font-size=\"16\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Posterior (dorsal)</text> <text x=\"400\" y=\"530\" font-size=\"16\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Anterior (ventral)</text> <text x=\"690\" y=\"545\" font-size=\"14\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">to skeletal muscle</text> <text x=\"20\" y=\"60\" font-size=\"13\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Transverse section of the cord</text> <text x=\"20\" y=\"78\" font-size=\"13\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Colored areas = descending tracts</text>",
+   "labels": [
+    {
+     "name": "Lateral corticospinal tract",
+     "accept": [
+      "lateral CST",
+      "LCST",
+      "lateral corticospinal"
+     ],
+     "function": "Crossed pyramidal fibers; a cut here gives same-side spastic weakness",
+     "x": 216,
+     "y": 212,
+     "lx": 70,
+     "ly": 160
+    },
+    {
+     "name": "Rubrospinal tract",
+     "accept": [
+      "rubrospinal"
+     ],
+     "function": "Second member of the group for fine movement of the distal limbs",
+     "x": 196,
+     "y": 290,
+     "lx": 60,
+     "ly": 330
+    },
+    {
+     "name": "Anterior corticospinal tract",
+     "accept": [
+      "anterior CST",
+      "ACST",
+      "medial corticospinal tract",
+      "medial CST",
+      "ventral corticospinal tract",
+      "anterior corticospinal"
+     ],
+     "function": "Uncrossed pyramidal fibers ending bilaterally; one-sided loss is masked",
+     "x": 373,
+     "y": 440,
+     "lx": 250,
+     "ly": 522
+    },
+    {
+     "name": "Vestibulospinal tract",
+     "accept": [
+      "vestibulospinal",
+      "medial vestibulospinal tract",
+      "lateral vestibulospinal tract",
+      "VST"
+     ],
+     "function": "Posture and balance through extensors, using input from CN VIII",
+     "x": 304,
+     "y": 446,
+     "lx": 150,
+     "ly": 450
+    },
+    {
+     "name": "Medial ventral horn",
+     "accept": [
+      "medial anterior horn",
+      "medial ventral horn LMNs",
+      "medial part of ventral horn"
+     ],
+     "function": "Neurons here supply axial and proximal limb muscles",
+     "x": 474,
+     "y": 356,
+     "lx": 452,
+     "ly": 200
+    },
+    {
+     "name": "Lateral ventral horn",
+     "accept": [
+      "lateral anterior horn",
+      "lateral ventral horn LMNs",
+      "lateral part of ventral horn"
+     ],
+     "function": "Neurons here supply distal limb muscles",
+     "x": 534,
+     "y": 346,
+     "lx": 700,
+     "ly": 330
+    },
+    {
+     "name": "Dorsal horn",
+     "accept": [
+      "posterior horn",
+      "dorsal gray horn"
+     ],
+     "function": "Gray matter region where sensory neurons enter the cord",
+     "x": 502,
+     "y": 150,
+     "lx": 640,
+     "ly": 110
+    },
+    {
+     "name": "Ventral root",
+     "accept": [
+      "anterior root",
+      "LMN axons",
+      "lower motor neuron axons",
+      "motor root",
+      "spinal nerve"
+     ],
+     "function": "Bundle of motor axons leaving for the periphery; no crossing",
+     "x": 590,
+     "y": 501,
+     "lx": 690,
+     "ly": 440
+    }
+   ]
+  },
+  {
+   "title": "Corticobulbar control of the face: UMN vs LMN lesion",
+   "viewBox": "0 0 800 580",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"580\" fill=\"#f8f5ee\"/> <ellipse cx=\"250\" cy=\"76\" rx=\"96\" ry=\"40\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <ellipse cx=\"550\" cy=\"76\" rx=\"96\" ry=\"40\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <rect x=\"216\" y=\"226\" width=\"368\" height=\"118\" rx=\"20\" fill=\"#efe6d2\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <line x1=\"400\" y1=\"20\" x2=\"400\" y2=\"380\" stroke=\"#a8a29e\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/> <g fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.5\"><path d=\"M250,112 L250,190\"/><path d=\"M250,190 Q265,225 290,252\"/><path d=\"M250,190 C330,200 440,215 490,254\"/><path d=\"M250,190 C320,235 420,290 483,303\"/></g><polygon points=\"250,58 237,82 263,82\" fill=\"#dc2626\" stroke=\"#3b1d0a\" stroke-width=\"1.5\"/> <g fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3.5\"><path d=\"M550,112 L550,190\"/><path d=\"M550,190 Q535,225 510,252\"/><path d=\"M550,190 C470,200 360,215 310,254\"/><path d=\"M550,190 C480,235 380,290 317,303\"/></g><polygon points=\"550,58 537,82 563,82\" fill=\"#7c3aed\" stroke=\"#3b1d0a\" stroke-width=\"1.5\"/> <path d=\"M516,265 C570,265 600,285 612,318 M516,305 C560,305 596,310 612,318 M612,318 L620,400 M620,400 C600,430 520,426 462,430 M620,400 C610,470 530,500 462,505\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"6\" stroke-linecap=\"round\"/> <path d=\"M284,265 C230,265 200,285 188,318 M284,305 C240,305 204,310 188,318 M188,318 L180,400 M180,400 C200,430 280,426 338,430 M180,400 C190,470 270,500 338,505\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"6\" stroke-linecap=\"round\"/> <g fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"> <circle cx=\"300\" cy=\"265\" r=\"17\"/><circle cx=\"300\" cy=\"305\" r=\"17\"/><circle cx=\"500\" cy=\"265\" r=\"17\"/><circle cx=\"500\" cy=\"305\" r=\"17\"/> </g> <circle cx=\"400\" cy=\"468\" r=\"80\" fill=\"#f1d3b3\" stroke=\"#7c6a4f\" stroke-width=\"3\"/> <line x1=\"320\" y1=\"468\" x2=\"480\" y2=\"468\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/> <line x1=\"400\" y1=\"388\" x2=\"400\" y2=\"548\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/> <path d=\"M350,430 q18,-12 36,0 M414,430 q18,-12 36,0\" fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"3\"/> <ellipse cx=\"368\" cy=\"448\" rx=\"9\" ry=\"5\" fill=\"#3b1d0a\"/><ellipse cx=\"432\" cy=\"448\" rx=\"9\" ry=\"5\" fill=\"#3b1d0a\"/> <path d=\"M366,506 q34,20 68,0\" fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"3\"/> <g stroke=\"#0b1220\" stroke-width=\"5\" stroke-linecap=\"round\"> <path d=\"M238,138 L262,162 M262,138 L238,162\"/> <path d=\"M606,348 L630,372 M630,348 L606,372\"/> </g> <text x=\"250\" y=\"24\" font-size=\"15\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Left hemisphere</text> <text x=\"550\" y=\"24\" font-size=\"15\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Right hemisphere</text> <text x=\"400\" y=\"246\" font-size=\"14\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Pons</text> <text x=\"290\" y=\"566\" font-size=\"14\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Patient's left</text> <text x=\"510\" y=\"566\" font-size=\"14\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Patient's right</text> <text x=\"275\" y=\"145\" font-size=\"17\" font-weight=\"700\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">A</text> <text x=\"640\" y=\"352\" font-size=\"17\" font-weight=\"700\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">B</text> <text x=\"20\" y=\"200\" font-size=\"13\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">X = lesion site</text>",
+   "labels": [
+    {
+     "name": "Motor cortex",
+     "accept": [
+      "primary motor cortex",
+      "precentral gyrus",
+      "cortex",
+      "pyramidal cell"
+     ],
+     "function": "Where the descending neurons for voluntary face movement begin",
+     "x": 250,
+     "y": 76,
+     "lx": 110,
+     "ly": 76
+    },
+    {
+     "name": "Corticobulbar tract",
+     "accept": [
+      "corticobulbar fibers",
+      "corticobulbar",
+      "corticonuclear tract",
+      "CBT"
+     ],
+     "function": "Fibers through the capsular genu to cranial nerve nuclei",
+     "x": 550,
+     "y": 150,
+     "lx": 680,
+     "ly": 150
+    },
+    {
+     "name": "Facial nucleus, upper-face neurons",
+     "accept": [
+      "upper face neurons",
+      "upper facial nucleus",
+      "facial nucleus upper",
+      "upper facial motor nucleus",
+      "upper face LMNs",
+      "upper part of facial nucleus"
+     ],
+     "function": "Lower motor neurons with input from both hemispheres",
+     "x": 500,
+     "y": 265,
+     "lx": 690,
+     "ly": 215
+    },
+    {
+     "name": "Facial nucleus, lower-face neurons",
+     "accept": [
+      "lower face neurons",
+      "lower facial nucleus",
+      "facial nucleus lower",
+      "lower facial motor nucleus",
+      "lower face LMNs",
+      "lower part of facial nucleus"
+     ],
+     "function": "Lower motor neurons with input from the opposite hemisphere only",
+     "x": 500,
+     "y": 305,
+     "lx": 540,
+     "ly": 380
+    },
+    {
+     "name": "Facial nerve",
+     "accept": [
+      "CN VII",
+      "cranial nerve VII",
+      "CN 7",
+      "facial nerve (CN VII)",
+      "seventh nerve"
+     ],
+     "function": "Peripheral axons to one whole half of the muscles of expression",
+     "x": 181,
+     "y": 360,
+     "lx": 80,
+     "ly": 360
+    },
+    {
+     "name": "Upper facial muscles",
+     "accept": [
+      "upper face muscles",
+      "forehead muscles",
+      "forehead",
+      "frontalis",
+      "eyebrow muscles"
+     ],
+     "function": "Raise the eyebrow; still work after a one-sided cortical stroke",
+     "x": 444,
+     "y": 414,
+     "lx": 700,
+     "ly": 440
+    },
+    {
+     "name": "Lower facial muscles",
+     "accept": [
+      "lower face muscles",
+      "mouth muscles",
+      "muscles of the mouth"
+     ],
+     "function": "Move the mouth; become weak opposite a cortical stroke",
+     "x": 446,
+     "y": 510,
+     "lx": 640,
+     "ly": 520
+    },
+    {
+     "name": "Upper motor neuron lesion",
+     "accept": [
+      "UMN lesion",
+      "stroke",
+      "central facial palsy",
+      "upper motor neuron",
+      "UMN"
+     ],
+     "function": "Damage that droops the patient's right mouth but spares the brow",
+     "x": 250,
+     "y": 150,
+     "lx": 110,
+     "ly": 150
+    },
+    {
+     "name": "Lower motor neuron lesion",
+     "accept": [
+      "LMN lesion",
+      "Bell's palsy",
+      "Bell palsy",
+      "facial nerve palsy",
+      "lower motor neuron",
+      "LMN",
+      "peripheral facial palsy"
+     ],
+     "function": "Damage that paralyzes brow and mouth together on the patient's right",
+     "x": 618,
+     "y": 360,
+     "lx": 730,
+     "ly": 340
+    }
+   ]
+  }
+ ]
+}

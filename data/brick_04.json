@@ -1,0 +1,234 @@
+{
+ "brick": 4,
+ "title": "Cerebral Palsy (CP)",
+ "diagrams": [
+  {
+   "title": "Where the injury is: CP lesion map, coronal view (schematic)",
+   "viewBox": "0 0 900 640",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"900\" height=\"640\" fill=\"#f8f5ee\"/><text x=\"20\" y=\"28\" font-size=\"16\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Coronal schematic, not to scale</text><text x=\"450\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Midline</text><ellipse cx=\"330\" cy=\"520\" rx=\"95\" ry=\"55\" fill=\"#e9d5b5\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M250,490 Q330,508 410,490\" fill=\"none\" stroke=\"#a8916c\" stroke-width=\"1.5\"/><path d=\"M250,508 Q330,526 410,508\" fill=\"none\" stroke=\"#a8916c\" stroke-width=\"1.5\"/><path d=\"M250,526 Q330,544 410,526\" fill=\"none\" stroke=\"#a8916c\" stroke-width=\"1.5\"/><path d=\"M250,544 Q330,562 410,544\" fill=\"none\" stroke=\"#a8916c\" stroke-width=\"1.5\"/><ellipse cx=\"570\" cy=\"520\" rx=\"95\" ry=\"55\" fill=\"#e9d5b5\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M490,490 Q570,508 650,490\" fill=\"none\" stroke=\"#a8916c\" stroke-width=\"1.5\"/><path d=\"M490,508 Q570,526 650,508\" fill=\"none\" stroke=\"#a8916c\" stroke-width=\"1.5\"/><path d=\"M490,526 Q570,544 650,526\" fill=\"none\" stroke=\"#a8916c\" stroke-width=\"1.5\"/><path d=\"M490,544 Q570,562 650,544\" fill=\"none\" stroke=\"#a8916c\" stroke-width=\"1.5\"/><rect x=\"422\" y=\"400\" width=\"56\" height=\"225\" rx=\"18\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><ellipse cx=\"450\" cy=\"235\" rx=\"310\" ry=\"200\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><ellipse cx=\"450\" cy=\"235\" rx=\"285\" ry=\"176\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"1.5\"/><path d=\"M450,35 L450,150\" stroke=\"#7c6a4f\" stroke-width=\"4\" fill=\"none\"/><path d=\"M502,50 A297,188 0 0 1 660,102\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"22\" opacity=\"0.6\"/><ellipse cx=\"385\" cy=\"215\" rx=\"48\" ry=\"22\" transform=\"rotate(-12 385 215)\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><ellipse cx=\"515\" cy=\"215\" rx=\"48\" ry=\"22\" transform=\"rotate(12 515 215)\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><ellipse cx=\"250\" cy=\"300\" rx=\"52\" ry=\"32\" fill=\"#b89f84\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><ellipse cx=\"650\" cy=\"300\" rx=\"52\" ry=\"32\" fill=\"#b89f84\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><ellipse cx=\"318\" cy=\"205\" rx=\"30\" ry=\"30\" fill=\"#fca5a5\" opacity=\"0.6\" stroke=\"#b91c1c\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><ellipse cx=\"360\" cy=\"240\" rx=\"15\" ry=\"7\" transform=\"rotate(-12 360 240)\" fill=\"#db2777\" stroke=\"#831843\" stroke-width=\"2\"/><path d=\"M508,62 C545,110 580,165 576,215 C570,275 535,345 490,415 C470,445 458,470 456,612\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"5\"/><path d=\"M636,100 C640,150 625,195 608,232 C585,285 545,350 502,418 C482,448 470,472 468,612\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"5\"/><text x=\"885\" y=\"628\" font-size=\"14\" text-anchor=\"end\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Red and orange = descending motor fibers</text>",
+   "labels": [
+    {
+     "name": "Motor cortex",
+     "accept": [
+      "primary motor cortex",
+      "precentral gyrus",
+      "M1"
+     ],
+     "function": "Focal perinatal stroke here gives spastic hemiplegia",
+     "x": 589,
+     "y": 69,
+     "lx": 770,
+     "ly": 45
+    },
+    {
+     "name": "Leg corticospinal fibers",
+     "accept": [
+      "lower extremity corticospinal fibers",
+      "leg fibers",
+      "lower extremity fibers",
+      "leg corticospinal tract"
+     ],
+     "function": "Innermost descending motor fibers; hit hardest in preterm injury",
+     "x": 571,
+     "y": 170,
+     "lx": 520,
+     "ly": 120
+    },
+    {
+     "name": "Arm corticospinal fibers",
+     "accept": [
+      "upper extremity corticospinal fibers",
+      "arm fibers",
+      "upper extremity fibers",
+      "arm corticospinal tract"
+     ],
+     "function": "Outer descending motor fibers; relatively spared in diplegia",
+     "x": 620,
+     "y": 205,
+     "lx": 820,
+     "ly": 190
+    },
+    {
+     "name": "Periventricular white matter",
+     "accept": [
+      "periventricular leukomalacia",
+      "PVL",
+      "periventricular white matter injury",
+      "PVL zone"
+     ],
+     "function": "Preterm injury zone: failed myelination, then spastic diplegia",
+     "x": 312,
+     "y": 200,
+     "lx": 75,
+     "ly": 150
+    },
+    {
+     "name": "Germinal matrix",
+     "accept": [
+      "germinal matrix vessels"
+     ],
+     "function": "Fragile preterm vessels here rupture and bleed into the CSF",
+     "x": 358,
+     "y": 241,
+     "lx": 345,
+     "ly": 350
+    },
+    {
+     "name": "Lateral ventricle",
+     "accept": [
+      "ventricle",
+      "lateral ventricles"
+     ],
+     "function": "CSF cavity; enlarges in a third of infants after a bleed",
+     "x": 395,
+     "y": 212,
+     "lx": 360,
+     "ly": 115
+    },
+    {
+     "name": "Basal ganglia",
+     "accept": [
+      "deep gray nuclei",
+      "basal nuclei"
+     ],
+     "function": "Kernicterus target; injury gives the dyskinetic type",
+     "x": 250,
+     "y": 300,
+     "lx": 80,
+     "ly": 330
+    },
+    {
+     "name": "Cerebellum",
+     "accept": [
+      "cerebellar hemisphere"
+     ],
+     "function": "Injury gives wide-based gait, dysmetria, intention tremor",
+     "x": 300,
+     "y": 525,
+     "lx": 130,
+     "ly": 590
+    },
+    {
+     "name": "Brainstem",
+     "accept": [
+      "brain stem"
+     ],
+     "function": "Drives primitive reflexes until higher centers suppress them",
+     "x": 440,
+     "y": 520,
+     "lx": 450,
+     "ly": 455
+    }
+   ]
+  },
+  {
+   "title": "Intraventricular hemorrhage of prematurity: extent and outcome (schematic)",
+   "viewBox": "0 0 900 600",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"900\" height=\"600\" fill=\"#f8f5ee\"/><text x=\"450\" y=\"24\" font-size=\"15\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Coronal views of a preterm brain. Blue = CSF, dark red = blood</text><ellipse cx=\"150\" cy=\"160\" rx=\"108\" ry=\"86\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M150,74 L150,110\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><text x=\"15\" y=\"82\" font-size=\"18\" font-weight=\"700\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">A</text><text x=\"150\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">No bleed (reference)</text><ellipse cx=\"114\" cy=\"155\" rx=\"26\" ry=\"15\" transform=\"rotate(-15 114 155)\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><ellipse cx=\"186\" cy=\"155\" rx=\"26\" ry=\"15\" transform=\"rotate(15 186 155)\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><ellipse cx=\"96\" cy=\"174\" rx=\"10\" ry=\"6\" fill=\"#f9a8d4\" stroke=\"#7c6a4f\" stroke-width=\"1.5\"/><ellipse cx=\"204\" cy=\"174\" rx=\"10\" ry=\"6\" fill=\"#f9a8d4\" stroke=\"#7c6a4f\" stroke-width=\"1.5\"/><ellipse cx=\"450\" cy=\"160\" rx=\"108\" ry=\"86\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M450,74 L450,110\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><text x=\"315\" y=\"82\" font-size=\"18\" font-weight=\"700\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">B</text><text x=\"450\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">About 30% of one cavity filled</text><ellipse cx=\"414\" cy=\"155\" rx=\"26\" ry=\"15\" transform=\"rotate(-15 414 155)\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><ellipse cx=\"486\" cy=\"155\" rx=\"26\" ry=\"15\" transform=\"rotate(15 486 155)\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><ellipse cx=\"396\" cy=\"174\" rx=\"10\" ry=\"6\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"1.5\"/><ellipse cx=\"504\" cy=\"174\" rx=\"10\" ry=\"6\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"1.5\"/><ellipse cx=\"404\" cy=\"174\" rx=\"10\" ry=\"6\" fill=\"#991b1b\"/><ellipse cx=\"401\" cy=\"161\" rx=\"11\" ry=\"9\" fill=\"#991b1b\"/><ellipse cx=\"750\" cy=\"160\" rx=\"108\" ry=\"86\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M750,74 L750,110\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><text x=\"615\" y=\"82\" font-size=\"18\" font-weight=\"700\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">C</text><text x=\"750\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Cavities clear of blood</text><ellipse cx=\"714\" cy=\"155\" rx=\"26\" ry=\"15\" transform=\"rotate(-15 714 155)\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><ellipse cx=\"786\" cy=\"155\" rx=\"26\" ry=\"15\" transform=\"rotate(15 786 155)\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><ellipse cx=\"696\" cy=\"174\" rx=\"10\" ry=\"6\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"1.5\"/><ellipse cx=\"804\" cy=\"174\" rx=\"10\" ry=\"6\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"1.5\"/><ellipse cx=\"696\" cy=\"174\" rx=\"11\" ry=\"7\" fill=\"#991b1b\" stroke=\"#450a0a\" stroke-width=\"1\"/><ellipse cx=\"150\" cy=\"440\" rx=\"108\" ry=\"86\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M150,354 L150,390\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><text x=\"15\" y=\"362\" font-size=\"18\" font-weight=\"700\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">D</text><text x=\"150\" y=\"346\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Blood extends into brain tissue</text><ellipse cx=\"114\" cy=\"435\" rx=\"26\" ry=\"15\" transform=\"rotate(-15 114 435)\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><ellipse cx=\"186\" cy=\"435\" rx=\"26\" ry=\"15\" transform=\"rotate(15 186 435)\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><ellipse cx=\"96\" cy=\"454\" rx=\"10\" ry=\"6\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"1.5\"/><ellipse cx=\"204\" cy=\"454\" rx=\"10\" ry=\"6\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"1.5\"/><ellipse cx=\"114\" cy=\"435\" rx=\"25\" ry=\"14\" transform=\"rotate(-15 114 435)\" fill=\"#991b1b\"/><path d=\"M107,429 C84,426 70,408 82,394 C93,382 116,386 128,401 C136,413 126,428 107,429 Z\" fill=\"#991b1b\" opacity=\"0.9\"/><ellipse cx=\"450\" cy=\"440\" rx=\"108\" ry=\"86\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M450,354 L450,390\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><text x=\"315\" y=\"362\" font-size=\"18\" font-weight=\"700\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">E</text><text x=\"450\" y=\"346\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">About 70% of one cavity filled</text><ellipse cx=\"406\" cy=\"435\" rx=\"34\" ry=\"20\" transform=\"rotate(-15 406 435)\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><ellipse cx=\"494\" cy=\"435\" rx=\"34\" ry=\"20\" transform=\"rotate(15 494 435)\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><ellipse cx=\"380\" cy=\"454\" rx=\"10\" ry=\"6\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"1.5\"/><ellipse cx=\"520\" cy=\"454\" rx=\"10\" ry=\"6\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"1.5\"/><ellipse cx=\"399\" cy=\"437\" rx=\"24\" ry=\"16\" transform=\"rotate(-15 399 437)\" fill=\"#991b1b\"/><ellipse cx=\"750\" cy=\"440\" rx=\"108\" ry=\"86\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M750,354 L750,390\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><text x=\"615\" y=\"362\" font-size=\"18\" font-weight=\"700\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">F</text><text x=\"750\" y=\"346\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Weeks after a bleed</text><ellipse cx=\"694\" cy=\"435\" rx=\"46\" ry=\"32\" transform=\"rotate(-15 694 435)\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><ellipse cx=\"806\" cy=\"435\" rx=\"46\" ry=\"32\" transform=\"rotate(15 806 435)\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/>",
+   "labels": [
+    {
+     "name": "Germinal matrix",
+     "accept": [
+      "germinal matrix vessels"
+     ],
+     "function": "Fragile preterm vessels here rupture with swings in blood flow",
+     "x": 96,
+     "y": 174,
+     "lx": 60,
+     "ly": 275
+    },
+    {
+     "name": "Lateral ventricle",
+     "accept": [
+      "ventricle",
+      "lateral ventricles"
+     ],
+     "function": "CSF space; the fraction filled by blood sets the severity",
+     "x": 186,
+     "y": 155,
+     "lx": 225,
+     "ly": 275
+    },
+    {
+     "name": "Grade II IVH",
+     "accept": [
+      "grade II",
+      "grade 2",
+      "grade 2 ivh",
+      "II",
+      "2",
+      "grade II intraventricular hemorrhage"
+     ],
+     "function": "Blood fills 10-50% of the cavity; usually favorable outcome",
+     "x": 401,
+     "y": 161,
+     "lx": 450,
+     "ly": 275
+    },
+    {
+     "name": "Grade I IVH",
+     "accept": [
+      "grade I",
+      "grade 1",
+      "grade 1 ivh",
+      "I",
+      "1",
+      "grade I intraventricular hemorrhage"
+     ],
+     "function": "Bleed confined to its site of origin; usually favorable outcome",
+     "x": 696,
+     "y": 174,
+     "lx": 750,
+     "ly": 275
+    },
+    {
+     "name": "Grade IV IVH",
+     "accept": [
+      "grade IV",
+      "grade 4",
+      "grade 4 ivh",
+      "IV",
+      "4",
+      "periventricular hemorrhagic infarction",
+      "periventricular hemorrhage infarction",
+      "PVHI"
+     ],
+     "function": "Hemorrhagic infarction of parenchyma; highest risk of CP",
+     "x": 100,
+     "y": 407,
+     "lx": 150,
+     "ly": 555
+    },
+    {
+     "name": "Grade III IVH",
+     "accept": [
+      "grade III",
+      "grade 3",
+      "grade 3 ivh",
+      "III",
+      "3",
+      "grade III intraventricular hemorrhage"
+     ],
+     "function": "Over 50% filled; raised risk of neurodevelopmental impairment",
+     "x": 400,
+     "y": 437,
+     "lx": 450,
+     "ly": 555
+    },
+    {
+     "name": "Hydrocephalus",
+     "accept": [
+      "posthemorrhagic hydrocephalus",
+      "ventriculomegaly",
+      "enlarged ventricles"
+     ],
+     "function": "Develops in about a third of infants after this kind of bleed",
+     "x": 806,
+     "y": 435,
+     "lx": 750,
+     "ly": 555
+    }
+   ]
+  }
+ ]
+}

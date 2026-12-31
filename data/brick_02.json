@@ -1,0 +1,301 @@
+{
+ "brick": 2,
+ "title": "Development of the Nervous System",
+ "diagrams": [
+  {
+   "title": "Neural tube just after closure, cross-section (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/><path d=\"M40 70 Q400 20 760 70 L760 96 Q400 46 40 96 Z\" fill=\"#f1d3b3\" stroke=\"#a8754a\" stroke-width=\"2.5\"/><g fill=\"#eab308\" stroke=\"#a16207\" stroke-width=\"2\"><circle cx=\"268\" cy=\"118\" r=\"11\"/><circle cx=\"290\" cy=\"108\" r=\"11\"/><circle cx=\"286\" cy=\"131\" r=\"11\"/><circle cx=\"308\" cy=\"124\" r=\"11\"/><circle cx=\"532\" cy=\"118\" r=\"11\"/><circle cx=\"510\" cy=\"108\" r=\"11\"/><circle cx=\"514\" cy=\"131\" r=\"11\"/><circle cx=\"492\" cy=\"124\" r=\"11\"/></g><ellipse cx=\"400\" cy=\"270\" rx=\"135\" ry=\"145\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><ellipse cx=\"400\" cy=\"270\" rx=\"102\" ry=\"115\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><ellipse cx=\"400\" cy=\"270\" rx=\"56\" ry=\"82\" fill=\"#f0abab\" stroke=\"#9a3412\" stroke-width=\"2.5\"/><ellipse cx=\"400\" cy=\"270\" rx=\"15\" ry=\"56\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><circle cx=\"400\" cy=\"458\" r=\"23\" fill=\"#94a3b8\" stroke=\"#475569\" stroke-width=\"3\"/><g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"16\"><text x=\"30\" y=\"34\" font-weight=\"700\">Dorsal</text><text x=\"30\" y=\"486\" font-weight=\"700\">Ventral</text><text x=\"520\" y=\"486\" font-size=\"13\" fill=\"#6b4a14\">cross-section just after tube closure</text></g>",
+   "labels": [
+    {
+     "name": "Surface ectoderm",
+     "accept": [
+      "ectoderm",
+      "surface ectoderm layer"
+     ],
+     "function": "Forms epidermis, lens, and anterior pituitary",
+     "x": 640,
+     "y": 71,
+     "lx": 690,
+     "ly": 130
+    },
+    {
+     "name": "Neural crest",
+     "accept": [
+      "neural crest cells",
+      "crest"
+     ],
+     "function": "Migrates to form sensory and autonomic ganglia",
+     "x": 512,
+     "y": 120,
+     "lx": 610,
+     "ly": 180
+    },
+    {
+     "name": "Neural canal",
+     "accept": [
+      "lumen",
+      "neural tube lumen",
+      "canal"
+     ],
+     "function": "Open to the amniotic cavity until the neuropores close",
+     "x": 400,
+     "y": 235,
+     "lx": 150,
+     "ly": 190
+    },
+    {
+     "name": "Ventricular layer",
+     "accept": [
+      "ventricular zone",
+      "ventricular"
+     ],
+     "function": "Inner zone; supplies neurons, then forms ependymal cells",
+     "x": 436,
+     "y": 270,
+     "lx": 660,
+     "ly": 250
+    },
+    {
+     "name": "Mantle layer",
+     "accept": [
+      "mantle",
+      "mantle zone"
+     ],
+     "function": "Middle zone of neuron cell bodies; becomes gray matter",
+     "x": 322,
+     "y": 300,
+     "lx": 140,
+     "ly": 320
+    },
+    {
+     "name": "Marginal layer",
+     "accept": [
+      "marginal",
+      "marginal zone"
+     ],
+     "function": "Outer zone of axons; becomes white matter",
+     "x": 495,
+     "y": 350,
+     "lx": 660,
+     "ly": 380
+    },
+    {
+     "name": "Notochord",
+     "accept": [],
+     "function": "Secretes sonic hedgehog to promote ventral, motor fates",
+     "x": 400,
+     "y": 458,
+     "lx": 240,
+     "ly": 440
+    }
+   ]
+  },
+  {
+   "title": "Developing spinal cord and spinal nerve, cross-section (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/><ellipse cx=\"330\" cy=\"250\" rx=\"170\" ry=\"180\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"270\" y=\"215\" width=\"120\" height=\"70\" rx=\"16\" fill=\"#d6c7b8\" stroke=\"none\"/><ellipse cx=\"278\" cy=\"180\" rx=\"46\" ry=\"56\" fill=\"#b7c9e8\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><ellipse cx=\"382\" cy=\"180\" rx=\"46\" ry=\"56\" fill=\"#b7c9e8\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><ellipse cx=\"274\" cy=\"322\" rx=\"52\" ry=\"56\" fill=\"#e8b7b0\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><ellipse cx=\"386\" cy=\"322\" rx=\"52\" ry=\"56\" fill=\"#e8b7b0\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><rect x=\"286\" y=\"228\" width=\"88\" height=\"44\" rx=\"12\" fill=\"#d6c7b8\" stroke=\"none\"/><ellipse cx=\"330\" cy=\"250\" rx=\"8\" ry=\"15\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><path d=\"M410 165 Q480 130 556 170\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M624 180 Q685 200 700 255\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M430 335 Q560 360 700 262\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M700 258 L790 258\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"11\" stroke-linecap=\"round\"/><ellipse cx=\"590\" cy=\"175\" rx=\"36\" ry=\"24\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"3\"/><circle cx=\"590\" cy=\"175\" r=\"9\" fill=\"#1e3a8a\"/><g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"16\"><text x=\"30\" y=\"34\" font-weight=\"700\">Dorsal</text><text x=\"30\" y=\"486\" font-weight=\"700\">Ventral</text><text x=\"560\" y=\"486\" font-size=\"13\" fill=\"#6b4a14\">blue = sensory, red = motor</text></g>",
+   "labels": [
+    {
+     "name": "Alar plate",
+     "accept": [
+      "alar",
+      "alar lamina"
+     ],
+     "function": "Forms the dorsal horn of sensory neurons; patterned by BMPs",
+     "x": 278,
+     "y": 180,
+     "lx": 80,
+     "ly": 120
+    },
+    {
+     "name": "Basal plate",
+     "accept": [
+      "basal",
+      "basal lamina"
+     ],
+     "function": "Forms the ventral horn of motor neurons; promoted by SHH",
+     "x": 274,
+     "y": 322,
+     "lx": 80,
+     "ly": 390
+    },
+    {
+     "name": "Central canal",
+     "accept": [
+      "canal",
+      "lumen"
+     ],
+     "function": "Remnant of the tube lumen, lined by ependymal cells",
+     "x": 330,
+     "y": 250,
+     "lx": 80,
+     "ly": 255
+    },
+    {
+     "name": "White matter",
+     "accept": [
+      "marginal layer",
+      "white"
+     ],
+     "function": "Peripheral myelinated axons, the outer wall layer's fate",
+     "x": 330,
+     "y": 96,
+     "lx": 470,
+     "ly": 50
+    },
+    {
+     "name": "Dorsal root ganglion",
+     "accept": [
+      "DRG",
+      "spinal ganglion",
+      "sensory ganglion",
+      "spinal sensory ganglion"
+     ],
+     "function": "Neural crest-derived cell bodies of primary sensory neurons",
+     "x": 590,
+     "y": 175,
+     "lx": 650,
+     "ly": 105
+    },
+    {
+     "name": "Dorsal root",
+     "accept": [
+      "posterior root",
+      "sensory root"
+     ],
+     "function": "Carries central sensory axons into the cord",
+     "x": 481,
+     "y": 149,
+     "lx": 520,
+     "ly": 240
+    },
+    {
+     "name": "Ventral root",
+     "accept": [
+      "anterior root",
+      "motor root"
+     ],
+     "function": "Bundled motor axons leaving the cord toward muscle",
+     "x": 562,
+     "y": 329,
+     "lx": 600,
+     "ly": 410
+    },
+    {
+     "name": "Spinal nerve",
+     "accept": [
+      "mixed spinal nerve",
+      "mixed nerve"
+     ],
+     "function": "Mixed trunk carrying both sensory and motor fibers",
+     "x": 755,
+     "y": 258,
+     "lx": 730,
+     "ly": 335
+    }
+   ]
+  },
+  {
+   "title": "Five secondary brain vesicles and their cavities (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/><ellipse cx=\"150\" cy=\"150\" rx=\"95\" ry=\"85\" fill=\"#e7c9a9\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><ellipse cx=\"150\" cy=\"350\" rx=\"95\" ry=\"85\" fill=\"#e7c9a9\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"715\" y=\"225\" width=\"85\" height=\"50\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"595\" y=\"195\" width=\"125\" height=\"110\" rx=\"26\" fill=\"#cdbfae\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"470\" y=\"180\" width=\"130\" height=\"140\" rx=\"30\" fill=\"#e2cf9f\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"360\" y=\"205\" width=\"115\" height=\"90\" rx=\"24\" fill=\"#c2ad8f\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"220\" y=\"180\" width=\"145\" height=\"140\" rx=\"32\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><g stroke=\"#3b82f6\" stroke-width=\"2.5\" fill=\"#bfdbfe\"><path d=\"M180 168 L262 236 L252 250 L172 184 Z\"/><path d=\"M180 332 L262 264 L252 250 L172 316 Z\"/><ellipse cx=\"150\" cy=\"150\" rx=\"52\" ry=\"38\"/><ellipse cx=\"150\" cy=\"350\" rx=\"52\" ry=\"38\"/><rect x=\"330\" y=\"245\" width=\"150\" height=\"10\"/><ellipse cx=\"292\" cy=\"250\" rx=\"46\" ry=\"22\"/><polygon points=\"478,245 595,212 712,247 712,253 595,288 478,255\"/><rect x=\"711\" y=\"247\" width=\"89\" height=\"6\"/></g><g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"16\"><text x=\"20\" y=\"34\" font-weight=\"700\">Cranial</text><text x=\"725\" y=\"34\" font-weight=\"700\">Caudal</text><text x=\"722\" y=\"300\" font-size=\"13\">Spinal cord</text><text x=\"560\" y=\"486\" font-size=\"13\" fill=\"#6b4a14\">dorsal view, cavities in blue</text></g>",
+   "labels": [
+    {
+     "name": "Telencephalon",
+     "accept": [
+      "endbrain"
+     ],
+     "function": "Forms the cerebral hemispheres and their cortex",
+     "x": 212,
+     "y": 112,
+     "lx": 290,
+     "ly": 55
+    },
+    {
+     "name": "Diencephalon",
+     "accept": [],
+     "function": "Forms the thalamus and hypothalamus",
+     "x": 292,
+     "y": 202,
+     "lx": 370,
+     "ly": 110
+    },
+    {
+     "name": "Mesencephalon",
+     "accept": [
+      "midbrain"
+     ],
+     "function": "Only primary vesicle that never subdivides",
+     "x": 418,
+     "y": 222,
+     "lx": 510,
+     "ly": 60
+    },
+    {
+     "name": "Metencephalon",
+     "accept": [],
+     "function": "Forms the pons and cerebellum",
+     "x": 535,
+     "y": 196,
+     "lx": 630,
+     "ly": 115
+    },
+    {
+     "name": "Myelencephalon",
+     "accept": [],
+     "function": "Forms the medulla, continuous with the spinal cord",
+     "x": 660,
+     "y": 212,
+     "lx": 735,
+     "ly": 160
+    },
+    {
+     "name": "Lateral ventricle",
+     "accept": [
+      "lateral ventricles"
+     ],
+     "function": "Paired cavity, one inside each cerebral hemisphere",
+     "x": 150,
+     "y": 350,
+     "lx": 60,
+     "ly": 465
+    },
+    {
+     "name": "Third ventricle",
+     "accept": [
+      "3rd ventricle"
+     ],
+     "function": "Midline cavity flanked by thalamus and hypothalamus",
+     "x": 292,
+     "y": 254,
+     "lx": 300,
+     "ly": 400
+    },
+    {
+     "name": "Cerebral aqueduct",
+     "accept": [
+      "aqueduct",
+      "aqueduct of sylvius"
+     ],
+     "function": "Narrow channel running through the midbrain",
+     "x": 420,
+     "y": 250,
+     "lx": 440,
+     "ly": 450
+    },
+    {
+     "name": "Fourth ventricle",
+     "accept": [
+      "4th ventricle"
+     ],
+     "function": "Cavity lying within the pons and medulla",
+     "x": 595,
+     "y": 256,
+     "lx": 600,
+     "ly": 400
+    }
+   ]
+  }
+ ]
+}

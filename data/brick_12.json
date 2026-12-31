@@ -1,0 +1,296 @@
+{
+ "brick": 12,
+ "title": "Ascending Somatosensory Pathways",
+ "diagrams": [
+  {
+   "title": "Spinal cord cross-section: sensory tracts and arteries (schematic)",
+   "viewBox": "0 0 800 560",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"560\" fill=\"#f8f5ee\"/><path d=\"M308,124 Q250,88 184,100\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"6\"/><path d=\"M116,104 L40,112\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"6\"/><ellipse cx=\"150\" cy=\"102\" rx=\"36\" ry=\"21\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"3\"/><circle cx=\"142\" cy=\"100\" r=\"6\" fill=\"#a16207\"/><circle cx=\"160\" cy=\"106\" r=\"6\" fill=\"#a16207\"/><ellipse cx=\"400\" cy=\"280\" rx=\"230\" ry=\"190\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><polygon points=\"400,93 372,97 392,246 400,246\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2\"/><polygon points=\"400,93 428,97 408,246 400,246\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2\"/><polygon points=\"372,97 330,110 376,246 392,246\" fill=\"#60a5fa\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><polygon points=\"428,97 470,110 424,246 408,246\" fill=\"#60a5fa\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><ellipse cx=\"243\" cy=\"372\" rx=\"34\" ry=\"44\" fill=\"#c4b5fd\" stroke=\"#6d28d9\" stroke-width=\"2\" transform=\"rotate(25 243 372)\"/><ellipse cx=\"557\" cy=\"372\" rx=\"34\" ry=\"44\" fill=\"#c4b5fd\" stroke=\"#6d28d9\" stroke-width=\"2\" transform=\"rotate(-25 557 372)\"/><polygon points=\"391,471 409,471 400,350\" fill=\"#f8f5ee\" stroke=\"#7c6a4f\" stroke-width=\"2\"/><path d=\"M400,256 L374,250 L320,120 L298,128 L336,262 L320,300 L296,378 L312,420 L356,410 L376,335 L400,318 L424,335 L444,410 L488,420 L504,378 L480,300 L464,262 L502,128 L480,120 L426,250 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"400\" cy=\"286\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2\"/><path d=\"M372,322 Q400,348 428,322\" fill=\"none\" stroke=\"#6d28d9\" stroke-width=\"3\"/><path d=\"M372,334 Q400,312 428,334\" fill=\"none\" stroke=\"#6d28d9\" stroke-width=\"3\"/><path d=\"M745,212 L642,226\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"5\"/><path d=\"M642,226 Q605,105 472,84\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M642,226 Q640,490 412,488\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"400\" cy=\"487\" r=\"11\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><circle cx=\"338\" cy=\"84\" r=\"8\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><circle cx=\"464\" cy=\"84\" r=\"8\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"24\" y=\"34\" font-size=\"16\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Dorsal (posterior) is up</text><text x=\"24\" y=\"540\" font-size=\"16\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Ventral (anterior) is down</text><text x=\"590\" y=\"540\" font-size=\"14\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Transverse section, spinal cord</text>",
+   "labels": [
+    {
+     "name": "Fasciculus gracilis",
+     "accept": [
+      "gracile fasciculus",
+      "gracilis",
+      "fasciculus gracilus"
+     ],
+     "function": "Lower-limb (below T6) fine touch, vibration and proprioception",
+     "x": 390,
+     "y": 160,
+     "lx": 400,
+     "ly": 40
+    },
+    {
+     "name": "Fasciculus cuneatus",
+     "accept": [
+      "cuneate fasciculus",
+      "cuneatus"
+     ],
+     "function": "Upper-limb (T6 and above) fine touch, vibration and proprioception",
+     "x": 438,
+     "y": 170,
+     "lx": 570,
+     "ly": 45
+    },
+    {
+     "name": "Dorsal horn",
+     "accept": [
+      "posterior horn",
+      "dorsal horn of spinal cord"
+     ],
+     "function": "A-delta and C pain fibers end on second-order neurons here",
+     "x": 333,
+     "y": 200,
+     "lx": 190,
+     "ly": 215
+    },
+    {
+     "name": "Dorsal root ganglion",
+     "accept": [
+      "DRG",
+      "posterior root ganglion",
+      "spinal ganglion"
+     ],
+     "function": "Contains the cell bodies of first-order sensory neurons",
+     "x": 150,
+     "y": 102,
+     "lx": 110,
+     "ly": 170
+    },
+    {
+     "name": "Anterior white commissure",
+     "accept": [
+      "ventral white commissure",
+      "white commissure",
+      "AWC"
+     ],
+     "function": "Second-order pain and temperature axons cross the midline here",
+     "x": 400,
+     "y": 329,
+     "lx": 520,
+     "ly": 515
+    },
+    {
+     "name": "Spinothalamic tract",
+     "accept": [
+      "anterolateral system",
+      "anterolateral tract",
+      "ALS",
+      "spinothalamic tracts",
+      "anterolateral pathway",
+      "lateral spinothalamic tract"
+     ],
+     "function": "Ascends carrying pain, temperature and itch from the opposite side",
+     "x": 243,
+     "y": 372,
+     "lx": 105,
+     "ly": 400
+    },
+    {
+     "name": "Anterior spinal artery",
+     "accept": [
+      "ASA",
+      "ventral spinal artery"
+     ],
+     "function": "Single vessel from vertebral branches; supplies most of the cord",
+     "x": 400,
+     "y": 487,
+     "lx": 310,
+     "ly": 525
+    },
+    {
+     "name": "Posterior spinal artery",
+     "accept": [
+      "PSA",
+      "posterior spinal arteries",
+      "dorsal spinal artery"
+     ],
+     "function": "Paired PICA branch; supplies dorsal columns and root entry",
+     "x": 464,
+     "y": 84,
+     "lx": 690,
+     "ly": 80
+    },
+    {
+     "name": "Central canal",
+     "accept": [
+      "central canal of spinal cord"
+     ],
+     "function": "Region where the fluid-filled cyst of syringomyelia develops",
+     "x": 400,
+     "y": 286,
+     "lx": 705,
+     "ly": 330
+    },
+    {
+     "name": "Radicular artery",
+     "accept": [
+      "radicular arteries",
+      "segmental radicular artery"
+     ],
+     "function": "Variable segmental supplementary supply to the cord's vessels",
+     "x": 700,
+     "y": 218,
+     "lx": 725,
+     "ly": 160
+    }
+   ]
+  },
+  {
+   "title": "Dorsal column and anterolateral pathways, periphery to cortex (schematic)",
+   "viewBox": "0 0 800 620",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"620\" fill=\"#f8f5ee\"/><rect x=\"130\" y=\"30\" width=\"550\" height=\"90\" fill=\"#f5f0e1\" stroke=\"#a8a29e\" stroke-width=\"2\" rx=\"10\"/><rect x=\"130\" y=\"190\" width=\"550\" height=\"70\" fill=\"#f5f0e1\" stroke=\"#a8a29e\" stroke-width=\"2\" rx=\"10\"/><rect x=\"130\" y=\"320\" width=\"550\" height=\"80\" fill=\"#f5f0e1\" stroke=\"#a8a29e\" stroke-width=\"2\" rx=\"10\"/><rect x=\"130\" y=\"470\" width=\"550\" height=\"100\" fill=\"#f5f0e1\" stroke=\"#a8a29e\" stroke-width=\"2\" rx=\"10\"/><line x1=\"405\" y1=\"24\" x2=\"405\" y2=\"578\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-dasharray=\"8 6\"/><text x=\"140\" y=\"112\" font-size=\"13\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Cerebral hemisphere</text><text x=\"140\" y=\"252\" font-size=\"13\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Thalamus</text><text x=\"140\" y=\"392\" font-size=\"13\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Caudal medulla</text><text x=\"425\" y=\"492\" font-size=\"13\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Spinal cord</text><text x=\"150\" y=\"20\" font-size=\"14\" font-weight=\"700\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">LEFT (side of the stimulus)</text><text x=\"560\" y=\"20\" font-size=\"14\" font-weight=\"700\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">RIGHT</text><text x=\"545\" y=\"596\" font-size=\"13\" font-family=\"Segoe UI\" fill=\"#2563eb\">Blue: vibration and fine touch, leg</text><text x=\"545\" y=\"613\" font-size=\"13\" font-family=\"Segoe UI\" fill=\"#7c3aed\">Purple: pain and temperature</text><rect x=\"470\" y=\"40\" width=\"130\" height=\"30\" rx=\"6\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/><rect x=\"615\" y=\"40\" width=\"55\" height=\"30\" rx=\"6\" fill=\"#fbcfe8\" stroke=\"#9d174d\" stroke-width=\"2\"/><rect x=\"478\" y=\"134\" width=\"114\" height=\"42\" rx=\"4\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><ellipse cx=\"535\" cy=\"225\" rx=\"62\" ry=\"24\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"530\" rx=\"42\" ry=\"20\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/><ellipse cx=\"70\" cy=\"507\" rx=\"24\" ry=\"34\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"3\"/><path d=\"M8,488 H300 V369\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><circle cx=\"70\" cy=\"488\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"300\" cy=\"360\" r=\"10\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M300,350 C330,326 480,348 510,316 V234\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><circle cx=\"510\" cy=\"225\" r=\"9\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M510,216 V70\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M8,530 H240\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"4\"/><circle cx=\"70\" cy=\"530\" r=\"7\" fill=\"#7c3aed\"/><circle cx=\"250\" cy=\"530\" r=\"10\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M259,533 C340,562 540,575 590,500 V272 Q590,242 567,231\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"4\"/><circle cx=\"560\" cy=\"225\" r=\"9\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M560,216 V70\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"4\"/><path d=\"M560,128 C560,100 642,118 642,70\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3\"/>",
+   "labels": [
+    {
+     "name": "Dorsal root ganglion",
+     "accept": [
+      "DRG",
+      "posterior root ganglion",
+      "spinal ganglion"
+     ],
+     "function": "Holds first-order cell bodies of both sensory pathways",
+     "x": 70,
+     "y": 507,
+     "lx": 70,
+     "ly": 430
+    },
+    {
+     "name": "Fasciculus gracilis",
+     "accept": [
+      "dorsal column",
+      "posterior column",
+      "gracile fasciculus",
+      "dorsal columns"
+     ],
+     "function": "Uncrossed first-order axons carrying leg vibration up the cord",
+     "x": 300,
+     "y": 435,
+     "lx": 205,
+     "ly": 435
+    },
+    {
+     "name": "Nucleus gracilis",
+     "accept": [
+      "gracile nucleus",
+      "nucleus gracilus"
+     ],
+     "function": "Second-order cell bodies for fine touch from the lower limb",
+     "x": 300,
+     "y": 360,
+     "lx": 205,
+     "ly": 350
+    },
+    {
+     "name": "Medial lemniscus",
+     "accept": [
+      "lemniscus medialis"
+     ],
+     "function": "Crossed brainstem tract; lesion gives contralateral vibration loss",
+     "x": 510,
+     "y": 290,
+     "lx": 445,
+     "ly": 290
+    },
+    {
+     "name": "Ventral posterior lateral nucleus",
+     "accept": [
+      "VPL",
+      "VPL nucleus",
+      "ventral posterolateral nucleus",
+      "VPL thalamus"
+     ],
+     "function": "Relay where third-order neurons of both pathways begin",
+     "x": 535,
+     "y": 240,
+     "lx": 310,
+     "ly": 225
+    },
+    {
+     "name": "Posterior limb of internal capsule",
+     "accept": [
+      "posterior limb of the internal capsule",
+      "internal capsule",
+      "PLIC",
+      "posterior limb internal capsule"
+     ],
+     "function": "Third-order axons of both pathways pass through on the way up",
+     "x": 484,
+     "y": 155,
+     "lx": 370,
+     "ly": 155
+    },
+    {
+     "name": "Primary somatosensory cortex",
+     "accept": [
+      "postcentral gyrus",
+      "S1",
+      "somatosensory cortex",
+      "primary sensory cortex"
+     ],
+     "function": "Discriminates location, duration and intensity of a stimulus",
+     "x": 488,
+     "y": 52,
+     "lx": 360,
+     "ly": 58
+    },
+    {
+     "name": "Cingulate and insular cortices",
+     "accept": [
+      "cingulate cortex",
+      "insular cortex",
+      "insula",
+      "cingulate and insular cortex",
+      "limbic cortex",
+      "cingulate gyrus"
+     ],
+     "function": "Links pain to its upsetting, unpleasant emotional response",
+     "x": 650,
+     "y": 52,
+     "lx": 735,
+     "ly": 80
+    },
+    {
+     "name": "Dorsal horn",
+     "accept": [
+      "posterior horn",
+      "dorsal horn of spinal cord"
+     ],
+     "function": "Second-order cell bodies for pain, temperature and itch",
+     "x": 240,
+     "y": 546,
+     "lx": 220,
+     "ly": 596
+    },
+    {
+     "name": "Anterior white commissure",
+     "accept": [
+      "ventral white commissure",
+      "white commissure",
+      "AWC"
+     ],
+     "function": "Pain fibers decussate here; a syrinx causes cape-like loss",
+     "x": 405,
+     "y": 555,
+     "lx": 405,
+     "ly": 598
+    },
+    {
+     "name": "Spinothalamic tract",
+     "accept": [
+      "anterolateral system",
+      "anterolateral tract",
+      "ALS",
+      "spinothalamic tracts",
+      "anterolateral pathway",
+      "lateral spinothalamic tract"
+     ],
+     "function": "Crossed cord tract; lesion gives contralateral pinprick loss",
+     "x": 590,
+     "y": 435,
+     "lx": 700,
+     "ly": 435
+    }
+   ]
+  }
+ ]
+}

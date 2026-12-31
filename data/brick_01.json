@@ -1,0 +1,300 @@
+{
+ "brick": 1,
+ "title": "Organizing the Nervous System",
+ "diagrams": [
+  {
+   "title": "Spinal cord, roots and spinal nerve, transverse section (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/><g fill=\"none\" opacity=\"0.35\" stroke-linecap=\"round\"><path d=\"M234 145 C200 100 150 105 120 115\" stroke=\"#2563eb\" stroke-width=\"8\"/><path d=\"M60 125 C30 140 15 170 10 205\" stroke=\"#2563eb\" stroke-width=\"8\"/><ellipse cx=\"90\" cy=\"120\" rx=\"32\" ry=\"20\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M228 340 C160 400 40 340 10 215\" stroke=\"#dc2626\" stroke-width=\"8\"/></g><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M366 145 C400 100 450 105 480 115\" stroke=\"#2563eb\" stroke-width=\"8\"/><path d=\"M540 125 C570 140 585 170 590 205\" stroke=\"#2563eb\" stroke-width=\"8\"/><path d=\"M372 340 C440 400 560 340 590 215\" stroke=\"#dc2626\" stroke-width=\"8\"/><path d=\"M590 210 L770 210\" stroke=\"#eab308\" stroke-width=\"14\"/></g><ellipse cx=\"510\" cy=\"120\" rx=\"32\" ry=\"20\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"3\"/><ellipse cx=\"300\" cy=\"250\" rx=\"150\" ry=\"130\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M300 120 L300 200\" stroke=\"#7c6a4f\" stroke-width=\"1.5\"/><path d=\"M300 300 L300 380\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M300 235 L270 225 L250 150 L232 150 L225 235 L205 300 L225 345 L265 345 L280 275 L300 265 Z M300 235 L330 225 L350 150 L368 150 L375 235 L395 300 L375 345 L335 345 L320 275 L300 265 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"300\" cy=\"250\" r=\"5\" fill=\"#f8f5ee\" stroke=\"#7c6a4f\" stroke-width=\"1.5\"/><g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"16\" font-weight=\"700\"><text x=\"300\" y=\"28\" text-anchor=\"middle\">Posterior</text><text x=\"300\" y=\"478\" text-anchor=\"middle\">Anterior</text></g><g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"13\"><text x=\"560\" y=\"470\">Transverse section</text><text x=\"560\" y=\"488\">blue = sensory, red = motor</text></g>",
+   "labels": [
+    {
+     "name": "Dorsal horn",
+     "accept": [
+      "posterior horn",
+      "dorsal horn of spinal cord",
+      "dorsal gray horn"
+     ],
+     "function": "Gray matter where entering sensory fibers arrive",
+     "x": 240,
+     "y": 190,
+     "lx": 95,
+     "ly": 165
+    },
+    {
+     "name": "Ventral horn",
+     "accept": [
+      "anterior horn",
+      "ventral gray horn"
+     ],
+     "function": "Gray matter from which motor fibers leave the cord",
+     "x": 235,
+     "y": 322,
+     "lx": 95,
+     "ly": 400
+    },
+    {
+     "name": "White matter",
+     "accept": [
+      "white matter tracts",
+      "tracts"
+     ],
+     "function": "Ascending and descending tracts; external in the cord",
+     "x": 172,
+     "y": 250,
+     "lx": 75,
+     "ly": 262
+    },
+    {
+     "name": "Dorsal root",
+     "accept": [
+      "posterior root",
+      "sensory root"
+     ],
+     "function": "Conveys sensory (afferent) information into the cord",
+     "x": 425,
+     "y": 106,
+     "lx": 400,
+     "ly": 50
+    },
+    {
+     "name": "Dorsal root ganglion",
+     "accept": [
+      "DRG",
+      "spinal ganglion",
+      "posterior root ganglion"
+     ],
+     "function": "PNS swelling used to orient a transverse section",
+     "x": 510,
+     "y": 120,
+     "lx": 575,
+     "ly": 62
+    },
+    {
+     "name": "Ventral root",
+     "accept": [
+      "anterior root",
+      "motor root"
+     ],
+     "function": "Carries motor (efferent) fibers out toward skeletal muscle",
+     "x": 495,
+     "y": 347,
+     "lx": 500,
+     "ly": 420
+    },
+    {
+     "name": "Spinal nerve",
+     "accept": [
+      "mixed spinal nerve"
+     ],
+     "function": "Mixed: carries one dermatome's and one myotome's fibers",
+     "x": 690,
+     "y": 210,
+     "lx": 700,
+     "ly": 140
+    }
+   ]
+  },
+  {
+   "title": "Neuron and synapse (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/><path d=\"M135 222 L95 170 L60 150 M95 170 L100 120 M132 270 L90 320 L55 335 M90 320 L92 370 M125 250 L60 250 L35 230 M60 250 L35 275 M160 206 L165 140 L140 100 M165 140 L195 105 M165 294 L170 360 L150 400 M170 360 L198 395\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M210 250 L645 250\" stroke=\"#eab308\" stroke-width=\"7\"/><g fill=\"none\" stroke=\"#eab308\" stroke-width=\"6\" stroke-linecap=\"round\"><path d=\"M645 250 L690 195\"/><path d=\"M645 250 L700 250\"/><path d=\"M645 250 L690 305\"/></g><g fill=\"#eab308\" stroke=\"#a16207\" stroke-width=\"2\"><circle cx=\"695\" cy=\"190\" r=\"11\"/><circle cx=\"706\" cy=\"250\" r=\"11\"/><circle cx=\"695\" cy=\"310\" r=\"11\"/></g><rect x=\"262\" y=\"233\" width=\"80\" height=\"34\" rx=\"17\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2.5\"/><rect x=\"357\" y=\"233\" width=\"80\" height=\"34\" rx=\"17\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2.5\"/><rect x=\"452\" y=\"233\" width=\"80\" height=\"34\" rx=\"17\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2.5\"/><rect x=\"547\" y=\"233\" width=\"80\" height=\"34\" rx=\"17\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2.5\"/><circle cx=\"170\" cy=\"250\" r=\"46\" fill=\"#f1d3b3\" stroke=\"#9a3412\" stroke-width=\"3\"/><circle cx=\"170\" cy=\"250\" r=\"16\" fill=\"#c4a484\" stroke=\"#7c6a4f\" stroke-width=\"2\"/><ellipse cx=\"800\" cy=\"250\" rx=\"62\" ry=\"120\" fill=\"#f1d3b3\" stroke=\"#9a3412\" stroke-width=\"3\"/><g fill=\"#7c3aed\"><circle cx=\"722\" cy=\"244\" r=\"2.5\"/><circle cx=\"727\" cy=\"252\" r=\"2.5\"/><circle cx=\"721\" cy=\"257\" r=\"2.5\"/><circle cx=\"730\" cy=\"243\" r=\"2.5\"/></g><path d=\"M300 440 L520 440 M505 432 L520 440 L505 448\" fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"2\"/><g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\"><text x=\"410\" y=\"465\" text-anchor=\"middle\">direction of the action potential</text><text x=\"760\" y=\"110\" text-anchor=\"middle\">next cell</text></g>",
+   "labels": [
+    {
+     "name": "Soma",
+     "accept": [
+      "cell body",
+      "neuron cell body",
+      "perikaryon"
+     ],
+     "function": "Contains the nucleus and metabolic machinery",
+     "x": 170,
+     "y": 278,
+     "lx": 230,
+     "ly": 345
+    },
+    {
+     "name": "Dendrites",
+     "accept": [
+      "dendrite",
+      "dendritic tree"
+     ],
+     "function": "Branching extensions that receive incoming signals",
+     "x": 95,
+     "y": 170,
+     "lx": 60,
+     "ly": 75
+    },
+    {
+     "name": "Axon",
+     "accept": [
+      "axons"
+     ],
+     "function": "Single long projection carrying impulses away from the cell body",
+     "x": 238,
+     "y": 250,
+     "lx": 270,
+     "ly": 150
+    },
+    {
+     "name": "Myelin sheath",
+     "accept": [
+      "myelin",
+      "sheath"
+     ],
+     "function": "Wrapping that speeds impulses by allowing saltatory conduction",
+     "x": 397,
+     "y": 235,
+     "lx": 410,
+     "ly": 150
+    },
+    {
+     "name": "Axon terminal",
+     "accept": [
+      "terminal",
+      "terminal bouton",
+      "presynaptic terminal",
+      "bouton"
+     ],
+     "function": "Releases neurotransmitter toward the next cell",
+     "x": 695,
+     "y": 190,
+     "lx": 620,
+     "ly": 120
+    },
+    {
+     "name": "Synapse",
+     "accept": [
+      "synaptic cleft",
+      "synaptic junction"
+     ],
+     "function": "Specialized junction where one neuron signals another",
+     "x": 725,
+     "y": 250,
+     "lx": 660,
+     "ly": 390
+    }
+   ]
+  },
+  {
+   "title": "Central nervous system, lateral view (schematic)",
+   "viewBox": "0 0 800 620",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"620\" fill=\"#f8f5ee\"/><ellipse cx=\"440\" cy=\"258\" rx=\"62\" ry=\"42\" fill=\"#e7b9a0\" stroke=\"#9a3412\" stroke-width=\"3\"/><g fill=\"none\" stroke=\"#9a3412\" stroke-width=\"1.5\"><path d=\"M388 245 C420 232 465 232 495 245\"/><path d=\"M382 260 C420 250 465 250 500 262\"/><path d=\"M390 277 C420 268 465 268 492 279\"/></g><path d=\"M330 218 L378 218 L394 338 L366 338 Z\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M135 170 C130 80 230 35 320 40 C420 45 475 110 470 175 C468 215 430 235 390 230 L330 225 C280 250 200 245 160 215 C140 200 135 185 135 170 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><g fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M300 45 C290 90 305 120 295 160\"/><path d=\"M180 195 C240 180 300 185 350 165\"/><path d=\"M400 70 C410 100 400 120 415 140\"/><path d=\"M200 90 C215 110 205 130 220 150\"/></g><g fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"><rect x=\"282\" y=\"325\" width=\"80\" height=\"16\" rx=\"5\"/><rect x=\"398\" y=\"325\" width=\"86\" height=\"16\" rx=\"5\"/></g><path d=\"M366 338 C358 360 358 400 368 420 L370 460 C360 475 360 505 372 520 L380 556 L388 520 C400 505 400 475 390 460 L392 420 C402 400 402 360 394 338 Z\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g fill=\"none\" stroke=\"#eab308\" stroke-width=\"3.5\" stroke-linecap=\"round\"><path d=\"M375 540 L360 612\"/><path d=\"M378 552 L372 614\"/><path d=\"M382 552 L388 614\"/><path d=\"M385 540 L400 612\"/></g><path d=\"M150 150 L325 150 Q352 152 356 200 L360 228\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.5\" stroke-dasharray=\"7 6\"/><path d=\"M330 150 Q353 153 356 205\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"5\"/><path d=\"M410 552 L470 552\" stroke=\"#3b1d0a\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"15\" font-weight=\"700\"><text x=\"78\" y=\"156\" text-anchor=\"middle\">Rostral</text><text x=\"300\" y=\"26\" text-anchor=\"middle\">Dorsal</text><text x=\"440\" y=\"442\" text-anchor=\"middle\">Dorsal</text><text x=\"300\" y=\"604\" text-anchor=\"middle\">Caudal</text></g><g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"13\"><text x=\"476\" y=\"557\">L1-L2 vertebral level</text><text x=\"610\" y=\"40\" text-anchor=\"middle\">Lateral view, left side</text><text x=\"610\" y=\"58\" text-anchor=\"middle\">purple = neural axis</text></g>",
+   "labels": [
+    {
+     "name": "Cerebral cortex",
+     "accept": [
+      "cerebrum",
+      "cortex",
+      "cerebral hemisphere",
+      "cerebral hemispheres"
+     ],
+     "function": "Voluntary movement, sensation, language and cognition",
+     "x": 240,
+     "y": 105
+    },
+    {
+     "name": "Cerebellum",
+     "accept": [],
+     "function": "Coordinates balance and fine motor control",
+     "x": 455,
+     "y": 262,
+     "lx": 590,
+     "ly": 250
+    },
+    {
+     "name": "Brainstem",
+     "accept": [
+      "brain stem"
+     ],
+     "function": "Regulates breathing, heart rate and consciousness",
+     "x": 372,
+     "y": 295,
+     "lx": 245,
+     "ly": 312
+    },
+    {
+     "name": "Cephalic flexure",
+     "accept": [
+      "flexure",
+      "midbrain flexure"
+     ],
+     "function": "Midbrain bend that changes what dorsal and ventral mean",
+     "x": 350,
+     "y": 170,
+     "lx": 590,
+     "ly": 150
+    },
+    {
+     "name": "Foramen magnum",
+     "accept": [],
+     "function": "Skull-base opening marking the lower end of the medulla",
+     "x": 380,
+     "y": 333,
+     "lx": 240,
+     "ly": 362
+    },
+    {
+     "name": "Cervical enlargement",
+     "accept": [
+      "cervical spinal cord",
+      "cervical cord",
+      "cervical region",
+      "cervical swelling"
+     ],
+     "function": "Widened by cell bodies and axons serving the upper limbs",
+     "x": 384,
+     "y": 385,
+     "lx": 560,
+     "ly": 370
+    },
+    {
+     "name": "Spinal cord",
+     "accept": [
+      "cord"
+     ],
+     "function": "Relays sensory and motor signals; mediates reflexes",
+     "x": 380,
+     "y": 440,
+     "lx": 240,
+     "ly": 440
+    },
+    {
+     "name": "Lumbar enlargement",
+     "accept": [
+      "lumbar spinal cord",
+      "lumbar cord",
+      "lumbar region",
+      "lumbosacral enlargement",
+      "lumbar swelling"
+     ],
+     "function": "Widened by cell bodies and axons serving the lower limbs",
+     "x": 384,
+     "y": 490,
+     "lx": 560,
+     "ly": 490
+    },
+    {
+     "name": "Conus medullaris",
+     "accept": [
+      "conus",
+      "medullary cone"
+     ],
+     "function": "Tapered end holding the sacral segments, near vertebra L1",
+     "x": 380,
+     "y": 530,
+     "lx": 240,
+     "ly": 525
+    },
+    {
+     "name": "Cauda equina",
+     "accept": [],
+     "function": "Nerve roots continuing below the end of the cord proper",
+     "x": 381,
+     "y": 596,
+     "lx": 560,
+     "ly": 592
+    }
+   ]
+  }
+ ]
+}

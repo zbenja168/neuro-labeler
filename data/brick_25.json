@@ -1,0 +1,282 @@
+{
+ "brick": 25,
+ "title": "Spinal Cord Lesions",
+ "diagrams": [
+  {
+   "title": "Spinal cord cross-section: tracts and arteries (schematic)",
+   "viewBox": "0 0 800 560",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"560\" fill=\"#f8f5ee\"/> <ellipse cx=\"400\" cy=\"290\" rx=\"230\" ry=\"190\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/> <path d=\"M335,112 Q400,96 465,112 L428,258 L372,258 Z\" fill=\"#2563eb\" fill-opacity=\"0.55\" stroke=\"#1e40af\" stroke-width=\"2\"/> <line x1=\"400\" y1=\"102\" x2=\"400\" y2=\"258\" stroke=\"#1e40af\" stroke-width=\"2\"/> <ellipse cx=\"235\" cy=\"250\" rx=\"34\" ry=\"44\" fill=\"#dc2626\" fill-opacity=\"0.6\" stroke=\"#7f1d1d\" stroke-width=\"2\"/> <ellipse cx=\"250\" cy=\"402\" rx=\"30\" ry=\"20\" transform=\"rotate(35 250 402)\" fill=\"#60a5fa\" fill-opacity=\"0.75\" stroke=\"#1e40af\" stroke-width=\"2\"/> <ellipse cx=\"565\" cy=\"250\" rx=\"34\" ry=\"44\" fill=\"#dc2626\" fill-opacity=\"0.6\" stroke=\"#7f1d1d\" stroke-width=\"2\"/> <ellipse cx=\"550\" cy=\"402\" rx=\"30\" ry=\"20\" transform=\"rotate(-35 550 402)\" fill=\"#60a5fa\" fill-opacity=\"0.75\" stroke=\"#1e40af\" stroke-width=\"2\"/> <line x1=\"400\" y1=\"480\" x2=\"400\" y2=\"332\" stroke=\"#7c6a4f\" stroke-width=\"3\"/> <polygon points=\"400,269 364,254 322,155 296,160 312,264 282,326 300,382 340,390 369,321 400,311 431,321 460,390 500,382 518,326 488,264 504,160 478,155 436,254\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <circle cx=\"400\" cy=\"290\" r=\"6\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/> <rect x=\"376\" y=\"313\" width=\"48\" height=\"16\" rx=\"3\" fill=\"#c4b5fd\" stroke=\"#6d28d9\" stroke-width=\"2\"/> <path d=\"M380,316 L420,326 M380,326 L420,316\" stroke=\"#6d28d9\" stroke-width=\"1.5\" fill=\"none\"/> <circle cx=\"400\" cy=\"497\" r=\"12\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/> <circle cx=\"338\" cy=\"94\" r=\"10\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/> <circle cx=\"462\" cy=\"94\" r=\"10\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2\"/> <text x=\"24\" y=\"40\" font-size=\"16\" font-weight=\"600\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">BACK</text> <text x=\"24\" y=\"540\" font-size=\"16\" font-weight=\"600\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">FRONT</text> <text x=\"776\" y=\"540\" font-size=\"14\" text-anchor=\"end\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Transverse section</text>",
+   "labels": [
+    {
+     "name": "Dorsal columns",
+     "accept": [
+      "dorsal column",
+      "posterior columns",
+      "posterior column",
+      "dorsal column-medial lemniscus pathway",
+      "DCML",
+      "dorsal column medial lemniscus"
+     ],
+     "function": "Carries vibration, conscious proprioception and discriminative touch",
+     "x": 385,
+     "y": 180,
+     "lx": 400,
+     "ly": 40
+    },
+    {
+     "name": "Lateral corticospinal tract",
+     "accept": [
+      "corticospinal tract",
+      "lateral corticospinal",
+      "LCST",
+      "CST"
+     ],
+     "function": "Descending voluntary motor path; crossed already in caudal medulla",
+     "x": 565,
+     "y": 250,
+     "lx": 705,
+     "ly": 215
+    },
+    {
+     "name": "Spinothalamic tract",
+     "accept": [
+      "spinothalamic",
+      "lateral spinothalamic tract",
+      "anterolateral system",
+      "STT"
+     ],
+     "function": "Carries pain and temperature from the opposite side of the body",
+     "x": 550,
+     "y": 402,
+     "lx": 705,
+     "ly": 430
+    },
+    {
+     "name": "Anterior horn",
+     "accept": [
+      "ventral horn",
+      "anterior horn motor neurons",
+      "anterior horn cells",
+      "ventral gray matter"
+     ],
+     "function": "Motor neuron cell bodies; damage gives focal LMN signs at the level",
+     "x": 322,
+     "y": 345,
+     "lx": 95,
+     "ly": 390
+    },
+    {
+     "name": "Anterior white commissure",
+     "accept": [
+      "ventral white commissure",
+      "white commissure",
+      "anterior commissure"
+     ],
+     "function": "Crossing point of pain and temperature fibers; hit by a syrinx",
+     "x": 412,
+     "y": 322,
+     "lx": 540,
+     "ly": 515
+    },
+    {
+     "name": "Anterior spinal artery",
+     "accept": [
+      "ASA"
+     ],
+     "function": "Single vessel feeding the front two-thirds of the cord",
+     "x": 400,
+     "y": 497,
+     "lx": 290,
+     "ly": 525
+    },
+    {
+     "name": "Posterior spinal artery",
+     "accept": [
+      "posterior spinal arteries",
+      "PSA"
+     ],
+     "function": "Paired vessel; occlusion often gives one-sided vibration loss",
+     "x": 462,
+     "y": 94,
+     "lx": 570,
+     "ly": 55
+    }
+   ]
+  },
+  {
+   "title": "Spinal cord lesion patterns: name the syndrome (schematic)",
+   "viewBox": "0 0 800 560",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"560\" fill=\"#f8f5ee\"/> <text x=\"400\" y=\"34\" font-size=\"16\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Back of the cord is up in every section. Red shading = damaged tissue.</text> <ellipse cx=\"150\" cy=\"150\" rx=\"90\" ry=\"70\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <line x1=\"150\" y1=\"220\" x2=\"150\" y2=\"166\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <polygon points=\"150,142 136,136 120,98 110,100 116,140 105,164 112,185 127,188 138,162 150,158 162,162 173,188 188,185 195,164 184,140 190,100 180,98 164,136\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <ellipse cx=\"400\" cy=\"150\" rx=\"90\" ry=\"70\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <line x1=\"400\" y1=\"220\" x2=\"400\" y2=\"166\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <polygon points=\"400,142 386,136 370,98 360,100 366,140 355,164 362,185 377,188 388,162 400,158 412,162 423,188 438,185 445,164 434,140 440,100 430,98 414,136\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <ellipse cx=\"650\" cy=\"150\" rx=\"90\" ry=\"70\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <line x1=\"650\" y1=\"220\" x2=\"650\" y2=\"166\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <polygon points=\"650,142 636,136 620,98 610,100 616,140 605,164 612,185 627,188 638,162 650,158 662,162 673,188 688,185 695,164 684,140 690,100 680,98 664,136\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <ellipse cx=\"150\" cy=\"400\" rx=\"90\" ry=\"70\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <line x1=\"150\" y1=\"470\" x2=\"150\" y2=\"416\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <polygon points=\"150,392 136,386 120,348 110,350 116,390 105,414 112,435 127,438 138,412 150,408 162,412 173,438 188,435 195,414 184,390 190,350 180,348 164,386\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <ellipse cx=\"400\" cy=\"400\" rx=\"90\" ry=\"70\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <line x1=\"400\" y1=\"470\" x2=\"400\" y2=\"416\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <polygon points=\"400,392 386,386 370,348 360,350 366,390 355,414 362,435 377,438 388,412 400,408 412,412 423,438 438,435 445,414 434,390 440,350 430,348 414,386\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <ellipse cx=\"650\" cy=\"400\" rx=\"90\" ry=\"70\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <line x1=\"650\" y1=\"470\" x2=\"650\" y2=\"416\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <polygon points=\"650,392 636,386 620,348 610,350 616,390 605,414 612,435 627,438 638,412 650,408 662,412 673,438 688,435 695,414 684,390 690,350 680,348 664,386\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"2\"/> <path d=\"M150,80 A90,70 0 0 1 150,220 Z\" fill=\"#dc2626\" fill-opacity=\"0.5\" stroke=\"#7f1d1d\" stroke-width=\"1.5\"/> <circle cx=\"400\" cy=\"150\" r=\"27\" fill=\"#dc2626\" fill-opacity=\"0.5\" stroke=\"#7f1d1d\" stroke-width=\"1.5\"/> <path d=\"M564,130 A90,70 0 1 0 736,130 Z\" fill=\"#dc2626\" fill-opacity=\"0.5\" stroke=\"#7f1d1d\" stroke-width=\"1.5\"/> <path d=\"M124,335 Q150,327 176,335 L159,386 L141,386 Z\" fill=\"#dc2626\" fill-opacity=\"0.5\" stroke=\"#7f1d1d\" stroke-width=\"1.5\"/> <path d=\"M374,335 Q400,327 426,335 L409,386 L391,386 Z\" fill=\"#dc2626\" fill-opacity=\"0.5\" stroke=\"#7f1d1d\" stroke-width=\"1.5\"/> <ellipse cx=\"337\" cy=\"388\" rx=\"15\" ry=\"19\" fill=\"#dc2626\" fill-opacity=\"0.5\" stroke=\"#7f1d1d\" stroke-width=\"1.5\"/> <ellipse cx=\"463\" cy=\"388\" rx=\"15\" ry=\"19\" fill=\"#dc2626\" fill-opacity=\"0.5\" stroke=\"#7f1d1d\" stroke-width=\"1.5\"/> <ellipse cx=\"650\" cy=\"400\" rx=\"90\" ry=\"70\" fill=\"#dc2626\" fill-opacity=\"0.5\" stroke=\"#7f1d1d\" stroke-width=\"1.5\"/>",
+   "labels": [
+    {
+     "name": "Brown-Sequard syndrome",
+     "accept": [
+      "brown sequard",
+      "brown-sequard",
+      "hemisection",
+      "hemicord syndrome",
+      "hemi-cord syndrome",
+      "cord hemisection"
+     ],
+     "function": "Same-side weakness and vibration loss; opposite-side pain loss",
+     "x": 200,
+     "y": 150,
+     "lx": 150,
+     "ly": 252
+    },
+    {
+     "name": "Central cord syndrome",
+     "accept": [
+      "central cord",
+      "syringomyelia",
+      "syrinx"
+     ],
+     "function": "Arms weaker than legs; pain and temperature loss over arms and trunk",
+     "x": 400,
+     "y": 160,
+     "lx": 400,
+     "ly": 252
+    },
+    {
+     "name": "Anterior cord syndrome",
+     "accept": [
+      "anterior cord",
+      "anterior spinal artery syndrome",
+      "ASA syndrome"
+     ],
+     "function": "Bilateral weakness and pain loss; vibration and proprioception spared",
+     "x": 700,
+     "y": 185,
+     "lx": 650,
+     "ly": 252
+    },
+    {
+     "name": "Posterior cord syndrome",
+     "accept": [
+      "posterior cord",
+      "posterior spinal artery syndrome"
+     ],
+     "function": "Only vibration, proprioception and fine discrimination are lost",
+     "x": 150,
+     "y": 355,
+     "lx": 60,
+     "ly": 500
+    },
+    {
+     "name": "Subacute combined degeneration",
+     "accept": [
+      "SCD",
+      "vitamin B12 deficiency",
+      "B12 deficiency",
+      "subacute combined degeneration of the cord"
+     ],
+     "function": "Vitamin B12 lack: sensory ataxia, Romberg sign and spasticity",
+     "x": 463,
+     "y": 388,
+     "lx": 400,
+     "ly": 502
+    },
+    {
+     "name": "Complete spinal cord injury",
+     "accept": [
+      "complete cord injury",
+      "complete transection",
+      "cord transection",
+      "complete spinal cord lesion"
+     ],
+     "function": "All movement and sensation lost below; spinal shock at first",
+     "x": 610,
+     "y": 440,
+     "lx": 650,
+     "ly": 502
+    }
+   ]
+  },
+  {
+   "title": "Complete injury by level: breathing, autonomics and the cord tip (schematic)",
+   "viewBox": "0 0 800 640",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"640\" fill=\"#f8f5ee\"/> <path d=\"M184,484 Q176,545 140,618\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"3.5\"/> <path d=\"M188,484 Q182,545 155,618\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"3.5\"/> <path d=\"M192,484 Q188,545 170,618\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"3.5\"/> <path d=\"M196,484 Q194,545 185,618\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"3.5\"/> <path d=\"M200,484 Q200,545 200,618\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"3.5\"/> <path d=\"M204,484 Q206,545 215,618\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"3.5\"/> <path d=\"M208,484 Q212,545 230,618\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"3.5\"/> <path d=\"M212,484 Q218,545 245,618\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"3.5\"/> <path d=\"M216,484 Q224,545 260,618\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"3.5\"/> <path d=\"M175,50 L225,50 L225,455 Q225,480 200,500 Q175,480 175,455 Z\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/> <line x1=\"175\" y1=\"170\" x2=\"225\" y2=\"170\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <line x1=\"175\" y1=\"410\" x2=\"225\" y2=\"410\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <line x1=\"175\" y1=\"455\" x2=\"225\" y2=\"455\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <line x1=\"175\" y1=\"65\" x2=\"225\" y2=\"65\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"80\" x2=\"225\" y2=\"80\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"95\" x2=\"225\" y2=\"95\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"110\" x2=\"225\" y2=\"110\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"125\" x2=\"225\" y2=\"125\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"140\" x2=\"225\" y2=\"140\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"155\" x2=\"225\" y2=\"155\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"190\" x2=\"225\" y2=\"190\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"210\" x2=\"225\" y2=\"210\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"230\" x2=\"225\" y2=\"230\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"250\" x2=\"225\" y2=\"250\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"270\" x2=\"225\" y2=\"270\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"290\" x2=\"225\" y2=\"290\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"310\" x2=\"225\" y2=\"310\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"330\" x2=\"225\" y2=\"330\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"350\" x2=\"225\" y2=\"350\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"370\" x2=\"225\" y2=\"370\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"390\" x2=\"225\" y2=\"390\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"419\" x2=\"225\" y2=\"419\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"428\" x2=\"225\" y2=\"428\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"437\" x2=\"225\" y2=\"437\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <line x1=\"175\" y1=\"446\" x2=\"225\" y2=\"446\" stroke=\"#c9bda3\" stroke-width=\"1\"/> <text x=\"132\" y=\"112\" font-size=\"15\" text-anchor=\"end\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Cervical</text> <text x=\"132\" y=\"250\" font-size=\"15\" text-anchor=\"end\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Thoracic</text> <text x=\"132\" y=\"438\" font-size=\"15\" text-anchor=\"end\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Lumbar</text> <text x=\"132\" y=\"480\" font-size=\"15\" text-anchor=\"end\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Sacral</text> <text x=\"160\" y=\"528\" font-size=\"13\" text-anchor=\"end\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">cord tip lies at</text> <text x=\"160\" y=\"545\" font-size=\"13\" text-anchor=\"end\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">vertebral L1-L2</text> <path d=\"M163,170 L155,170 L155,428 L163,428\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"6\"/> <text x=\"144\" y=\"305\" font-size=\"14\" font-weight=\"600\" text-anchor=\"end\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">T1-L2</text> <path d=\"M233,80 L241,80 L241,125 L233,125\" fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"4\"/> <text x=\"250\" y=\"88\" font-size=\"14\" font-weight=\"600\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">C3-C5</text> <path d=\"M241,103 C330,100 400,108 500,128\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"6\"/> <path d=\"M470,152 Q560,66 650,152 Q560,116 470,152 Z\" fill=\"#e07a5f\" stroke=\"#9a3412\" stroke-width=\"2.5\"/> <path d=\"M233,172 L241,172 L241,390 L233,390\" fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"4\"/> <text x=\"250\" y=\"190\" font-size=\"14\" font-weight=\"600\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">T1-T11</text> <line x1=\"241\" y1=\"250\" x2=\"476\" y2=\"250\" stroke=\"#a8a29e\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/> <path d=\"M480,224 Q565,204 650,229 L650,251 Q565,226 480,246 Z\" fill=\"#e07a5f\" stroke=\"#9a3412\" stroke-width=\"1.5\"/> <path d=\"M480,254 Q565,234 650,259 L650,281 Q565,256 480,276 Z\" fill=\"#e07a5f\" stroke=\"#9a3412\" stroke-width=\"1.5\"/> <path d=\"M480,220 Q565,200 650,225\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"12\" stroke-linecap=\"round\"/> <path d=\"M480,220 Q565,200 650,225\" fill=\"none\" stroke=\"#e8dcc4\" stroke-width=\"8\" stroke-linecap=\"round\"/> <path d=\"M480,250 Q565,230 650,255\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"12\" stroke-linecap=\"round\"/> <path d=\"M480,250 Q565,230 650,255\" fill=\"none\" stroke=\"#e8dcc4\" stroke-width=\"8\" stroke-linecap=\"round\"/> <path d=\"M480,280 Q565,260 650,285\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"12\" stroke-linecap=\"round\"/> <path d=\"M480,280 Q565,260 650,285\" fill=\"none\" stroke=\"#e8dcc4\" stroke-width=\"8\" stroke-linecap=\"round\"/> <path d=\"M255,272 L263,272 L263,410 L255,410\" fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"4\"/> <text x=\"272\" y=\"372\" font-size=\"14\" font-weight=\"600\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">T6-T12</text> <line x1=\"263\" y1=\"385\" x2=\"498\" y2=\"385\" stroke=\"#a8a29e\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/> <rect x=\"500\" y=\"340\" width=\"130\" height=\"130\" rx=\"18\" fill=\"#e07a5f\" stroke=\"#9a3412\" stroke-width=\"2.5\"/> <path d=\"M565,340 L565,470 M500,383 L630,383 M500,426 L630,426\" stroke=\"#f5f0e1\" stroke-width=\"4\" fill=\"none\"/> <text x=\"565\" y=\"492\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">front of the belly wall</text> <text x=\"560\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">dome under the lungs</text> <text x=\"565\" y=\"312\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">ribs with muscle between</text>",
+   "labels": [
+    {
+     "name": "Phrenic nerve",
+     "accept": [
+      "phrenic",
+      "phrenic nerve motor neurons",
+      "phrenic motor neurons"
+     ],
+     "function": "Drives the diaphragm; cord injury above its origin needs a ventilator",
+     "x": 360,
+     "y": 105,
+     "lx": 390,
+     "ly": 50
+    },
+    {
+     "name": "Intercostal muscles",
+     "accept": [
+      "intercostals",
+      "intercostal muscle"
+     ],
+     "function": "Chest wall muscles of forced breathing; lost in upper thoracic injury",
+     "x": 600,
+     "y": 232,
+     "lx": 725,
+     "ly": 215
+    },
+    {
+     "name": "Abdominal muscles",
+     "accept": [
+      "abdominals",
+      "abdominal wall muscles",
+      "abdominal muscle",
+      "abs"
+     ],
+     "function": "Power forced expiration and a strong cough",
+     "x": 598,
+     "y": 405,
+     "lx": 725,
+     "ly": 405
+    },
+    {
+     "name": "Preganglionic sympathetic neurons",
+     "accept": [
+      "sympathetic preganglionic neurons",
+      "preganglionic sympathetics",
+      "sympathetic neurons",
+      "intermediolateral cell column",
+      "sympathetic outflow"
+     ],
+     "function": "Cut off by a lesion above T1, giving ptosis, miosis and anhidrosis",
+     "x": 155,
+     "y": 350,
+     "lx": 60,
+     "ly": 372
+    },
+    {
+     "name": "Conus medullaris",
+     "accept": [
+      "conus",
+      "conus medullaris syndrome"
+     ],
+     "function": "Sacral bladder, bowel and sexual centers; injury may show UMN signs",
+     "x": 204,
+     "y": 476,
+     "lx": 330,
+     "ly": 520
+    },
+    {
+     "name": "Cauda equina",
+     "accept": [
+      "cauda equina nerve roots",
+      "cauda equina syndrome",
+      "lumbosacral nerve roots"
+     ],
+     "function": "Root compression: LMN weakness and prominent radicular pain",
+     "x": 222,
+     "y": 588,
+     "lx": 340,
+     "ly": 596
+    }
+   ]
+  }
+ ]
+}

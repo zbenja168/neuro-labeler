@@ -1,0 +1,314 @@
+{
+ "brick": 3,
+ "title": "Congenital Disorders of the Central Nervous System",
+ "diagrams": [
+  {
+   "title": "Spina bifida spectrum, vertebral cross-sections (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/><text x=\"14\" y=\"26\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Cross-sections, back of the body at the top</text><text x=\"14\" y=\"490\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Least severe</text><text x=\"700\" y=\"490\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Most severe</text><line x1=\"120\" y1=\"485\" x2=\"685\" y2=\"485\" stroke=\"#3b1d0a\" stroke-width=\"2\"/><polygon points=\"685,479 697,485 685,491\" fill=\"#3b1d0a\"/><rect x=\"12\" y=\"40\" width=\"182\" height=\"385\" rx=\"10\" fill=\"#fffdf7\" stroke=\"#d6c7b8\" stroke-width=\"2\"/><ellipse cx=\"103\" cy=\"375\" rx=\"52\" ry=\"34\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M 63,352 C 23,325 29,262 77,228\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"17\" stroke-linecap=\"round\"/><path d=\"M 63,352 C 23,325 29,262 77,228\" fill=\"none\" stroke=\"#e8dcc4\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M 143,352 C 183,325 177,262 129,228\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"17\" stroke-linecap=\"round\"/><path d=\"M 143,352 C 183,325 177,262 129,228\" fill=\"none\" stroke=\"#e8dcc4\" stroke-width=\"11\" stroke-linecap=\"round\"/><rect x=\"18\" y=\"150\" width=\"170\" height=\"18\" fill=\"#f1d3b3\" stroke=\"#c9a27a\" stroke-width=\"2\"/><line x1=\"91\" y1=\"150\" x2=\"79\" y2=\"122\" stroke=\"#3b1d0a\" stroke-width=\"2\"/><line x1=\"97\" y1=\"150\" x2=\"91\" y2=\"122\" stroke=\"#3b1d0a\" stroke-width=\"2\"/><line x1=\"103\" y1=\"150\" x2=\"103\" y2=\"122\" stroke=\"#3b1d0a\" stroke-width=\"2\"/><line x1=\"109\" y1=\"150\" x2=\"115\" y2=\"122\" stroke=\"#3b1d0a\" stroke-width=\"2\"/><line x1=\"115\" y1=\"150\" x2=\"127\" y2=\"122\" stroke=\"#3b1d0a\" stroke-width=\"2\"/><circle cx=\"103\" cy=\"300\" r=\"33\" fill=\"#bfdbfe\" stroke=\"#7c3aed\" stroke-width=\"3\"/><circle cx=\"103\" cy=\"300\" r=\"17\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"208\" y=\"40\" width=\"182\" height=\"385\" rx=\"10\" fill=\"#fffdf7\" stroke=\"#d6c7b8\" stroke-width=\"2\"/><ellipse cx=\"299\" cy=\"375\" rx=\"52\" ry=\"34\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M 259,352 C 219,325 225,262 273,228\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"17\" stroke-linecap=\"round\"/><path d=\"M 259,352 C 219,325 225,262 273,228\" fill=\"none\" stroke=\"#e8dcc4\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M 339,352 C 379,325 373,262 325,228\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"17\" stroke-linecap=\"round\"/><path d=\"M 339,352 C 379,325 373,262 325,228\" fill=\"none\" stroke=\"#e8dcc4\" stroke-width=\"11\" stroke-linecap=\"round\"/><rect x=\"214\" y=\"150\" width=\"70\" height=\"18\" fill=\"#f1d3b3\" stroke=\"#c9a27a\" stroke-width=\"2\"/><rect x=\"314\" y=\"150\" width=\"70\" height=\"18\" fill=\"#f1d3b3\" stroke=\"#c9a27a\" stroke-width=\"2\"/><circle cx=\"299\" cy=\"300\" r=\"33\" fill=\"#bfdbfe\" stroke=\"#7c3aed\" stroke-width=\"3\"/><path d=\"M 288,272 L 288,165 C 237,150 247,72 299,72 C 351,72 361,150 310,165 L 310,272 Z\" fill=\"#bfdbfe\" stroke=\"#7c3aed\" stroke-width=\"3\"/><rect x=\"289\" y=\"262\" width=\"19\" height=\"14\" fill=\"#bfdbfe\"/><path d=\"M 284,150 C 227,140 239,62 299,62 C 359,62 371,140 314,150\" fill=\"none\" stroke=\"#c9a27a\" stroke-width=\"5\"/><circle cx=\"299\" cy=\"300\" r=\"17\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"404\" y=\"40\" width=\"182\" height=\"385\" rx=\"10\" fill=\"#fffdf7\" stroke=\"#d6c7b8\" stroke-width=\"2\"/><ellipse cx=\"495\" cy=\"375\" rx=\"52\" ry=\"34\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M 455,352 C 415,325 421,262 469,228\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"17\" stroke-linecap=\"round\"/><path d=\"M 455,352 C 415,325 421,262 469,228\" fill=\"none\" stroke=\"#e8dcc4\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M 535,352 C 575,325 569,262 521,228\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"17\" stroke-linecap=\"round\"/><path d=\"M 535,352 C 575,325 569,262 521,228\" fill=\"none\" stroke=\"#e8dcc4\" stroke-width=\"11\" stroke-linecap=\"round\"/><rect x=\"410\" y=\"150\" width=\"70\" height=\"18\" fill=\"#f1d3b3\" stroke=\"#c9a27a\" stroke-width=\"2\"/><rect x=\"510\" y=\"150\" width=\"70\" height=\"18\" fill=\"#f1d3b3\" stroke=\"#c9a27a\" stroke-width=\"2\"/><circle cx=\"495\" cy=\"300\" r=\"33\" fill=\"#bfdbfe\" stroke=\"#7c3aed\" stroke-width=\"3\"/><path d=\"M 484,272 L 484,165 C 433,150 443,72 495,72 C 547,72 557,150 506,165 L 506,272 Z\" fill=\"#bfdbfe\" stroke=\"#7c3aed\" stroke-width=\"3\"/><rect x=\"485\" y=\"262\" width=\"19\" height=\"14\" fill=\"#bfdbfe\"/><path d=\"M 480,150 C 423,140 435,62 495,62 C 555,62 567,140 510,150\" fill=\"none\" stroke=\"#c9a27a\" stroke-width=\"2\" stroke-dasharray=\"5 5\"/><path d=\"M 495,318 C 481,318 486,300 487,270 L 487,150 C 465,105 525,105 503,150 L 503,270 C 504,300 509,318 495,318 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"600\" y=\"40\" width=\"182\" height=\"385\" rx=\"10\" fill=\"#fffdf7\" stroke=\"#d6c7b8\" stroke-width=\"2\"/><ellipse cx=\"691\" cy=\"375\" rx=\"52\" ry=\"34\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M 651,352 C 611,325 617,262 647,215\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"17\" stroke-linecap=\"round\"/><path d=\"M 651,352 C 611,325 617,262 647,215\" fill=\"none\" stroke=\"#e8dcc4\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M 731,352 C 771,325 765,262 735,215\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"17\" stroke-linecap=\"round\"/><path d=\"M 731,352 C 771,325 765,262 735,215\" fill=\"none\" stroke=\"#e8dcc4\" stroke-width=\"11\" stroke-linecap=\"round\"/><rect x=\"606\" y=\"150\" width=\"51\" height=\"18\" fill=\"#f1d3b3\" stroke=\"#c9a27a\" stroke-width=\"2\"/><rect x=\"725\" y=\"150\" width=\"51\" height=\"18\" fill=\"#f1d3b3\" stroke=\"#c9a27a\" stroke-width=\"2\"/><path d=\"M 655,150 C 667,200 715,200 727,150 C 711,172 671,172 655,150 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>",
+   "labels": [
+    {
+     "name": "Spina bifida occulta",
+     "accept": [
+      "occulta",
+      "spina bifida oculta"
+     ],
+     "function": "Mildest and most common form; usually no neurologic deficits",
+     "x": 103,
+     "y": 448
+    },
+    {
+     "name": "Meningocele",
+     "accept": [
+      "meningocoele"
+     ],
+     "function": "Only coverings and fluid herniate; mild deficits are often present",
+     "x": 299,
+     "y": 448
+    },
+    {
+     "name": "Meningomyelocele",
+     "accept": [
+      "myelomeningocele",
+      "meningomyelocoele"
+     ],
+     "function": "Sensory, motor and sphincter loss; linked to Chiari type II",
+     "x": 495,
+     "y": 448
+    },
+    {
+     "name": "Myeloschisis",
+     "accept": [
+      "rachischisis"
+     ],
+     "function": "Most severe; neural tube failed to close, tissue left uncovered",
+     "x": 691,
+     "y": 448
+    },
+    {
+     "name": "Tuft of hair",
+     "accept": [
+      "hair tuft",
+      "hair",
+      "hairy patch",
+      "tuft"
+     ],
+     "function": "Surface clue over the affected vertebra in the hidden form",
+     "x": 103,
+     "y": 132,
+     "lx": 103,
+     "ly": 92
+    },
+    {
+     "name": "Vertebral arch",
+     "accept": [
+      "dorsal vertebral arch",
+      "vertebral arches",
+      "lamina",
+      "neural arch",
+      "arch"
+     ],
+     "function": "Its incomplete dorsal fusion is the cleft found in every type",
+     "x": 171,
+     "y": 285,
+     "lx": 143,
+     "ly": 215
+    },
+    {
+     "name": "Meninges",
+     "accept": [
+      "dura",
+      "dura mater",
+      "meningeal sac",
+      "meningeal covering"
+     ],
+     "function": "Protrude through the bony cleft to form the wall of the sac",
+     "x": 310,
+     "y": 200,
+     "lx": 357,
+     "ly": 192
+    },
+    {
+     "name": "Spinal cord",
+     "accept": [
+      "cord"
+     ],
+     "function": "Stays in its normal position unless it herniates into the sac",
+     "x": 299,
+     "y": 300,
+     "lx": 299,
+     "ly": 345
+    }
+   ]
+  },
+  {
+   "title": "Midline brain: ventricles, cerebellum and posterior fossa (schematic)",
+   "viewBox": "0 0 800 540",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"540\" fill=\"#f8f5ee\"/><text x=\"14\" y=\"26\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Midline (sagittal) section of the brain</text><text x=\"40\" y=\"300\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Front</text><text x=\"735\" y=\"300\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Back</text><path d=\"M 300,470 C 350,480 400,495 432,520\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M 300,470 C 350,480 400,495 432,520\" fill=\"none\" stroke=\"#e8dcc4\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M 720,360 C 720,450 640,505 552,520\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M 720,360 C 720,450 640,505 552,520\" fill=\"none\" stroke=\"#e8dcc4\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M 110,270 C 100,140 250,55 420,60 C 590,65 700,150 690,270 C 685,320 640,335 590,330 L 300,345 C 200,350 115,330 110,270 Z\" fill=\"#f1d3b3\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M 285,238 C 270,150 520,140 548,228\" fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"28\" stroke-linecap=\"round\"/><path d=\"M 285,238 C 270,150 520,140 548,228\" fill=\"none\" stroke=\"#f5f0e1\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M 305,238 C 310,185 440,172 470,210 C 430,215 350,222 305,238 Z\" fill=\"#fde68a\" stroke=\"#a8a29e\" stroke-width=\"2\"/><ellipse cx=\"420\" cy=\"262\" rx=\"62\" ry=\"30\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><path d=\"M 345,285 C 360,300 420,302 440,295 L 425,330 C 395,345 360,335 345,285 Z\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><path d=\"M 425,298 L 520,300 C 528,330 520,350 506,362 L 500,440 L 500,540 L 448,540 L 446,452 C 396,440 384,360 425,298 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><circle cx=\"520\" cy=\"314\" r=\"11\" fill=\"#c2a98f\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><circle cx=\"518\" cy=\"339\" r=\"11\" fill=\"#c2a98f\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/><path d=\"M 474,278 C 492,300 496,330 500,362\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"9\"/><path d=\"M 474,278 C 492,300 496,330 500,362\" fill=\"none\" stroke=\"#bfdbfe\" stroke-width=\"5\"/><ellipse cx=\"610\" cy=\"405\" rx=\"88\" ry=\"64\" fill=\"#e9b9a0\" stroke=\"#9a3412\" stroke-width=\"3\"/><path d=\"M 540,405 C 560,383 680,383 696,405\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"1.5\"/><path d=\"M 540,405 C 560,422 680,422 696,405\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"1.5\"/><path d=\"M 540,405 C 560,365 680,365 696,405\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"1.5\"/><path d=\"M 540,405 C 560,437 680,437 696,405\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"1.5\"/><path d=\"M 540,405 C 560,347 680,347 696,405\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"1.5\"/><path d=\"M 540,405 C 560,451 680,451 696,405\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"1.5\"/><ellipse cx=\"545\" cy=\"472\" rx=\"24\" ry=\"17\" fill=\"#f59e0b\" stroke=\"#9a3412\" stroke-width=\"3\"/><polygon points=\"502,362 548,400 502,446\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><line x1=\"436\" y1=\"520\" x2=\"548\" y2=\"520\" stroke=\"#3b1d0a\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/>",
+   "labels": [
+    {
+     "name": "Corpus callosum",
+     "accept": [
+      "callosum"
+     ],
+     "function": "Fibers linking the hemispheres; if absent, axons run front to back",
+     "x": 415,
+     "y": 163,
+     "lx": 415,
+     "ly": 105
+    },
+    {
+     "name": "Septum pellucidum",
+     "accept": [
+      "septum"
+     ],
+     "function": "Midline sheet missing in the syndrome with dysplastic optic nerves",
+     "x": 380,
+     "y": 205,
+     "lx": 215,
+     "ly": 190
+    },
+    {
+     "name": "Third ventricle",
+     "accept": [
+      "3rd ventricle"
+     ],
+     "function": "Enlarges with the lateral ventricles when outflow below is blocked",
+     "x": 405,
+     "y": 262,
+     "lx": 215,
+     "ly": 262
+    },
+    {
+     "name": "Hypothalamus",
+     "accept": [],
+     "function": "Hypoplasia here causes endocrine defects needing hormone replacement",
+     "x": 385,
+     "y": 318,
+     "lx": 230,
+     "ly": 330
+    },
+    {
+     "name": "Cerebral aqueduct",
+     "accept": [
+      "aqueduct",
+      "aqueduct of sylvius",
+      "sylvian aqueduct"
+     ],
+     "function": "Most common site of obstruction in congenital hydrocephalus",
+     "x": 493,
+     "y": 318,
+     "lx": 330,
+     "ly": 400
+    },
+    {
+     "name": "Dorsal midbrain (tectum)",
+     "accept": [
+      "tectum",
+      "dorsal midbrain",
+      "midbrain tectum",
+      "superior colliculus",
+      "colliculi",
+      "tectal plate"
+     ],
+     "function": "Compression impairs upward gaze, giving the setting-sun sign",
+     "x": 522,
+     "y": 326,
+     "lx": 640,
+     "ly": 300
+    },
+    {
+     "name": "Fourth ventricle",
+     "accept": [
+      "4th ventricle"
+     ],
+     "function": "Becomes a large roofless cyst in Dandy-Walker syndrome",
+     "x": 518,
+     "y": 402,
+     "lx": 345,
+     "ly": 455
+    },
+    {
+     "name": "Cerebellar vermis",
+     "accept": [
+      "vermis",
+      "cerebellum"
+     ],
+     "function": "Agenesis in Dandy-Walker; hypoplasia in Joubert syndrome",
+     "x": 625,
+     "y": 395
+    },
+    {
+     "name": "Cerebellar tonsil",
+     "accept": [
+      "tonsil",
+      "tonsils",
+      "cerebellar tonsils"
+     ],
+     "function": "Herniates downward alone in Chiari type I malformation",
+     "x": 548,
+     "y": 474,
+     "lx": 665,
+     "ly": 505
+    },
+    {
+     "name": "Foramen magnum",
+     "accept": [],
+     "function": "Opening through which the hindbrain herniates in Chiari malformations",
+     "x": 475,
+     "y": 520,
+     "lx": 330,
+     "ly": 515
+    }
+   ]
+  },
+  {
+   "title": "Syringomyelia: cord cross-section and sensory loss (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/><text x=\"14\" y=\"26\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Cervical spinal cord cross-section, and the body region affected</text><text x=\"282\" y=\"62\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Back</text><text x=\"280\" y=\"462\" font-size=\"15\" font-family=\"Segoe UI\" fill=\"#3b1d0a\">Front</text><ellipse cx=\"300\" cy=\"255\" rx=\"215\" ry=\"172\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M 300,228 C 270,218 252,175 218,128 C 205,112 188,125 198,148 C 224,195 224,232 204,272 C 178,322 184,362 226,372 C 266,380 282,335 290,290 L 310,290 C 318,335 334,380 374,372 C 416,362 422,322 396,272 C 376,232 376,195 402,148 C 412,125 395,112 382,128 C 348,175 330,218 300,228 Z\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><ellipse cx=\"455\" cy=\"335\" rx=\"30\" ry=\"20\" fill=\"#2563eb\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"2\" transform=\"rotate(-40 455 335)\"/><ellipse cx=\"145\" cy=\"335\" rx=\"30\" ry=\"20\" fill=\"#2563eb\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"2\" transform=\"rotate(40 145 335)\"/><path d=\"M 215,160 C 240,240 262,300 300,304 C 360,310 410,325 438,332\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M 385,160 C 360,240 338,300 300,304 C 240,310 190,325 162,332\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><rect x=\"278\" y=\"295\" width=\"44\" height=\"18\" rx=\"6\" fill=\"#fde68a\" fill-opacity=\"0.8\" stroke=\"#a16207\" stroke-width=\"2\"/><ellipse cx=\"300\" cy=\"255\" rx=\"36\" ry=\"30\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"3\"/><circle cx=\"665\" cy=\"110\" r=\"32\" fill=\"#f1d3b3\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"650\" y=\"138\" width=\"30\" height=\"22\" fill=\"#f1d3b3\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"610\" y=\"155\" width=\"110\" height=\"250\" rx=\"18\" fill=\"#f1d3b3\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"568\" y=\"158\" width=\"38\" height=\"215\" rx=\"16\" fill=\"#f1d3b3\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><rect x=\"724\" y=\"158\" width=\"38\" height=\"215\" rx=\"16\" fill=\"#f1d3b3\" stroke=\"#7c6a4f\" stroke-width=\"3\"/><path d=\"M 568,174 C 568,160 580,156 610,156 L 720,156 C 750,156 762,160 762,174 L 762,372 L 724,372 L 724,225 L 606,225 L 606,372 L 568,372 Z\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><ellipse cx=\"587\" cy=\"395\" rx=\"17\" ry=\"22\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"3\"/><ellipse cx=\"743\" cy=\"395\" rx=\"17\" ry=\"22\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"3\"/>",
+   "labels": [
+    {
+     "name": "Syrinx",
+     "accept": [
+      "syringomyelia",
+      "cyst",
+      "cystic cavity",
+      "cavity"
+     ],
+     "function": "Fluid-filled cavity that presses on the surrounding cord tissue",
+     "x": 300,
+     "y": 250
+    },
+    {
+     "name": "Anterior white commissure",
+     "accept": [
+      "ventral white commissure",
+      "white commissure",
+      "anterior commissure",
+      "AWC"
+     ],
+     "function": "Thin link between the two sides; first fibers to be compressed",
+     "x": 300,
+     "y": 305,
+     "lx": 300,
+     "ly": 400
+    },
+    {
+     "name": "Spinothalamic tract",
+     "accept": [
+      "spinothalamic",
+      "anterolateral system",
+      "anterolateral tract",
+      "lateral spinothalamic tract",
+      "STT"
+     ],
+     "function": "Carries pain and temperature sensation",
+     "x": 145,
+     "y": 335,
+     "lx": 75,
+     "ly": 440
+    },
+    {
+     "name": "Anterior horn",
+     "accept": [
+      "ventral horn",
+      "anterior horns",
+      "anterior horn cells",
+      "ventral horns"
+     ],
+     "function": "Lower motor neurons; damaged late as the cavity expands",
+     "x": 385,
+     "y": 340,
+     "lx": 470,
+     "ly": 430
+    },
+    {
+     "name": "Cape-like distribution",
+     "accept": [
+      "cape",
+      "cape distribution",
+      "cape like distribution",
+      "shoulders and arms",
+      "arms"
+     ],
+     "function": "Bilateral region of lost pain and temperature; fine touch spared",
+     "x": 665,
+     "y": 190
+    },
+    {
+     "name": "Hands",
+     "accept": [
+      "hand",
+      "hand muscles",
+      "intrinsic hand muscles"
+     ],
+     "function": "Flaccid paralysis appears here as a late segmental sign",
+     "x": 743,
+     "y": 398,
+     "lx": 665,
+     "ly": 450
+    }
+   ]
+  }
+ ]
+}

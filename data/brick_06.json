@@ -1,0 +1,289 @@
+{
+ "brick": 6,
+ "title": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+ "diagrams": [
+  {
+   "title": "Multipolar neuron with its CNS and PNS glia (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/>\n<line x1=\"520\" y1=\"20\" x2=\"520\" y2=\"480\" stroke=\"#a8a29e\" stroke-width=\"2\" stroke-dasharray=\"8 6\"/>\n<g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"18\" font-weight=\"700\"><text x=\"440\" y=\"30\">CNS</text><text x=\"535\" y=\"30\">PNS</text></g>\n<line x1=\"250\" y1=\"55\" x2=\"515\" y2=\"55\" stroke=\"#7c6a4f\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<rect x=\"340\" y=\"43\" width=\"100\" height=\"24\" rx=\"12\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/>\n<g fill=\"none\" stroke=\"#7c6a4f\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M112 215 L60 150 L30 118 M60 150 L72 100\"/><path d=\"M100 262 L42 282 L14 262 M42 282 L30 322\"/><path d=\"M125 298 L92 368 L62 398 M92 368 L112 418\"/><path d=\"M166 198 L190 132 L176 92 M190 132 L226 108\"/></g>\n<line x1=\"245\" y1=\"250\" x2=\"770\" y2=\"250\" stroke=\"#7c6a4f\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<path d=\"M770 250 L790 236 M770 250 L790 264\" stroke=\"#7c6a4f\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/>\n<polygon points=\"196,222 196,278 256,250\" fill=\"#e6dccf\" stroke=\"#7c6a4f\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<ellipse cx=\"150\" cy=\"250\" rx=\"58\" ry=\"56\" fill=\"#d6c7b8\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<rect x=\"103\" y=\"222.5\" width=\"18\" height=\"7\" rx=\"3\" fill=\"#6d28d9\" transform=\"rotate(-30 112 226)\"/>\n<rect x=\"177\" y=\"222.5\" width=\"18\" height=\"7\" rx=\"3\" fill=\"#6d28d9\" transform=\"rotate(30 186 226)\"/>\n<rect x=\"103\" y=\"272.5\" width=\"18\" height=\"7\" rx=\"3\" fill=\"#6d28d9\" transform=\"rotate(30 112 276)\"/>\n<rect x=\"177\" y=\"274.5\" width=\"18\" height=\"7\" rx=\"3\" fill=\"#6d28d9\" transform=\"rotate(-30 186 278)\"/>\n<rect x=\"141\" y=\"204.5\" width=\"18\" height=\"7\" rx=\"3\" fill=\"#6d28d9\" transform=\"rotate(0 150 208)\"/>\n<rect x=\"141\" y=\"290.5\" width=\"18\" height=\"7\" rx=\"3\" fill=\"#6d28d9\" transform=\"rotate(0 150 294)\"/>\n<rect x=\"95\" y=\"248.5\" width=\"18\" height=\"7\" rx=\"3\" fill=\"#6d28d9\" transform=\"rotate(90 104 252)\"/>\n<rect x=\"185\" y=\"248.5\" width=\"18\" height=\"7\" rx=\"3\" fill=\"#6d28d9\" transform=\"rotate(90 194 252)\"/>\n<circle cx=\"150\" cy=\"250\" r=\"24\" fill=\"#f5f0e1\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/>\n<circle cx=\"150\" cy=\"250\" r=\"8\" fill=\"#3b1d0a\"/>\n<g fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"4\" stroke-linecap=\"round\"><path d=\"M390 140 L335 236\"/><path d=\"M390 140 L445 236\"/><path d=\"M390 140 L390 67\"/></g>\n<rect x=\"290\" y=\"236\" width=\"90\" height=\"28\" rx=\"14\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/>\n<rect x=\"400\" y=\"236\" width=\"90\" height=\"28\" rx=\"14\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/>\n<circle cx=\"390\" cy=\"140\" r=\"22\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><circle cx=\"390\" cy=\"140\" r=\"9\" fill=\"#1e3a8a\"/>\n<rect x=\"545\" y=\"234\" width=\"92\" height=\"32\" rx=\"16\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/>\n<ellipse cx=\"591\" cy=\"231\" rx=\"17\" ry=\"8\" fill=\"#a16207\" stroke=\"#713f12\" stroke-width=\"2\"/>\n<rect x=\"655\" y=\"234\" width=\"92\" height=\"32\" rx=\"16\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/>\n<ellipse cx=\"701\" cy=\"231\" rx=\"17\" ry=\"8\" fill=\"#a16207\" stroke=\"#713f12\" stroke-width=\"2\"/>\n<path d=\"M330 385 L381 394 M330 385 L360 428 M330 385 L321 436 M330 385 L287 415 M330 385 L279 376 M330 385 L300 342 M330 385 L339 334 M330 385 L373 355 \" stroke=\"#15803d\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/>\n<circle cx=\"330\" cy=\"385\" r=\"17\" fill=\"#86efac\" stroke=\"#15803d\" stroke-width=\"3\"/>\n<g transform=\"rotate(-25 455 395)\"><path d=\"M433 395 L418 387 M433 395 L420 404 M477 395 L492 387 M477 395 L490 405 M455 389 L455 378 M455 401 L455 412\" stroke=\"#6d28d9\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/><ellipse cx=\"455\" cy=\"395\" rx=\"22\" ry=\"7\" fill=\"#c4b5fd\" stroke=\"#6d28d9\" stroke-width=\"2.5\"/></g>",
+   "labels": [
+    {
+     "name": "Dendrite",
+     "accept": [
+      "dendrites"
+     ],
+     "function": "Senses incoming stimuli",
+     "x": 60,
+     "y": 150,
+     "lx": 110,
+     "ly": 50
+    },
+    {
+     "name": "Nissl substance",
+     "accept": [
+      "nissl",
+      "nissl bodies",
+      "nissl body",
+      "rough er",
+      "rough endoplasmic reticulum",
+      "rer"
+     ],
+     "function": "Rough ER and free polyribosomes; lost in the red neuron",
+     "x": 186,
+     "y": 226,
+     "lx": 262,
+     "ly": 168
+    },
+    {
+     "name": "Nucleolus",
+     "accept": [],
+     "function": "Ribosome synthesis; disappears in acute irreversible injury",
+     "x": 150,
+     "y": 250,
+     "lx": 200,
+     "ly": 455
+    },
+    {
+     "name": "Axon hillock",
+     "accept": [
+      "axonal hillock",
+      "hillock"
+     ],
+     "function": "Where the action potential is generated",
+     "x": 226,
+     "y": 250,
+     "lx": 250,
+     "ly": 330
+    },
+    {
+     "name": "Axon",
+     "accept": [
+      "axons"
+     ],
+     "function": "Carries the action potential away from the cell body",
+     "x": 770,
+     "y": 250,
+     "lx": 730,
+     "ly": 330
+    },
+    {
+     "name": "Oligodendrocyte",
+     "accept": [
+      "oligodendrocytes",
+      "oligodendroglia",
+      "oligo"
+     ],
+     "function": "Myelinates several CNS fibers at once; round nucleus with halo",
+     "x": 390,
+     "y": 140,
+     "lx": 470,
+     "ly": 150
+    },
+    {
+     "name": "Schwann cell",
+     "accept": [
+      "schwann cells",
+      "schwann"
+     ],
+     "function": "Myelinates one segment of one PNS fiber; neural crest origin",
+     "x": 591,
+     "y": 231,
+     "lx": 600,
+     "ly": 150
+    },
+    {
+     "name": "Astrocyte",
+     "accept": [
+      "astrocytes"
+     ],
+     "function": "GFAP-positive; hypertrophy and hyperplasia after CNS injury",
+     "x": 330,
+     "y": 385,
+     "lx": 250,
+     "ly": 455
+    },
+    {
+     "name": "Microglia",
+     "accept": [
+      "microglial cell",
+      "microglial cells",
+      "microglium"
+     ],
+     "function": "Phagocytic antigen-presenting cell of monocyte origin",
+     "x": 455,
+     "y": 395,
+     "lx": 460,
+     "ly": 460
+    },
+    {
+     "name": "Myelin sheath",
+     "accept": [
+      "myelin"
+     ],
+     "function": "Phospholipid-protein insulator that speeds conduction",
+     "x": 445,
+     "y": 250,
+     "lx": 445,
+     "ly": 320
+    }
+   ]
+  },
+  {
+   "title": "Meninges in section, skull to brain (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/>\n<rect x=\"0\" y=\"28\" width=\"800\" height=\"52\" fill=\"#e8dcc4\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<rect x=\"0\" y=\"80\" width=\"800\" height=\"62\" fill=\"#c8a585\" stroke=\"#7c6a4f\" stroke-width=\"3\"/>\n<ellipse cx=\"400\" cy=\"111\" rx=\"52\" ry=\"20\" fill=\"#2563eb\" stroke=\"#1e3a8a\" stroke-width=\"3\"/>\n<rect x=\"0\" y=\"142\" width=\"800\" height=\"26\" fill=\"#e9d5ff\" stroke=\"#7e22ce\" stroke-width=\"3\"/>\n<rect x=\"0\" y=\"168\" width=\"800\" height=\"134\" fill=\"#bfdbfe\"/>\n<g fill=\"none\" stroke=\"#7e22ce\" stroke-width=\"3.5\" stroke-linecap=\"round\"><path d=\"M70 168 C60 210 95 260 80 302\"/><path d=\"M250 168 C275 210 245 255 262 302\"/><path d=\"M250 168 C215 215 200 265 170 302\"/><path d=\"M520 168 C505 215 540 255 525 302\"/><path d=\"M700 168 C720 215 690 260 712 302\"/><path d=\"M700 168 C670 210 660 260 635 302\"/></g>\n<circle cx=\"600\" cy=\"238\" r=\"17\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"3\"/><circle cx=\"600\" cy=\"238\" r=\"8\" fill=\"#fecaca\"/>\n<rect x=\"0\" y=\"300\" width=\"800\" height=\"9\" fill=\"#db2777\"/>\n<rect x=\"0\" y=\"309\" width=\"800\" height=\"191\" fill=\"#d6c7b8\"/>\n<polygon points=\"110,364 96,392 124,392\" fill=\"#b9a58f\" stroke=\"#7c6a4f\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"382\" r=\"4\" fill=\"#7c6a4f\"/>\n<polygon points=\"300,414 286,442 314,442\" fill=\"#b9a58f\" stroke=\"#7c6a4f\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"432\" r=\"4\" fill=\"#7c6a4f\"/>\n<polygon points=\"470,354 456,382 484,382\" fill=\"#b9a58f\" stroke=\"#7c6a4f\" stroke-width=\"2\"/><circle cx=\"470\" cy=\"372\" r=\"4\" fill=\"#7c6a4f\"/>\n<polygon points=\"700,424 686,452 714,452\" fill=\"#b9a58f\" stroke=\"#7c6a4f\" stroke-width=\"2\"/><circle cx=\"700\" cy=\"442\" r=\"4\" fill=\"#7c6a4f\"/>\n<polygon points=\"210,444 196,472 224,472\" fill=\"#b9a58f\" stroke=\"#7c6a4f\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"462\" r=\"4\" fill=\"#7c6a4f\"/>\n<g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"16\"><text x=\"14\" y=\"60\">Skull</text><text x=\"14\" y=\"490\" font-size=\"14\">Brain surface below; superficial is up</text></g>",
+   "labels": [
+    {
+     "name": "Dura mater",
+     "accept": [
+      "dura"
+     ],
+     "function": "Dense irregular connective tissue; thick, drumskin-like layer",
+     "x": 170,
+     "y": 111
+    },
+    {
+     "name": "Dural venous sinus",
+     "accept": [
+      "venous sinus",
+      "dural sinus",
+      "dural venous sinuses"
+     ],
+     "function": "Blood-filled channel housed within the outermost layer",
+     "x": 400,
+     "y": 111,
+     "lx": 540,
+     "ly": 111
+    },
+    {
+     "name": "Arachnoid mater",
+     "accept": [
+      "arachnoid",
+      "arachnoid membrane"
+     ],
+     "function": "Spider web-like meshwork of delicate connective tissue",
+     "x": 610,
+     "y": 155
+    },
+    {
+     "name": "Arachnoid trabecula",
+     "accept": [
+      "arachnoid trabeculae",
+      "trabecula",
+      "trabeculae"
+     ],
+     "function": "Delicate fibrous band traversing the CSF-filled cavity",
+     "x": 259,
+     "y": 236,
+     "lx": 330,
+     "ly": 215
+    },
+    {
+     "name": "Subarachnoid space",
+     "accept": [
+      "subarachnoid",
+      "sas"
+     ],
+     "function": "Contains CSF; fills with pus in purulent meningitis",
+     "x": 420,
+     "y": 262
+    },
+    {
+     "name": "Pia mater",
+     "accept": [
+      "pia"
+     ],
+     "function": "Flattened mesenchymal cells; separates CNS tissue from CSF",
+     "x": 560,
+     "y": 304,
+     "lx": 590,
+     "ly": 372
+    }
+   ]
+  },
+  {
+   "title": "Large peripheral nerve in cross-section (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/>\n<ellipse cx=\"400\" cy=\"250\" rx=\"330\" ry=\"215\" fill=\"#f5f0e1\" stroke=\"#a8a29e\" stroke-width=\"5\"/>\n<circle cx=\"270\" cy=\"200\" r=\"100\" fill=\"#fbe3d6\" stroke=\"#b45309\" stroke-width=\"8\"/>\n<circle cx=\"245\" cy=\"156\" r=\"15\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"245\" cy=\"156\" r=\"6\" fill=\"#7c6a4f\"/>\n<circle cx=\"295\" cy=\"156\" r=\"15\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"295\" cy=\"156\" r=\"6\" fill=\"#7c6a4f\"/>\n<circle cx=\"220\" cy=\"200\" r=\"15\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"220\" cy=\"200\" r=\"6\" fill=\"#7c6a4f\"/>\n<circle cx=\"270\" cy=\"200\" r=\"15\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"270\" cy=\"200\" r=\"6\" fill=\"#7c6a4f\"/>\n<circle cx=\"320\" cy=\"200\" r=\"15\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"320\" cy=\"200\" r=\"6\" fill=\"#7c6a4f\"/>\n<circle cx=\"245\" cy=\"244\" r=\"15\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"245\" cy=\"244\" r=\"6\" fill=\"#7c6a4f\"/>\n<circle cx=\"295\" cy=\"244\" r=\"15\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"295\" cy=\"244\" r=\"6\" fill=\"#7c6a4f\"/>\n<circle cx=\"510\" cy=\"180\" r=\"85\" fill=\"#fbe3d6\" stroke=\"#b45309\" stroke-width=\"8\"/>\n<circle cx=\"510\" cy=\"117\" r=\"12\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"510\" cy=\"117\" r=\"4.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"456\" cy=\"149\" r=\"12\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"456\" cy=\"149\" r=\"4.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"492\" cy=\"149\" r=\"12\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"492\" cy=\"149\" r=\"4.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"528\" cy=\"149\" r=\"12\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"528\" cy=\"149\" r=\"4.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"564\" cy=\"149\" r=\"12\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"564\" cy=\"149\" r=\"4.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"474\" cy=\"180\" r=\"12\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"474\" cy=\"180\" r=\"4.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"510\" cy=\"180\" r=\"12\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"510\" cy=\"180\" r=\"4.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"546\" cy=\"180\" r=\"12\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"546\" cy=\"180\" r=\"4.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"456\" cy=\"211\" r=\"12\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"456\" cy=\"211\" r=\"4.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"492\" cy=\"211\" r=\"12\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"492\" cy=\"211\" r=\"4.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"528\" cy=\"211\" r=\"12\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"528\" cy=\"211\" r=\"4.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"564\" cy=\"211\" r=\"12\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"564\" cy=\"211\" r=\"4.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"510\" cy=\"243\" r=\"12\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"510\" cy=\"243\" r=\"4.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"430\" cy=\"360\" r=\"75\" fill=\"#fbe3d6\" stroke=\"#b45309\" stroke-width=\"8\"/>\n<circle cx=\"419\" cy=\"303\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"419\" cy=\"303\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"441\" cy=\"303\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"441\" cy=\"303\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"386\" cy=\"322\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"386\" cy=\"322\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"408\" cy=\"322\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"408\" cy=\"322\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"430\" cy=\"322\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"430\" cy=\"322\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"452\" cy=\"322\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"452\" cy=\"322\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"474\" cy=\"322\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"474\" cy=\"322\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"375\" cy=\"341\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"375\" cy=\"341\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"397\" cy=\"341\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"397\" cy=\"341\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"419\" cy=\"341\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"419\" cy=\"341\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"441\" cy=\"341\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"441\" cy=\"341\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"463\" cy=\"341\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"463\" cy=\"341\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"485\" cy=\"341\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"485\" cy=\"341\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"386\" cy=\"360\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"386\" cy=\"360\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"408\" cy=\"360\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"408\" cy=\"360\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"430\" cy=\"360\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"430\" cy=\"360\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"452\" cy=\"360\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"452\" cy=\"360\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"474\" cy=\"360\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"474\" cy=\"360\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"375\" cy=\"379\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"375\" cy=\"379\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"397\" cy=\"379\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"397\" cy=\"379\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"419\" cy=\"379\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"419\" cy=\"379\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"441\" cy=\"379\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"441\" cy=\"379\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"463\" cy=\"379\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"463\" cy=\"379\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"485\" cy=\"379\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"485\" cy=\"379\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"386\" cy=\"398\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"386\" cy=\"398\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"408\" cy=\"398\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"408\" cy=\"398\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"430\" cy=\"398\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"430\" cy=\"398\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"452\" cy=\"398\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"452\" cy=\"398\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"474\" cy=\"398\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"474\" cy=\"398\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"419\" cy=\"417\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"419\" cy=\"417\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"441\" cy=\"417\" r=\"7\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"1.5\"/><circle cx=\"441\" cy=\"417\" r=\"2.5\" fill=\"#7c6a4f\"/>\n<circle cx=\"430\" cy=\"360\" r=\"90\" fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"2\" stroke-dasharray=\"7 6\"/>\n<circle cx=\"620\" cy=\"340\" r=\"24\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"3\"/><circle cx=\"620\" cy=\"340\" r=\"11\" fill=\"#fecaca\"/>\n<circle cx=\"655\" cy=\"255\" r=\"15\" fill=\"#2563eb\" stroke=\"#1e3a8a\" stroke-width=\"3\"/><circle cx=\"655\" cy=\"255\" r=\"9\" fill=\"#bfdbfe\"/>\n<g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\"><text x=\"640\" y=\"490\">Cross-section</text></g>",
+   "labels": [
+    {
+     "name": "Epineurium",
+     "accept": [],
+     "function": "Dense irregular outer coat; fills space between bundles",
+     "x": 400,
+     "y": 68
+    },
+    {
+     "name": "Perineurium",
+     "accept": [],
+     "function": "Intermediate layer that bundles nerve fibers together",
+     "x": 176,
+     "y": 166,
+     "lx": 60,
+     "ly": 110
+    },
+    {
+     "name": "Endoneurium",
+     "accept": [],
+     "function": "Reticular fibers and capillaries right around Schwann cells",
+     "x": 295,
+     "y": 215,
+     "lx": 45,
+     "ly": 290
+    },
+    {
+     "name": "Nerve fascicle",
+     "accept": [
+      "fascicle",
+      "fascicles",
+      "nerve fascicles",
+      "nerve bundle"
+     ],
+     "function": "Group of fibers wrapped as one unit by the intermediate layer",
+     "x": 366,
+     "y": 424,
+     "lx": 290,
+     "ly": 474
+    },
+    {
+     "name": "Axon",
+     "accept": [
+      "axons",
+      "nerve fiber"
+     ],
+     "function": "Fragments distal to a transection (Wallerian degeneration)",
+     "x": 270,
+     "y": 200,
+     "lx": 110,
+     "ly": 410
+    },
+    {
+     "name": "Myelin sheath",
+     "accept": [
+      "myelin"
+     ],
+     "function": "Breaks into ovoids after injury; looks bubbly on H&E",
+     "x": 295,
+     "y": 146,
+     "lx": 225,
+     "ly": 28
+    },
+    {
+     "name": "Blood vessel",
+     "accept": [
+      "artery",
+      "vessel",
+      "epineurial vessel",
+      "epineurial blood vessel",
+      "blood vessels"
+     ],
+     "function": "Larger channel carrying blood within the outermost coat",
+     "x": 620,
+     "y": 340,
+     "lx": 740,
+     "ly": 425
+    }
+   ]
+  }
+ ]
+}
